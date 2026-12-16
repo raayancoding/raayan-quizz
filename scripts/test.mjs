@@ -12,7 +12,7 @@ const warn = [];
 const ok = (m) => console.log("  ✓", m);
 
 // 1. JS syntax
-for (const f of ["js/store.js", "js/app.js", "js/reader.js", "js/game.js", "js/practice.js", "js/fun.js", "js/share.js", "sw.js"]) {
+for (const f of ["js/store.js", "js/app.js", "js/reader.js", "js/game.js", "js/practice.js", "js/fun.js", "js/share.js", "js/extras.js", "sw.js"]) {
   try { execFileSync(process.execPath, ["--check", resolve(root, f)], { stdio: "pipe" }); ok(f); }
   catch (e) { errors.push(`${f}: ${e.stderr}`); }
 }

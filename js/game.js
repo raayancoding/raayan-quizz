@@ -32,8 +32,15 @@
     [0, "Seedling", "🌱"], [100, "Sprout", "🌿"], [300, "Explorer", "🧭"], [700, "Adventurer", "🎒"],
     [1500, "Scholar", "📚"], [3000, "Whiz", "⚡"], [6000, "Champion", "🏆"], [12000, "Legend", "👑"],
   ];
-  const DAILY_GOAL = 20;
+  const DAILY_GOAL = 20, MAX_FREEZE = 2, DAY = 86400000;
   const todayKey = () => new Date().toISOString().slice(0, 10);
+  // ISO week of the local date, Monday to Sunday: "2026-W51"
+  function weekKey(d = new Date()) {
+    const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    t.setUTCDate(t.getUTCDate() + 4 - (t.getUTCDay() || 7));
+    const week = Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / DAY + 1) / 7);
+    return `${t.getUTCFullYear()}-W${String(week).padStart(2, "0")}`;
+  }
   function g() { // game state lives inside progress so reset/export cover it
     const p = RQ.progress;
     p.game = p.game || {};
@@ -41,8 +48,25 @@
     s.xp = s.xp | 0; s.streak = s.streak | 0; s.bestStreak = s.bestStreak | 0;
     s.lastDay = s.lastDay || ""; s.today = s.today || { day: todayKey(), correct: 0, answered: 0 };
     s.stickers = s.stickers || {}; s.boxes = s.boxes | 0;
+    s.freezes = s.freezes | 0; s.freezeWeek = s.freezeWeek || "";
     if (s.today.day !== todayKey()) s.today = { day: todayKey(), correct: 0, answered: 0 };
     return s;
+  }
+  // the pet grows with the best streak, so it never shrinks; its mood follows the current streak
+  const PETS = [[0, "🥚", "Egg"], [1, "🐣", "Hatchling"], [3, "🐥", "Chick"], [7, "🦜", "Parrot"], [14, "🦚", "Peacock"], [21, "🦅", "Eagle"], [30, "🐉", "Dragon"]];
+  function petOf(best) {
+    let i = 0;
+    while (i + 1 < PETS.length && best >= PETS[i + 1][0]) i++;
+    return { i, from: PETS[i][0], face: PETS[i][1], name: PETS[i][2], next: PETS[i + 1] || null };
+  }
+  function streakState() {
+    const s = g();
+    if (!s.lastDay) return { n: 0, mood: "egg" };
+    const gap = Math.round((Date.parse(todayKey()) - Date.parse(s.lastDay)) / DAY);
+    if (gap <= 0) return { n: s.streak, mood: "happy" };
+    if (gap === 1) return { n: s.streak, mood: "hungry" };
+    if (s.streak > 0 && gap - 1 <= s.freezes) return { n: s.streak, mood: "frozen" };
+    return { n: 0, mood: "sleepy" };
   }
   function levelOf(xp) {
     let i = 0;
@@ -54,10 +78,17 @@
   function touchStreak() {
     const s = g(), t = todayKey();
     if (s.lastDay === t) return;
-    const y = new Date(); y.setDate(y.getDate() - 1);
-    s.streak = s.lastDay === y.toISOString().slice(0, 10) ? s.streak + 1 : 1;
+    const gap = s.lastDay ? Math.round((Date.parse(t) - Date.parse(s.lastDay)) / DAY) : 0;
+    const before = petOf(s.bestStreak).i;
+    let froze = 0;
+    if (gap === 1) s.streak += 1;
+    else if (gap > 1 && s.streak > 0 && gap - 1 <= s.freezes) { froze = gap - 1; s.freezes -= froze; s.streak += 1; }
+    else s.streak = 1;
     s.bestStreak = Math.max(s.bestStreak, s.streak);
     s.lastDay = t;
+    const pet = petOf(s.bestStreak);
+    if (pet.i > before) setTimeout(() => toast(`${pet.face} Your pet grew!`, `${s.petName || "Your pet"} is now a ${pet.name}.`), 1200);
+    else if (froze) setTimeout(() => toast("🧊 Streak saved!", `A streak freeze covered ${froze} missed day${froze > 1 ? "s" : ""} — ${s.streak} days and counting.`), 1200);
   }
   function addXp(n, why) {
     const s = g();
@@ -159,10 +190,13 @@
     mid.appendChild(bar);
     mid.appendChild(el("div", "gh-xp muted", lv.to ? `${lv.xp} XP · ${lv.to - lv.xp} to ${LEVELS[lv.i + 1][1]}` : `${lv.xp} XP · max level!`));
     w.appendChild(mid);
-    const st = el("div", "gh-streak"); st.title = `Best streak: ${s.bestStreak} days`;
-    st.appendChild(el("span", "gh-flame", s.streak ? "🔥" : "🫧"));
-    st.appendChild(el("strong", null, String(s.streak)));
-    st.appendChild(el("span", "muted", "day streak"));
+    const ss = streakState(), pet = petOf(s.bestStreak);
+    const st = el("button", `gh-streak mood-${ss.mood}`); st.type = "button"; st.id = "gh-pet";
+    st.title = `${s.petName || pet.name} · best streak ${s.bestStreak} days — tap to see your pet`;
+    st.appendChild(el("span", "gh-flame", pet.face));
+    st.appendChild(el("strong", null, `${ss.n ? "🔥" : "🫧"} ${ss.n}`));
+    st.appendChild(el("span", "muted", s.freezes ? `day streak · 🧊${s.freezes}` : "day streak"));
+    st.addEventListener("click", openPet);
     w.appendChild(st);
     const ring = el("div", "gh-ring");
     const pct = Math.min(100, Math.round((s.today.correct / DAILY_GOAL) * 100));
@@ -174,6 +208,45 @@
     if (hint) hint.textContent = pct >= 100 ? "Daily goal done — you're on fire! 🔥" : `Get ${DAILY_GOAL - s.today.correct} more right today to keep your streak 🔥`;
     const h1 = document.querySelector(".hero-text h1");
     if (h1) h1.textContent = `Hi ${profile && profile.name ? profile.name : "Raayan"}! Ready to play?`;
+  }
+
+  // ---------------- pet dialog ----------------
+  const MOODS = {
+    egg: "🥚 Answer your first question to hatch me!",
+    happy: "😊 Fed and happy — see you tomorrow!",
+    hungry: "🍽️ I'm hungry! Answer a question today to keep your streak.",
+    frozen: "🧊 You missed a day, but a streak freeze is ready — play today to use it.",
+    sleepy: "😴 Fast asleep. Start a new streak to wake me up!",
+  };
+  function openPet() {
+    let d = $("#pet-dlg");
+    if (d) d.remove();
+    d = el("div", "pdlg"); d.id = "pet-dlg";
+    d.addEventListener("click", (e) => { if (e.target === d) d.remove(); });
+    const s = g(), ss = streakState(), pet = petOf(s.bestStreak);
+    const card = el("div", "card pop pdlg-card pet-card");
+    card.appendChild(el("div", `pet-big mood-${ss.mood}`, pet.face));
+    const name = document.createElement("input");
+    name.type = "text"; name.className = "pet-name"; name.maxLength = 14; name.value = s.petName || ""; name.placeholder = `Name your ${pet.name.toLowerCase()}`;
+    name.setAttribute("aria-label", "Pet name");
+    name.addEventListener("change", () => { s.petName = name.value.trim(); RQ.saveProgress(); renderHeader(); });
+    card.appendChild(name);
+    card.appendChild(el("p", "pet-mood", MOODS[ss.mood]));
+    const chips = el("div", "chips pet-chips");
+    chips.append(el("span", null, `🔥 ${ss.n}-day streak`), el("span", null, `🏅 best ${s.bestStreak}`), el("span", null, `🧊 ${s.freezes}/${MAX_FREEZE} freezes`));
+    card.appendChild(chips);
+    if (pet.next) {
+      const bar = el("div", "gh-bar"), fill = el("div", "gh-fill");
+      fill.style.width = `${Math.round(((s.bestStreak - pet.from) / (pet.next[0] - pet.from)) * 100)}%`;
+      bar.appendChild(fill);
+      card.append(bar, el("p", "muted small", `${pet.face} ${pet.name} → ${pet.next[1]} ${pet.next[2]} at a ${pet.next[0]}-day streak`));
+    } else card.appendChild(el("p", "muted small", "Fully grown — a legendary dragon!"));
+    card.appendChild(el("p", "muted small", `🧊 A streak freeze saves your streak when you miss a day. Reach your daily goal (${DAILY_GOAL} right answers) to earn one each week — you can keep ${MAX_FREEZE}.`));
+    const cl = el("button", "primary", "Close");
+    cl.addEventListener("click", () => d.remove());
+    card.appendChild(cl);
+    d.appendChild(card);
+    document.body.appendChild(d);
   }
 
   // ---------------- profile dialog ----------------
@@ -276,7 +349,11 @@
       const d = q.difficulty === "tricky" ? 15 : q.difficulty === "tough" ? 10 : 5;
       // "Sure!" doubles XP, Fever Mode (5 in a row) doubles it again
       addXp(d * (session.sure ? 2 : 1) * (session.fever ? 2 : 1));
-      if (s.today.correct === DAILY_GOAL) setTimeout(() => toast("🎯 Daily goal reached!", `${DAILY_GOAL} correct answers today — streak safe!`), 300);
+      if (s.today.correct === DAILY_GOAL) {
+        const wk = weekKey(), earned = s.freezeWeek !== wk && s.freezes < MAX_FREEZE;
+        if (earned) { s.freezes += 1; s.freezeWeek = wk; }
+        setTimeout(() => toast("🎯 Daily goal reached!", earned ? `${DAILY_GOAL} right today — you earned a 🧊 streak freeze!` : `${DAILY_GOAL} correct answers today — streak safe!`), 300);
+      }
     } else if (session.sure) {
       s.xp = Math.max(0, s.xp - 5);   // being sure and wrong costs a little
     }
@@ -315,7 +392,8 @@
     });
   });
   RQ.trail = renderTrail;
-  RQ.game = { g, levelOf, LEVELS, AVATARS, THEMES, STICKERS, stickerSet, openProfile, addXp, toast, avatar, todayKey, get profile() { return profile; } };
+  RQ.game = { g, levelOf, LEVELS, AVATARS, THEMES, STICKERS, stickerSet, openProfile, addXp, toast, avatar, todayKey, weekKey,
+    PETS, petOf, streakState, openPet, touchStreak, get profile() { return profile; } };
 
   applyTheme();
   RQ.ready.then(() => { if (!profile) setTimeout(() => openProfile(true), 400); });

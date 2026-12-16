@@ -144,7 +144,7 @@
 
   // ---------------- app meta / contact (edit these) ----------------
   // Bump APP_VERSION manually before committing — it shows on the About page + footer.
-  const APP_VERSION = "1.4.0";
+  const APP_VERSION = "1.5.0";
   // where the full site lives; the Android build streams book pages from here
   RQ.CONFIG = { booksRemote: "https://raayancoding.github.io/raayan-quizz/" };
   RQ.isNative = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
@@ -315,6 +315,11 @@
     { id: "sure-20", name: "Sure Shot", icon: "😎", tier: "silver", desc: "Get 20 answers right after saying “Sure!”.", check: (p) => (p.sureRight | 0) >= 20 },
     { id: "daily-7", name: "Daily Hero", icon: "📅", tier: "gold", desc: "Finish 7 Daily Challenges.", check: (p) => Object.keys(p.daily || {}).length >= 7 },
     { id: "backup", name: "Safe Keeper", icon: "💾", tier: "bronze", desc: "Save a backup of your progress.", check: (p) => !!p.lastBackup },
+    { id: "pet-7", name: "Pet Pal", icon: "🦜", tier: "silver", desc: "Keep a 7-day streak so your pet grows up.", check: (p) => ((p.game || {}).bestStreak | 0) >= 7 },
+    { id: "cup-4", name: "Cup Regular", icon: "🥇", tier: "gold", desc: "Play the Weekly Cup in 4 different weeks.", check: (p) => new Set(Object.keys(p.cup || {}).map((k) => k.split("|")[0])).size >= 4 },
+    { id: "memory-5", name: "Elephant Memory", icon: "🐘", tier: "bronze", desc: "Win 5 Memory Match games.", check: (p) => (p.memoryWins | 0) >= 5 },
+    { id: "ghost-3", name: "Ghost Buster", icon: "👻", tier: "silver", desc: "Beat your own ghost 3 times.", check: (p) => (p.ghostWins | 0) >= 3 },
+    { id: "goal-1", name: "Goal Getter", icon: "🎯", tier: "silver", desc: "Reach a goal set by a grown-up.", check: (p) => (p.goalsDone | 0) >= 1 },
   ];
 
   function recordResult() {
@@ -861,6 +866,7 @@
     if (cfg.topic !== "all") pool = pool.filter((q) => q.topic === cfg.topic);
     const poolSize = pool.length;
     if (cfg.shuffle) pool = shuffle(pool, rng);
+    if (cfg.orderIds) pool.sort((a, b) => cfg.orderIds.indexOf(a.id) - cfg.orderIds.indexOf(b.id));   // ghost race: same questions, same order
     if (cfg.count > 0) pool = pool.slice(0, cfg.count);
 
     // materialise per-question order: option order / right column of a match / start order of an "order" question
@@ -1664,7 +1670,7 @@
       const dlg = document.querySelector(".pdlg:not(#load-dlg)"); if (dlg) { dlg.remove(); return; }
       if (open("#load-dlg")) { document.getElementById("load-close").click(); return; }
       if (open("#view-quiz")) { document.getElementById("btn-quit").click(); return; }
-      if (open("#view-cards")) { openSetup(); return; }
+      if (open("#view-cards") || open("#view-memory")) { openSetup(); return; }
       if (open("#view-setup")) { if (currentCat && currentSubject) openSubject(currentCat, currentSubject); else navTo("home"); return; }
       if (open("#view-subject")) { openCategory(currentCat); return; }
       if (!open("#view-home")) { navTo("home"); return; }

@@ -183,6 +183,7 @@
     const chips = [`🔥 ${gs.streak || 0}-day streak`, `${lv.icon} ${lv.name}`];
     if ((s.bestCombo | 0) >= 3) chips.push(`⚡ combo x${s.bestCombo}`);
     if (s.cfg.friend) chips.push(`🤝 code ${s.cfg.friend}`);
+    if (s.cfg.cup) chips.push(`🏆 Cup ${s.cfg.cup.week.slice(5)}${s.cupTime != null ? ` · ${Math.floor(s.cupTime / 60)}m ${String(s.cupTime % 60).padStart(2, "0")}s` : ""}`);
     x.font = F(600, 38); x.fillStyle = "#6d28d9"; x.fillText(chips.join("   ·   "), W / 2, 880);
     x.font = F(700, 40); x.fillStyle = "#ffffff";
     x.fillText("Raayan Quizz · raayancoding.github.io/raayan-quizz", W / 2, W - 62);

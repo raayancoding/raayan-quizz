@@ -522,6 +522,6 @@
   }
 
   RQ.dialog = dialog;
-  RQ.fun = { quickPlay, dailyChallenge, openCards, cardsFor, startBoss, bossFor, openWords, closeWords, certificate, hash, dayKey };
+  RQ.fun = { collect, playMixed, quickPlay, dailyChallenge, openCards, cardsFor, startBoss, bossFor, openWords, closeWords, certificate, hash, dayKey };
   bind();
 })();

@@ -161,6 +161,7 @@
       .forEach(({ r, m }) => { const row = el("div", "history-row"); row.appendChild(el("span", null, `${m.title} — ${r.score}/${r.total} (${r.pct}%)`)); row.appendChild(el("span", "muted", new Date(r.date).toLocaleString())); list.appendChild(row); });
     if (!list.children.length) list.appendChild(el("p", "muted", "No attempts yet."));
     card.appendChild(list);
+    (RQ.parentSections || []).forEach((fn) => { try { card.appendChild(fn()); } catch (e) { console.error(e); } });
 
     const acts = el("div", "results-actions");
     const ex = el("button", "primary", "⬇️ Save backup");
