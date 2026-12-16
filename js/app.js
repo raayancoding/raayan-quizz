@@ -6,7 +6,7 @@
   "use strict";
 
   // add-on modules (js/reader.js, js/game.js, js/practice.js) register into this
-  const RQ = (window.RQ = window.RQ || { hooks: { onAnswer: [], onFinish: [], onHome: [], onAwards: [], onSubject: [] }, views: {} });
+  const RQ = (window.RQ = window.RQ || { hooks: { onAnswer: [], onFinish: [], onHome: [], onAwards: [], onSubject: [], onSetup: [], onQuestion: [] }, views: {} });
 
   const $ = (sel) => document.querySelector(sel);
   const el = (tag, cls, txt) => {
@@ -15,13 +15,20 @@
     if (txt != null) n.textContent = txt;
     return n;
   };
-  const shuffle = (arr) => {
+  const shuffle = (arr, rng = Math.random) => {
     const a = arr.slice();
     for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(rng() * (i + 1));
       [a[i], a[j]] = [a[j], a[i]];
     }
     return a;
+  };
+  // small seeded RNG: the same seed gives the same questions on every device (friend codes, daily)
+  const mulberry32 = (seed) => () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let x = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x;
+    return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
   };
 
   // ---------------- fun: sound, confetti, mascot ----------------
@@ -137,7 +144,7 @@
 
   // ---------------- app meta / contact (edit these) ----------------
   // Bump APP_VERSION manually before committing — it shows on the About page + footer.
-  const APP_VERSION = "1.3.0";
+  const APP_VERSION = "1.4.0";
   // where the full site lives; the Android build streams book pages from here
   RQ.CONFIG = { booksRemote: "https://raayancoding.github.io/raayan-quizz/" };
   RQ.isNative = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
@@ -228,6 +235,43 @@
   function saveProgress() { try { localStorage.setItem(PKEY, JSON.stringify(progress)); } catch {} }
   let progress = loadProgress();
 
+  // ---------------- per-question progress ----------------
+  // raayan-quizz:qp:<quizId> = { qid: 1 (last answer wrong) | 2 (last answer right) };
+  // progress.qp[quizId] = [answered, right] is a summary so lists render without loading every map.
+  const QKEY = (id) => `raayan-quizz:qp:${id}`;
+  const qpCache = {};
+  function loadQP(id) {
+    if (!qpCache[id]) { try { qpCache[id] = JSON.parse(localStorage.getItem(QKEY(id))) || {}; } catch { qpCache[id] = {}; } }
+    return qpCache[id];
+  }
+  function markQuestion(q, right) {
+    if (!activeQuiz || !activeQuiz.id || isDemoMeta(activeQuiz)) return;
+    let quizId = activeQuiz.id, qid = q.id;
+    const src = session && session.cfg.srcOf && session.cfg.srcOf[q.id];
+    if (src) { quizId = src; qid = String(q.id).split("::").pop(); }
+    else if (activeQuiz.synthetic) return;
+    const m = loadQP(quizId);
+    m[qid] = right ? 2 : 1;
+    try { localStorage.setItem(QKEY(quizId), JSON.stringify(m)); } catch {}
+    const vals = Object.values(m);
+    progress.qp = progress.qp || {};
+    progress.qp[quizId] = [vals.length, vals.filter((v) => v === 2).length];
+    saveProgress();
+  }
+  function qStats(items) {
+    const qp = progress.qp || {};
+    let seen = 0, right = 0, total = 0, done = 0, started = 0;
+    items.forEach((m) => {
+      const c = m.count || 0, s = qp[m.id] || [0, 0];
+      total += c; seen += Math.min(s[0], c); right += Math.min(s[1], c);
+      if (s[0] > 0) started++;
+      if (c && s[0] >= c) done++;
+    });
+    return { seen, right, total, done, started, chapters: items.length, left: total - seen,
+      pct: total ? Math.round((seen / total) * 100) : 0, rightPct: total ? Math.round((right / total) * 100) : 0 };
+  }
+  const chaptersDone = () => qStats(playableQuizzes()).done;
+
   const masteredCount = () => Object.values(progress.best).filter((v) => v >= 90).length;
   const playableQuizzes = () => (quizIndex && quizIndex.quizzes || []).filter((m) => !isDemoMeta(m) && !m.local && shelfOk(categoryOf(m)));
   function subjectItems(subject) {
@@ -263,6 +307,14 @@
     { id: "page-turner", name: "Page Turner", icon: "📖", tier: "bronze", desc: "Read 100 book pages in the reader.", check: (p) => p.pagesRead >= 100 },
     { id: "bookworm", name: "Bookworm", icon: "🐛", tier: "silver", desc: "Read a whole book cover to cover.", check: (p) => p.booksRead >= 1 },
     { id: "librarian", name: "Little Librarian", icon: "🏛️", tier: "gold", desc: "Read 10 whole books.", check: (p) => p.booksRead >= 10 },
+    { id: "chapter-done", name: "Chapter Finisher", icon: "🏁", tier: "silver", desc: "Answer every question of a chapter.", check: () => chaptersDone() >= 1 },
+    { id: "chapters-5", name: "Completionist", icon: "🧩", tier: "gold", desc: "Finish every question in 5 chapters.", check: () => chaptersDone() >= 5 },
+    { id: "boss-1", name: "Boss Slayer", icon: "⚔️", tier: "silver", desc: "Win a chapter Boss Battle.", check: (p) => Object.keys(p.bosses || {}).length >= 1 },
+    { id: "boss-5", name: "Monster Hunter", icon: "🐲", tier: "gold", desc: "Win 5 Boss Battles.", check: (p) => Object.keys(p.bosses || {}).length >= 5 },
+    { id: "fever", name: "On Fire!", icon: "🔥", tier: "bronze", desc: "Reach Fever Mode (5 right in a row).", check: (p) => (p.fevers | 0) >= 1 },
+    { id: "sure-20", name: "Sure Shot", icon: "😎", tier: "silver", desc: "Get 20 answers right after saying “Sure!”.", check: (p) => (p.sureRight | 0) >= 20 },
+    { id: "daily-7", name: "Daily Hero", icon: "📅", tier: "gold", desc: "Finish 7 Daily Challenges.", check: (p) => Object.keys(p.daily || {}).length >= 7 },
+    { id: "backup", name: "Safe Keeper", icon: "💾", tier: "bronze", desc: "Save a backup of your progress.", check: (p) => !!p.lastBackup },
   ];
 
   function recordResult() {
@@ -352,8 +404,10 @@
       answers: Array.isArray(state.answers) ? state.answers : new Array(questions.length).fill(null),
       startTime: Date.now() - (state.elapsedSec | 0) * 1000,
       timeLimit: state.cfg.timer ? state.cfg.timerMin * 60 : 0,
+      lives: 0, combo: 0, bestCombo: 0, fever: false,
       pausable: true,
     };
+    applyLang();
     show("#view-quiz");
     startTimer();
     renderQuestion();
@@ -374,38 +428,48 @@
     if (/^(https?:|data:|\/)/.test(src)) return src;
     return base ? `${base}/${src}` : src;
   }
+  const pairOf = (p) => (Array.isArray(p) ? [String(p[0]), String(p[1])] : [String(p.left), String(p.right)]);
+  // kind: "choice" (single/multiple/boolean) | "match" | "order" | "fill" | "hotspot"
   function normalizeQuiz(raw, base) {
     const q = JSON.parse(JSON.stringify(raw));
     q.questions = (q.questions || []).map((item, i) => {
       const id = item.id || `q${i + 1}`;
-      const difficulty = item.difficulty || "simple";
       let type = item.type || "single";
-      let options = item.options ? item.options.slice() : [];
-      let correct;
-      if (type === "boolean") {
-        options = ["True", "False"];
-        const truthy = item.answer === true || item.answer === 0 ||
-          String(item.answer).toLowerCase() === "true";
-        correct = new Set([truthy ? 0 : 1]);
-        type = "single";
-      } else if (type === "multiple") {
-        const ans = Array.isArray(item.answer) ? item.answer : [item.answer];
-        correct = new Set(ans.map(Number));
-      } else {
-        type = "single";
-        correct = new Set([Number(Array.isArray(item.answer) ? item.answer[0] : item.answer)]);
-      }
-      return {
-        id, type, difficulty,
+      const out = {
+        id, type, kind: "choice", difficulty: item.difficulty || "simple",
         topic: item.topic || q.topic || "",
         question: item.question || "",
         image: resolveImg(item.image, base),
         imageAlt: item.imageAlt || "",
         optionImages: Array.isArray(item.optionImages) ? item.optionImages.map((s) => resolveImg(s, base)) : null,
-        options, correct,
+        options: Array.isArray(item.options) ? item.options.map(String) : [],
+        correct: new Set(),
+        en: item.en && typeof item.en === "object" ? item.en : null,   // English helper text for Hindi/Kannada
         explanation: item.explanation || "",
-        source: item.source || ""
+        source: item.source || "",
       };
+      if (type === "boolean") {
+        out.options = ["True", "False"]; out.isBool = true;
+        const truthy = item.answer === true || (typeof item.answer !== "boolean" && item.answer === 0) ||
+          String(item.answer).toLowerCase() === "true";
+        out.correct = new Set([truthy ? 0 : 1]);
+        out.type = "single";
+      } else if (type === "multiple") {
+        out.correct = new Set((Array.isArray(item.answer) ? item.answer : [item.answer]).map(Number));
+      } else if (type === "match") {
+        out.kind = "match"; out.pairs = (item.pairs || []).map(pairOf);
+      } else if (type === "order") {
+        out.kind = "order"; out.items = (item.items || []).map(String);
+      } else if (type === "fill") {
+        out.kind = "fill";
+        out.accept = (Array.isArray(item.answer) ? item.answer : [item.answer]).filter((s) => s != null).map(String);
+      } else if (type === "hotspot") {
+        out.kind = "hotspot"; out.target = item.target || { x: 50, y: 50, r: 10 };
+      } else {
+        out.type = "single";
+        out.correct = new Set([Number(Array.isArray(item.answer) ? item.answer[0] : item.answer)]);
+      }
+      return out;
     });
     return q;
   }
@@ -459,24 +523,29 @@
   }
 
   // ---------- reusable bits ----------
+  // two-layer bar: answered (light) + answered right (green) out of all questions in `items`
+  function stackBar(cls, s) {
+    const bar = el("div", cls);
+    const seen = el("div", `${cls}-fill`); seen.style.width = `${s.pct}%`;
+    const right = el("div", `${cls}-fill right`); right.style.width = `${s.rightPct}%`;
+    if (s.total && s.seen >= s.total) seen.classList.add("complete");
+    bar.append(seen, right);
+    return bar;
+  }
   function progressBar(container, items, label) {
     container.innerHTML = "";
-    const total = items.length;
-    const done = items.filter((m) => progress.best[m.id] != null).length;
-    const mastered = items.filter((m) => (progress.best[m.id] ?? 0) >= 90).length;
-    const pct = total ? Math.round((done / total) * 100) : 0;
+    const s = qStats(items);
     const wrap = el("div", "prog");
     const head = el("div", "prog-head");
     head.appendChild(el("span", null, label || "Progress"));
-    head.appendChild(el("span", "muted", `${done}/${total} done${mastered ? ` · ${mastered} ⭐` : ""}`));
+    const bits = [`${s.seen}/${s.total} questions`];
+    if (s.chapters > 1) bits.push(`${s.done}/${s.chapters} chapters ✓`);
+    if (s.right) bits.push(`${s.right} ⭐`);
+    head.appendChild(el("span", "muted", bits.join(" · ")));
     wrap.appendChild(head);
-    const bar = el("div", "prog-bar");
-    const fill = el("div", "prog-fill");
-    fill.style.width = `${pct}%`;
-    if (total && done === total) fill.classList.add("complete");
-    bar.appendChild(fill);
-    wrap.appendChild(bar);
+    wrap.appendChild(stackBar("prog-bar", s));
     container.appendChild(wrap);
+    return s;
   }
 
   function quizTile(qz) {
@@ -526,6 +595,8 @@
     }
     empty.classList.add("hidden");
     wrap.classList.remove("hidden");
+    const hp = $("#home-progress");
+    if (hp) { const all = playableQuizzes(); if (all.length) progressBar(hp, all, "My progress"); else hp.innerHTML = ""; }
     categoryList().forEach((cat) => {
       const card = el("button", "cat-card");
       card.appendChild(el("span", "cat-ico", catIcon(cat.name)));
@@ -534,15 +605,10 @@
         card.appendChild(el("span", "cat-meta", "A quick sample to try it out"));
       } else {
         const subs = new Set(cat.items.map((m) => m.subject || "Quizzes")).size;
-        card.appendChild(el("span", "cat-meta", `${subs} subject${subs > 1 ? "s" : ""} · ${cat.items.length} quiz${cat.items.length > 1 ? "zes" : ""}`));
-        const done = cat.items.filter((m) => progress.best[m.id] != null).length;
-        const p = Math.round((done / cat.items.length) * 100);
-        const bar = el("div", "cat-bar");
-        const fill = el("div", "cat-bar-fill");
-        fill.style.width = `${p}%`;
-        if (done === cat.items.length) fill.classList.add("complete");
-        bar.appendChild(fill);
-        card.appendChild(bar);
+        const s = qStats(cat.items);
+        card.appendChild(el("span", "cat-meta", `${subs} subject${subs > 1 ? "s" : ""} · ${cat.items.length} chapter${cat.items.length > 1 ? "s" : ""}`));
+        card.appendChild(el("span", "cat-meta", `${s.seen}/${s.total} questions done`));
+        card.appendChild(stackBar("cat-bar", s));
       }
       card.addEventListener("click", () => (cat.name === "Demo" ? openDemo() : openCategory(cat.name)));
       wrap.appendChild(card);
@@ -572,14 +638,9 @@
       const card = el("button", `cat-card subject-card island i${i % 6}`);
       card.appendChild(el("span", "cat-ico", subjectIcon(sub)));
       card.appendChild(el("span", "cat-title", sub.replace(/-/g, " ")));
-      const done = arr.filter((m) => progress.best[m.id] != null).length;
-      card.appendChild(el("span", "cat-meta", `${arr.length} quiz${arr.length > 1 ? "zes" : ""} · ${done}/${arr.length} done`));
-      const bar = el("div", "cat-bar");
-      const fill = el("div", "cat-bar-fill");
-      fill.style.width = `${Math.round((done / arr.length) * 100)}%`;
-      if (done === arr.length) fill.classList.add("complete");
-      bar.appendChild(fill);
-      card.appendChild(bar);
+      const s = qStats(arr);
+      card.appendChild(el("span", "cat-meta", `${arr.length} chapter${arr.length > 1 ? "s" : ""} · ${s.seen}/${s.total} questions`));
+      card.appendChild(stackBar("cat-bar", s));
       card.addEventListener("click", () => openSubject(name, sub));
       list.appendChild(card);
     });
@@ -699,17 +760,35 @@
     const dl = { simple: "sSimple", tough: "sTough", tricky: "sTricky" };
     Object.entries(diffCount).forEach(([d, n]) => { if (n) stats.appendChild(el("span", null, `${n} ${t(dl[d] || d).replace(/^\S+\s/, "")}`)); });
 
-    // count options
+    // which questions: all / not done yet / ones I got wrong (per-question progress)
     const total = q.questions.length;
-    const counts = [10, 20, 30, 50, 100].filter((n) => n < total);
-    counts.push(total);
-    const sel = $("#cfg-count");
-    sel.innerHTML = "";
-    counts.forEach((n) => {
-      const o = el("option", null, n === total ? `${t("sAllN")} (${total})` : String(n));
-      o.value = n; sel.appendChild(o);
-    });
-    sel.value = String(Math.min(20, total) === total ? total : (counts.find((c) => c >= 20) || total));
+    const qp = q.id && !q.synthetic ? loadQP(q.id) : {};
+    const nNew = q.questions.filter((it) => !qp[it.id]).length;
+    const nWrong = q.questions.filter((it) => qp[it.id] === 1).length;
+    const scopeSel = $("#cfg-scope");
+    scopeSel.innerHTML = "";
+    [["all", `${t("sScopeAll")} (${total})`, total], ["new", `${t("sScopeNew")} (${nNew})`, nNew], ["wrong", `${t("sScopeWrong")} (${nWrong})`, nWrong]]
+      .forEach(([v, label, n]) => { const o = el("option", null, label); o.value = v; o.disabled = !n; o.dataset.n = n; scopeSel.appendChild(o); });
+    scopeSel.value = nNew > 0 && nNew < total ? "new" : "all";
+    scopeSel.parentElement.style.display = nNew < total ? "" : "none";   // nothing answered yet -> no choice to make
+    const sp = $("#setup-progress");
+    if (q.id && !q.synthetic && !isDemoMeta(q)) progressBar(sp, [{ id: q.id, count: total }], t("sProgress")); else sp.innerHTML = "";
+
+    // count options (for the chosen scope)
+    const fillCounts = () => {
+      const pool = Number(scopeSel.selectedOptions[0].dataset.n) || total;
+      const counts = [5, 10, 20, 30, 50, 100].filter((n) => n < pool);
+      counts.push(pool);
+      const sel = $("#cfg-count");
+      sel.innerHTML = "";
+      counts.forEach((n) => {
+        const o = el("option", null, n === pool ? `${t("sAllN")} (${pool})` : String(n));
+        o.value = n; sel.appendChild(o);
+      });
+      sel.value = String(counts.find((c) => c >= 20) || pool);
+    };
+    fillCounts();
+    scopeSel.onchange = fillCounts;
 
     // topic filter
     const topicSel = $("#cfg-topic");
@@ -733,6 +812,7 @@
       if (!confirm(`Remove “${q.title}” from this device?`)) return;
       await RQStore.del("quizzes", q.id); await refreshIndex(); renderHome(); show("#view-home");
     } : null;
+    RQ.hooks.onSetup.forEach((fn) => { try { fn(q); } catch (e) { console.error(e); } });
     show("#view-setup");
   }
 
@@ -770,20 +850,26 @@
 
   // ---------------- session ----------------
   function buildSession(cfg) {
+    const rng = cfg.seed != null ? mulberry32(Number(cfg.seed) || 1) : Math.random;
     let pool = activeQuiz.questions.slice();
     if (cfg.onlyIds) pool = pool.filter((q) => cfg.onlyIds.has(q.id));
+    if (cfg.scope === "new" || cfg.scope === "wrong") {
+      const qp = loadQP(activeQuiz.id);
+      pool = pool.filter((q) => (cfg.scope === "new" ? !qp[q.id] : qp[q.id] === 1));
+    }
     if (cfg.difficulty !== "all") pool = pool.filter((q) => q.difficulty === cfg.difficulty);
     if (cfg.topic !== "all") pool = pool.filter((q) => q.topic === cfg.topic);
-    if (cfg.shuffle) pool = shuffle(pool);
+    const poolSize = pool.length;
+    if (cfg.shuffle) pool = shuffle(pool, rng);
     if (cfg.count > 0) pool = pool.slice(0, cfg.count);
 
-    // materialise per-question option order
+    // materialise per-question order: option order / right column of a match / start order of an "order" question
     const questions = pool.map((q) => {
-      let order = q.options.map((_, i) => i);
-      if (cfg.shuffle && q.type !== "boolean") order = shuffle(order);
-      // keep True/False in natural order for boolean-derived questions
-      const isTF = q.options.length === 2 && q.options[0] === "True" && q.options[1] === "False";
-      if (isTF) order = [0, 1];
+      const n = q.kind === "match" ? q.pairs.length : q.kind === "order" ? q.items.length : q.options.length;
+      let order = Array.from({ length: n }, (_, i) => i);
+      const mustMix = q.kind === "match" || q.kind === "order";
+      if ((cfg.shuffle || mustMix) && !q.isBool) order = shuffle(order, rng);
+      if (mustMix && n > 1 && order.every((v, i) => v === i)) order.push(order.shift());   // never start solved
       return { ...q, order };
     });
 
@@ -792,9 +878,9 @@
       answers: new Array(questions.length).fill(null),
       startTime: Date.now(),
       timeLimit: cfg.timer ? cfg.timerMin * 60 : 0,
-      lives: cfg.lives | 0, combo: 0,
-      // "All questions" sessions can be paused and resumed later
-      pausable: !cfg.onlyIds && !cfg.noRecord && !cfg.challenge && cfg.count >= activeQuiz.questions.length && questions.length > 1,
+      lives: cfg.lives | 0, combo: 0, bestCombo: 0, fever: false,
+      // "all of this selection" sessions can be paused and resumed later
+      pausable: !cfg.onlyIds && !cfg.noRecord && !cfg.challenge && !cfg.boss && cfg.seed == null && cfg.count >= poolSize && questions.length > 1,
     };
   }
 
@@ -805,19 +891,25 @@
       m90: "Outstanding! 🌟", m70: "Great work! 👏", m50: "Good effort — keep practising.", m0: "Let's review and try again 💪", answered: "Answered", time: "Time",
       sCount: "🔢 How many questions?", sDiff: "🎚️ Difficulty", sTopic: "📚 Topic", sAll: "🌈 All levels", sSimple: "🟢 Simple", sTough: "🟠 Tough", sTricky: "🔴 Tricky",
       sAllTopics: "All topics", sShuffle: "🔀 Shuffle questions & options", sInstant: "💡 Show explanation after each answer", sTimer: "⏱️ Timer", sMin: "min",
-      sStart: "🚀 Start quiz!", sChallenge: "⚡ 60-second Challenge", sHistory: "🏅 Your past attempts", sRead: "📖 Read the book first", sAllN: "All", sQuestions: "questions" },
+      sStart: "🚀 Start quiz!", sChallenge: "⚡ 60-second Challenge", sHistory: "🏅 Your past attempts", sRead: "📖 Read the book first", sAllN: "All", sQuestions: "questions",
+      tTrue: "True", tFalse: "False", sScope: "🧩 Which questions?", sScopeAll: "All questions", sScopeNew: "Not done yet", sScopeWrong: "Ones I got wrong", sProgress: "Chapter progress",
+      type: "Type your answer", hMatch: "Tap an item on the left, then its partner on the right.", hOrder: "Use ▲ ▼ to put these in the right order.", hSpot: "Tap the right spot on the picture." },
     hi: { check: "✅ जाँचें", next: "अगला →", finish: "समाप्त →", quit: "बाहर निकलें", pause: "⏸ रोकें", right: "✅ सही!", wrong: "❌ गलत",
       correctIs: "सही उत्तर:", done: "🎊 हो गया!", again: "🔁 फिर से खेलें", review: "🔎 अपने उत्तर देखें", your: "आपका उत्तर:", corr: "सही:", skipped: "— (छोड़ा)",
       m90: "शानदार! 🌟", m70: "बहुत बढ़िया! 👏", m50: "अच्छी कोशिश — अभ्यास जारी रखें।", m0: "चलो दोबारा देखें और फिर कोशिश करें 💪", answered: "उत्तर दिए", time: "समय",
       sCount: "🔢 कितने प्रश्न?", sDiff: "🎚️ कठिनाई", sTopic: "📚 विषय", sAll: "🌈 सभी स्तर", sSimple: "🟢 सरल", sTough: "🟠 कठिन", sTricky: "🔴 पेचीदा",
       sAllTopics: "सभी विषय", sShuffle: "🔀 प्रश्न और विकल्प मिलाएँ", sInstant: "💡 हर उत्तर के बाद व्याख्या दिखाएँ", sTimer: "⏱️ समय सीमा", sMin: "मिनट",
-      sStart: "🚀 क्विज़ शुरू करें!", sChallenge: "⚡ 60 सेकंड चुनौती", sHistory: "🏅 आपके पिछले प्रयास", sRead: "📖 पहले किताब पढ़ें", sAllN: "सभी", sQuestions: "प्रश्न" },
+      sStart: "🚀 क्विज़ शुरू करें!", sChallenge: "⚡ 60 सेकंड चुनौती", sHistory: "🏅 आपके पिछले प्रयास", sRead: "📖 पहले किताब पढ़ें", sAllN: "सभी", sQuestions: "प्रश्न",
+      tTrue: "सही", tFalse: "गलत", sScope: "🧩 कौन-से प्रश्न?", sScopeAll: "सभी प्रश्न", sScopeNew: "जो अभी बाकी हैं", sScopeWrong: "जो गलत हुए थे", sProgress: "अध्याय की प्रगति",
+      type: "अपना उत्तर लिखें", hMatch: "बाईं ओर का शब्द चुनें, फिर दाईं ओर उसका जोड़ा।", hOrder: "▲ ▼ से सही क्रम में लगाएँ।", hSpot: "चित्र में सही जगह छुएँ।" },
     kn: { check: "✅ ಪರಿಶೀಲಿಸಿ", next: "ಮುಂದೆ →", finish: "ಮುಗಿಸಿ →", quit: "ಹೊರಗೆ ಹೋಗಿ", pause: "⏸ ವಿರಾಮ", right: "✅ ಸರಿ!", wrong: "❌ ತಪ್ಪು",
       correctIs: "ಸರಿಯಾದ ಉತ್ತರ:", done: "🎊 ಮುಗಿಯಿತು!", again: "🔁 ಮತ್ತೆ ಆಡಿ", review: "🔎 ನಿಮ್ಮ ಉತ್ತರಗಳನ್ನು ನೋಡಿ", your: "ನಿಮ್ಮ ಉತ್ತರ:", corr: "ಸರಿ:", skipped: "— (ಬಿಟ್ಟಿದ್ದೀರಿ)",
       m90: "ಅದ್ಭುತ! 🌟", m70: "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ! 👏", m50: "ಒಳ್ಳೆಯ ಪ್ರಯತ್ನ — ಅಭ್ಯಾಸ ಮುಂದುವರಿಸಿ.", m0: "ಮತ್ತೆ ನೋಡಿ ಮತ್ತು ಪ್ರಯತ್ನಿಸಿ 💪", answered: "ಉತ್ತರಿಸಿದ್ದು", time: "ಸಮಯ",
       sCount: "🔢 ಎಷ್ಟು ಪ್ರಶ್ನೆಗಳು?", sDiff: "🎚️ ಕಠಿಣತೆ", sTopic: "📚 ವಿಷಯ", sAll: "🌈 ಎಲ್ಲಾ ಮಟ್ಟಗಳು", sSimple: "🟢 ಸರಳ", sTough: "🟠 ಕಠಿಣ", sTricky: "🔴 ಚಾಣಾಕ್ಷ",
       sAllTopics: "ಎಲ್ಲಾ ವಿಷಯಗಳು", sShuffle: "🔀 ಪ್ರಶ್ನೆ ಮತ್ತು ಆಯ್ಕೆಗಳನ್ನು ಬೆರೆಸಿ", sInstant: "💡 ಪ್ರತಿ ಉತ್ತರದ ನಂತರ ವಿವರಣೆ ತೋರಿಸಿ", sTimer: "⏱️ ಸಮಯ ಮಿತಿ", sMin: "ನಿಮಿಷ",
-      sStart: "🚀 ಕ್ವಿಜ್ ಪ್ರಾರಂಭಿಸಿ!", sChallenge: "⚡ 60 ಸೆಕೆಂಡಿನ ಸವಾಲು", sHistory: "🏅 ನಿಮ್ಮ ಹಿಂದಿನ ಪ್ರಯತ್ನಗಳು", sRead: "📖 ಮೊದಲು ಪುಸ್ತಕ ಓದಿ", sAllN: "ಎಲ್ಲಾ", sQuestions: "ಪ್ರಶ್ನೆಗಳು" },
+      sStart: "🚀 ಕ್ವಿಜ್ ಪ್ರಾರಂಭಿಸಿ!", sChallenge: "⚡ 60 ಸೆಕೆಂಡಿನ ಸವಾಲು", sHistory: "🏅 ನಿಮ್ಮ ಹಿಂದಿನ ಪ್ರಯತ್ನಗಳು", sRead: "📖 ಮೊದಲು ಪುಸ್ತಕ ಓದಿ", sAllN: "ಎಲ್ಲಾ", sQuestions: "ಪ್ರಶ್ನೆಗಳು",
+      tTrue: "ಸರಿ", tFalse: "ತಪ್ಪು", sScope: "🧩 ಯಾವ ಪ್ರಶ್ನೆಗಳು?", sScopeAll: "ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳು", sScopeNew: "ಇನ್ನೂ ಮಾಡದವು", sScopeWrong: "ತಪ್ಪಾದವು", sProgress: "ಅಧ್ಯಾಯದ ಪ್ರಗತಿ",
+      type: "ನಿಮ್ಮ ಉತ್ತರ ಬರೆಯಿರಿ", hMatch: "ಎಡಭಾಗದ ಪದವನ್ನು ಒತ್ತಿ, ನಂತರ ಬಲಭಾಗದ ಜೋಡಿಯನ್ನು ಒತ್ತಿ.", hOrder: "▲ ▼ ಬಳಸಿ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ.", hSpot: "ಚಿತ್ರದಲ್ಲಿ ಸರಿಯಾದ ಜಾಗವನ್ನು ಒತ್ತಿ." },
   };
   function quizLang(q) {
     const s = ((q && q.subject) || "").toLowerCase();
@@ -840,8 +932,8 @@
     const set = (sel, k) => { const n = document.querySelector(sel); if (n) n.textContent = t(k); };
     set('label[for="cfg-count"]', "sCount"); set('label[for="cfg-difficulty"]', "sDiff"); set('label[for="cfg-topic"]', "sTopic");
     set('label[for="cfg-shuffle"]', "sShuffle"); set('label[for="cfg-instant"]', "sInstant"); set('label[for="cfg-timer"]', "sTimer");
-    set("#cfg-timer-min + .muted", "sMin"); set('#setup-form button[type="submit"]', "sStart"); set("#btn-challenge", "sChallenge");
-    set("#history-box h3", "sHistory"); set("#btn-read-book", "sRead");
+    set("#cfg-timer-min + .muted", "sMin"); set('#setup-form button[type="submit"]', "sStart"); set("#btn-challenge strong", "sChallenge");
+    set("#history-box h3", "sHistory"); set("#btn-read-book", "sRead"); set('label[for="cfg-scope"]', "sScope");
     [["all", "sAll"], ["simple", "sSimple"], ["tough", "sTough"], ["tricky", "sTricky"]].forEach(([v, k]) => { const o = document.querySelector(`#cfg-difficulty option[value="${v}"]`); if (o) o.textContent = t(k); });
     const at = document.querySelector('#cfg-topic option[value="all"]'); if (at) at.textContent = t("sAllTopics");
   }
@@ -876,6 +968,207 @@
     timerHandle = setInterval(tick, 1000);
   }
 
+  // ---------------- question interactions (one mount per kind) ----------------
+  // Each mount builds its controls in `box` and returns { read() -> {right, picked, text} | null, reveal(res) }.
+  let ui = null;
+  const showEn = () => { try { return localStorage.getItem("raayan-quizz:show-en") !== "off"; } catch { return true; } };
+  const optLabel = (q, i) => (q.isBool ? t(i === 0 ? "tTrue" : "tFalse") : q.options[i]);
+  const enLine = (txt) => (txt && showEn() ? el("small", "en-line", txt) : null);
+  const withEn = (node, txt) => { const e = enLine(txt); if (e) node.appendChild(e); return node; };
+  const normTxt = (s) => {
+    const base = String(s).toLowerCase().normalize("NFKC").replace(/[\s\u00a0]+/g, " ").trim();
+    // forgive stray punctuation around a word, but keep it when the answer IS a punctuation mark ("।", "?")
+    return base.replace(/^[\s.,!?'"“”‘’।]+|[\s.,!?'"“”‘’।]+$/g, "") || base;
+  };
+  function correctText(q) {
+    if (q.kind === "match") return q.pairs.map((p) => `${p[0]} → ${p[1]}`).join("  ·  ");
+    if (q.kind === "order") return q.items.join(" → ");
+    if (q.kind === "fill") return q.accept[0] || "";
+    if (q.kind === "hotspot") return q.target.label || "📍";
+    return [...q.correct].map((i) => optLabel(q, i)).join(", ");
+  }
+
+  function mountChoice(q, box) {
+    const isMulti = q.type === "multiple";
+    box.classList.toggle("img-opts", !!q.optionImages);
+    const enOpts = q.isBool ? (quizLang(activeQuiz) !== "en" ? ["True", "False"] : null) : q.en && q.en.options;
+    q.order.forEach((optIdx) => {
+      const row = el("label", "opt");
+      const input = document.createElement("input");
+      input.type = isMulti ? "checkbox" : "radio";
+      input.name = "opt";
+      input.value = optIdx;
+      row.appendChild(input);
+      if (q.optionImages && q.optionImages[optIdx]) {
+        const im = document.createElement("img"); im.src = q.optionImages[optIdx]; im.alt = q.options[optIdx] || ""; im.className = "opt-img";
+        row.appendChild(im);
+      }
+      row.appendChild(withEn(el("span", "opt-txt", optLabel(q, optIdx)), enOpts && enOpts[optIdx]));
+      box.appendChild(row);
+    });
+    return {
+      read() {
+        const picked = [...box.querySelectorAll("input:checked")].map((i) => Number(i.value));
+        if (!picked.length) return null;
+        const right = picked.length === q.correct.size && picked.every((i) => q.correct.has(i));
+        return { right, picked, text: picked.map((i) => optLabel(q, i)).join(", ") };
+      },
+      reveal(res) {
+        box.querySelectorAll(".opt").forEach((row) => {
+          const input = row.querySelector("input");
+          const idx = Number(input.value);
+          input.disabled = true;
+          row.classList.add("locked");
+          if (q.correct.has(idx)) row.classList.add("correct");
+          else if (res.picked.includes(idx)) row.classList.add("wrong");
+        });
+      },
+    };
+  }
+
+  function mountMatch(q, box) {
+    const n = q.pairs.length;
+    const links = new Array(n).fill(-1);          // left i -> right j
+    let sel = 0, locked = false;
+    const enP = q.en && Array.isArray(q.en.pairs) ? q.en.pairs.map(pairOf) : null;
+    const L = el("div", "match-col"), R = el("div", "match-col");
+    const lb = [], rb = [];
+    const paint = () => {
+      lb.forEach((b, i) => { b.classList.toggle("sel", !locked && i === sel); b.dataset.k = links[i] >= 0 ? i + 1 : ""; });
+      rb.forEach((b) => { const i = links.indexOf(Number(b.dataset.j)); b.dataset.k = i >= 0 ? i + 1 : ""; });
+    };
+    q.pairs.forEach((p, i) => {
+      const b = withEn(el("button", "match-item", p[0]), enP && enP[i] && enP[i][0]); b.type = "button";
+      b.addEventListener("click", () => { if (locked) return; sel = i; sndClick(); paint(); });
+      lb.push(b); L.appendChild(b);
+    });
+    q.order.forEach((j) => {
+      const b = withEn(el("button", "match-item right", q.pairs[j][1]), enP && enP[j] && enP[j][1]); b.type = "button"; b.dataset.j = j;
+      b.addEventListener("click", () => {
+        if (locked) return;
+        const prev = links.indexOf(j);
+        if (prev >= 0) links[prev] = -1;
+        if (sel < 0) { paint(); return; }
+        links[sel] = j;
+        sel = links.findIndex((v) => v < 0);       // jump to the next unpaired item
+        sndClick(); paint();
+      });
+      rb.push(b); R.appendChild(b);
+    });
+    const wrap = el("div", "match"); wrap.append(L, R);
+    box.append(wrap, el("p", "muted hint", t("hMatch")));
+    paint();
+    const ok = (i) => links[i] >= 0 && q.pairs[links[i]][1] === q.pairs[i][1];
+    return {
+      read() {
+        if (links.some((v) => v < 0)) return null;
+        return { right: links.every((_, i) => ok(i)), picked: links.slice(), text: links.map((j, i) => `${q.pairs[i][0]} → ${q.pairs[j][1]}`).join("  ·  ") };
+      },
+      reveal() {
+        locked = true; paint();
+        lb.forEach((b, i) => b.classList.add(ok(i) ? "correct" : "wrong"));
+        rb.forEach((b) => { const i = links.indexOf(Number(b.dataset.j)); b.classList.add(i >= 0 && ok(i) ? "correct" : "wrong"); });
+      },
+    };
+  }
+
+  function mountOrder(q, box) {
+    let cur = q.order.slice(), locked = false;
+    const enI = q.en && Array.isArray(q.en.items) ? q.en.items : null;
+    const list = el("div", "order-list");
+    const paint = () => {
+      list.innerHTML = "";
+      cur.forEach((it, pos) => {
+        const row = el("div", "order-row");
+        row.appendChild(el("span", "order-n", String(pos + 1)));
+        row.appendChild(withEn(el("span", "order-txt", q.items[it]), enI && enI[it]));
+        const mk = (label, d) => {
+          const b = el("button", "order-btn", label); b.type = "button";
+          b.disabled = locked || pos + d < 0 || pos + d >= cur.length;
+          b.addEventListener("click", () => { [cur[pos], cur[pos + d]] = [cur[pos + d], cur[pos]]; sndClick(); paint(); });
+          return b;
+        };
+        row.append(mk("▲", -1), mk("▼", 1));
+        if (locked) row.classList.add(q.items[it] === q.items[pos] ? "correct" : "wrong");
+        list.appendChild(row);
+      });
+    };
+    paint();
+    box.append(list, el("p", "muted hint", t("hOrder")));
+    return {
+      read: () => ({ right: cur.every((it, pos) => q.items[it] === q.items[pos]), picked: cur.slice(), text: cur.map((it) => q.items[it]).join(" → ") }),
+      reveal() { locked = true; paint(); },
+    };
+  }
+
+  function mountFill(q, box) {
+    let val = "", locked = false, input = null;
+    const blank = document.querySelector("#q-text .blank");
+    const show = () => { if (blank) blank.textContent = val || "\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0"; };
+    const bank = el("div", "fill-bank");
+    if (q.options.length) {
+      const enO = q.en && q.en.options;
+      q.order.forEach((i) => {
+        const b = withEn(el("button", "fill-chip", q.options[i]), enO && enO[i]); b.type = "button"; b.dataset.i = i;
+        b.addEventListener("click", () => {
+          if (locked) return;
+          val = q.options[i]; sndClick(); show();
+          bank.querySelectorAll(".fill-chip").forEach((x) => x.classList.toggle("on", x === b));
+        });
+        bank.appendChild(b);
+      });
+      box.appendChild(bank);
+    } else {
+      input = document.createElement("input");
+      input.type = "text"; input.className = "fill-input"; input.autocomplete = "off"; input.autocapitalize = "off"; input.spellcheck = false;
+      input.placeholder = t("type");
+      input.addEventListener("input", () => { val = input.value; show(); });
+      box.appendChild(input);
+    }
+    const good = (v) => q.accept.some((a) => normTxt(a) === normTxt(v));
+    return {
+      read() { return normTxt(val) ? { right: good(val), picked: [val], text: val } : null; },
+      reveal(res) {
+        locked = true;
+        if (input) input.disabled = true;
+        if (blank) blank.classList.add(res.right ? "correct" : "wrong");
+        bank.querySelectorAll(".fill-chip").forEach((b) => {
+          const v = q.options[Number(b.dataset.i)];
+          if (good(v)) b.classList.add("correct"); else if (b.classList.contains("on")) b.classList.add("wrong");
+        });
+      },
+    };
+  }
+
+  function mountHotspot(q, box) {
+    const wrap = el("div", "hotspot");
+    const img = document.createElement("img"); img.src = q.image; img.alt = q.imageAlt || ""; img.draggable = false;
+    const pin = el("span", "hs-pin hidden", "📍"), ring = el("span", "hs-ring hidden");
+    wrap.append(img, pin, ring);
+    box.append(wrap, el("p", "muted hint", t("hSpot")));
+    let pt = null, locked = false;
+    wrap.addEventListener("click", (e) => {
+      if (locked) return;
+      const r = img.getBoundingClientRect();
+      pt = { x: ((e.clientX - r.left) / r.width) * 100, y: ((e.clientY - r.top) / r.height) * 100, ar: r.height / r.width };
+      pin.style.left = `${pt.x}%`; pin.style.top = `${pt.y}%`; pin.classList.remove("hidden");
+    });
+    const T = q.target;
+    return {
+      read() {
+        if (!pt) return null;
+        const right = Math.hypot(pt.x - T.x, (pt.y - T.y) * pt.ar) <= (T.r || 10);   // r is % of image width
+        return { right, picked: [Math.round(pt.x), Math.round(pt.y)], text: right ? "📍 ✓" : "📍 ✗" };
+      },
+      reveal(res) {
+        locked = true;
+        ring.style.left = `${T.x}%`; ring.style.top = `${T.y}%`; ring.style.width = `${(T.r || 10) * 2}%`;
+        ring.classList.remove("hidden"); ring.classList.add(res.right ? "ok" : "miss");
+      },
+    };
+  }
+  const MOUNTS = { choice: mountChoice, match: mountMatch, order: mountOrder, fill: mountFill, hotspot: mountHotspot };
+
   function renderQuestion() {
     const q = session.questions[session.idx];
     const n = session.questions.length;
@@ -889,31 +1182,34 @@
     const ttag = $("#q-topic");
     ttag.textContent = q.topic || "";
     ttag.classList.toggle("hidden", !q.topic);
+    const hasEn = !!q.en || (q.isBool && quizLang(activeQuiz) !== "en");
+    const enBtn = $("#btn-en");
+    enBtn.classList.toggle("hidden", !hasEn);
+    enBtn.setAttribute("aria-pressed", String(showEn()));
 
-    $("#q-text").textContent = q.question;
+    // question text (a fill question shows its blank inline)
+    const qt = $("#q-text");
+    qt.innerHTML = "";
+    if (q.kind === "fill") {
+      const parts = q.question.split(/_{2,}/);
+      qt.appendChild(document.createTextNode(parts[0]));
+      qt.appendChild(el("span", "blank", "\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0"));
+      qt.appendChild(document.createTextNode(parts.slice(1).join(" ___ ")));
+    } else qt.textContent = q.question;
+    const qen = $("#q-en");
+    qen.textContent = q.en && q.en.question && showEn() ? q.en.question : "";
+    qen.classList.toggle("hidden", !qen.textContent);
+
     let qi = $("#q-img");
-    if (q.image) {
-      if (!qi) { qi = document.createElement("img"); qi.id = "q-img"; qi.className = "q-img"; $("#q-text").after(qi); }
+    if (q.image && q.kind !== "hotspot") {
+      if (!qi) { qi = document.createElement("img"); qi.id = "q-img"; qi.className = "q-img"; qen.after(qi); }
       qi.src = q.image; qi.alt = q.imageAlt || ""; qi.classList.remove("hidden");
     } else if (qi) qi.classList.add("hidden");
-    const isMulti = q.type === "multiple";
+
     const opts = $("#q-options");
     opts.innerHTML = "";
-    opts.classList.toggle("img-opts", !!q.optionImages);
-    q.order.forEach((optIdx) => {
-      const row = el("label", "opt");
-      const input = document.createElement("input");
-      input.type = isMulti ? "checkbox" : "radio";
-      input.name = "opt";
-      input.value = optIdx;
-      row.appendChild(input);
-      if (q.optionImages && q.optionImages[optIdx]) {
-        const im = document.createElement("img"); im.src = q.optionImages[optIdx]; im.alt = q.options[optIdx] || ""; im.className = "opt-img";
-        row.appendChild(im);
-      }
-      row.appendChild(el("span", null, q.options[optIdx]));
-      opts.appendChild(row);
-    });
+    opts.className = `options kind-${q.kind}`;
+    ui = (MOUNTS[q.kind] || mountChoice)(q, opts);
 
     const fb = $("#q-feedback");
     fb.className = "feedback hidden";
@@ -923,47 +1219,59 @@
     $("#btn-next").classList.add("hidden");
     $("#btn-next").textContent = session.idx === n - 1 ? t("finish") : t("next");
     $("#btn-pause").classList.toggle("hidden", !session.pausable);
+    const bet = $("#btn-bet");
+    bet.classList.toggle("hidden", !!session.cfg.challenge);
+    bet.setAttribute("aria-pressed", "false");
+    bet.textContent = "🤔 Not sure";
+    bet.disabled = false;
+    paintCombo();
     mascot("start");
+    RQ.hooks.onQuestion.forEach((fn) => { try { fn(q, session); } catch (e) { console.error(e); } });
   }
 
-  function selectedIndices() {
-    return [...document.querySelectorAll('#q-options input:checked')].map((i) => Number(i.value));
+  function paintCombo() {
+    const c = $("#q-combo");
+    c.classList.toggle("hidden", session.combo < 2);
+    c.textContent = session.fever ? `🔥 FEVER x${session.combo} · 2× XP` : `🔥 x${session.combo}`;
+    document.body.classList.toggle("fever", !!session.fever);
   }
 
   function checkAnswer() {
     const q = session.questions[session.idx];
-    const picked = new Set(selectedIndices());
-    if (!picked.size) { return; }
+    if (session.answers[session.idx]) return;
+    const res = ui && ui.read();
+    if (!res) return;
 
-    const correct = q.correct;
-    const isRight = picked.size === correct.size && [...picked].every((i) => correct.has(i));
-    session.answers[session.idx] = { picked: [...picked], right: isRight };
+    const isRight = res.right;
+    const sure = $("#btn-bet").getAttribute("aria-pressed") === "true";
+    session.answers[session.idx] = { picked: res.picked, right: isRight, text: res.text, sure };
     if (isRight) session.score += 1;
+    session.sure = sure;                                   // read by the XP hook (2× if right, small penalty if wrong)
+    session.combo = isRight ? session.combo + 1 : 0;
+    session.bestCombo = Math.max(session.bestCombo | 0, session.combo);
+    const wasFever = session.fever;
+    session.fever = session.combo >= 5;
+    if (session.fever && !wasFever) { progress.fevers = (progress.fevers | 0) + 1; burstConfetti(140, 0.5); sndWin(); }
+    if (sure) { if (isRight) progress.sureRight = (progress.sureRight | 0) + 1; else progress.sureWrong = (progress.sureWrong | 0) + 1; }
+    $("#btn-bet").disabled = true;
 
-    // lock + colour options
-    document.querySelectorAll("#q-options .opt").forEach((row) => {
-      const input = row.querySelector("input");
-      const idx = Number(input.value);
-      input.disabled = true;
-      row.classList.add("locked");
-      if (correct.has(idx)) row.classList.add("correct");
-      else if (picked.has(idx)) row.classList.add("wrong");
-    });
+    ui.reveal(res);
+    markQuestion(q, isRight);
 
     const fb = $("#q-feedback");
     fb.className = `feedback ${isRight ? "right" : "wrong"}`;
     fb.innerHTML = "";
     fb.appendChild(el("span", "verdict", isRight ? t("right") : t("wrong")));
     if (session.cfg.instant || !isRight) {
-      const correctText = [...correct].map((i) => q.options[i]).join(", ");
-      if (!isRight) fb.appendChild(el("div", null, `${t("correctIs")} ${correctText}`));
-      if (q.explanation) fb.appendChild(el("div", "rexp", q.explanation));
+      if (!isRight) fb.appendChild(el("div", null, `${t("correctIs")} ${correctText(q)}`));
+      if (q.explanation) fb.appendChild(withEn(el("div", "rexp", q.explanation), q.en && q.en.explanation));
     }
     fb.classList.remove("hidden");
 
     if (isRight) { sndRight(); mascot("right"); burstConfetti(70); }
     else { sndWrong(); mascot("wrong"); }
     RQ.hooks.onAnswer.forEach((fn) => { try { fn(q, isRight, session); } catch (e) { console.error(e); } });
+    paintCombo();
 
     $("#q-score").textContent = `⭐ ${session.score}`;
     $("#btn-check").classList.add("hidden");
@@ -980,7 +1288,7 @@
   }
 
   function nextQuestion() {
-    if (session.idx < session.questions.length - 1) {
+    if (!session.over && session.idx < session.questions.length - 1) {
       session.idx += 1;
       renderQuestion();
     } else {
@@ -990,7 +1298,7 @@
 
   function finish() {
     clearInterval(timerHandle);
-    document.body.classList.remove("challenge");
+    document.body.classList.remove("challenge", "fever", "boss");
     if (activeQuiz && activeQuiz.id && session.pausable) clearPaused(activeQuiz.id);
     const total = session.questions.length;
     const answered = session.answers.filter(Boolean).length;
@@ -1010,7 +1318,9 @@
     meta.innerHTML = "";
     meta.appendChild(el("span", null, `${t("answered")} ${answered}/${total}`));
     meta.appendChild(el("span", null, `${t("time")} ${Math.floor(timeSec / 60)}m ${timeSec % 60}s`));
-    meta.appendChild(el("span", null, session.cfg.challenge ? "⚡ Challenge" : session.cfg.fixMode ? "🩹 Fix my mistakes" : session.cfg.difficulty === "all" ? "All levels" : session.cfg.difficulty));
+    meta.appendChild(el("span", null, session.cfg.label || (session.cfg.challenge ? "⚡ Challenge" : session.cfg.fixMode ? "🩹 Fix my mistakes" : session.cfg.difficulty === "all" ? "All levels" : session.cfg.difficulty)));
+    if (session.bestCombo >= 3) meta.appendChild(el("span", null, `🔥 best combo x${session.bestCombo}`));
+    $("#res-extra").innerHTML = "";
 
     let earnedAwards = [];
     if (!session.cfg.noRecord) {
@@ -1018,6 +1328,11 @@
         score: session.score, total, pct, date: Date.now(), timeSec
       });
       earnedAwards = recordResult();
+    } else if (session.cfg.countTotals) {
+      // mixed / boss / friend sessions: no best score or history, but the answers still count
+      progress.totalCorrect += session.answers.filter((a) => a && a.right).length;
+      progress.totalAnswered += answered;
+      saveProgress();
     }
     RQ.hooks.onFinish.forEach((fn) => { try { fn(session, activeQuiz, pct); } catch (e) { console.error(e); } });
     earnedAwards.push(...syncAwards()); // modules may have just qualified new awards
@@ -1037,15 +1352,15 @@
       const ans = session.answers[i];
       const right = ans && ans.right;
       const item = el("div", `review-item ${right ? "right-item" : "wrong-item"}`);
-      item.appendChild(el("div", "rq", `${i + 1}. ${q.question}`));
+      item.appendChild(withEn(el("div", "rq", `${i + 1}. ${q.question}`), q.en && q.en.question));
       if (q.image) { const im = document.createElement("img"); im.src = q.image; im.alt = q.imageAlt || ""; im.className = "q-img small"; item.appendChild(im); }
-      const correctText = [...q.correct].map((k) => q.options[k]).join(", ");
-      const yourText = ans && ans.picked.length
-        ? ans.picked.map((k) => q.options[k]).join(", ") : t("skipped");
-      const yr = el("div", `ra ${right ? "good" : "bad"}`, `${t("your")} ${yourText}`);
+      const yourText = !ans ? t("skipped")
+        : ans.text != null ? ans.text
+        : q.kind === "choice" && Array.isArray(ans.picked) ? ans.picked.map((k) => optLabel(q, k)).join(", ") : "";
+      const yr = el("div", `ra ${right ? "good" : "bad"}`, `${t("your")} ${yourText}${ans && ans.sure ? " 😎" : ""}`);
       item.appendChild(yr);
-      if (!right) item.appendChild(el("div", "ra good", `${t("corr")} ${correctText}`));
-      if (q.explanation) item.appendChild(el("div", "rexp", q.explanation));
+      if (!right) item.appendChild(el("div", "ra good", `${t("corr")} ${correctText(q)}`));
+      if (q.explanation) item.appendChild(withEn(el("div", "rexp", q.explanation), q.en && q.en.explanation));
       list.appendChild(item);
     });
   }
@@ -1054,6 +1369,7 @@
   function readConfig() {
     return {
       count: Number($("#cfg-count").value),
+      scope: $("#cfg-scope").value || "all",
       difficulty: $("#cfg-difficulty").value,
       topic: $("#cfg-topic").value,
       shuffle: $("#cfg-shuffle").checked,
@@ -1065,7 +1381,7 @@
 
   // ---------------- Load dialog: sample JSON, upload quiz JSON, upload PDF book ----------------
   const SAMPLE_QUIZ = {
-    _readme: "Raayan Quizz sample. Keep schemaVersion=1. 'answer' is an option INDEX (0-based) for single, an array of indexes for multiple, and true/false for boolean. Fields starting with _ are ignored. Full schema: schema/quiz.schema.json",
+    _readme: "Raayan Quizz sample. Keep schemaVersion=1. Types: single (answer = option INDEX, 0-based), multiple (answer = array of indexes), boolean (answer = true/false), match (pairs), fill (___ in the question + answer text), order (items in the correct order), hotspot (image + target). Optional 'en' gives an English helper line for Hindi/Kannada questions. Optional 'cards' are warm-up flashcards. Fields starting with _ are ignored. Full schema: schema/quiz.schema.json",
     schemaVersion: 1,
     id: "my-first-quiz",
     title: "My First Quiz",
@@ -1088,6 +1404,25 @@
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Iceberg_in_the_Arctic_with_its_underside_exposed.jpg/320px-Iceberg_in_the_Arctic_with_its_underside_exposed.jpg",
         imageAlt: "An iceberg", options: ["Steam", "Ice", "Rain", "Dew"], answer: 1,
         explanation: "Optional 'image' shows a picture under the question; 'optionImages' can give one picture per option." },
+      { id: "q5", type: "match", difficulty: "simple", topic: "Animals", question: "Match each animal to its home.",
+        pairs: [["Lion", "Den"], ["Bird", "Nest"], ["Bee", "Hive"], ["Horse", "Stable"]],
+        explanation: "'match' has 3-6 pairs: [left, right]. The right column is shuffled for the player." },
+      { id: "q6", type: "fill", difficulty: "simple", topic: "Water", question: "Water boils at ___ °C.",
+        options: ["0", "50", "100", "150"], answer: "100",
+        explanation: "'fill' puts ___ in the question. 'answer' is the text (or a list of accepted texts). 'options' is an optional word bank; without it the player types." },
+      { id: "q7", type: "order", difficulty: "tough", topic: "Life cycles", question: "Put the butterfly's life cycle in order.",
+        items: ["Egg", "Caterpillar", "Pupa", "Butterfly"],
+        explanation: "'order' lists 3-6 items in the CORRECT order; the app shuffles them." },
+      { id: "q8", type: "hotspot", difficulty: "simple", topic: "Pictures", question: "Tap the owl's left eye.",
+        image: "favicon.svg", target: { x: 37.5, y: 52, r: 14 },
+        explanation: "'hotspot' needs an image and a target: x/y are % from the left/top, r is the radius in % of the image width." },
+      { id: "q9", type: "single", difficulty: "simple", topic: "Hindi", question: "सूरज किस दिशा में उगता है?",
+        options: ["पूर्व", "पश्चिम", "उत्तर", "दक्षिण"], answer: 0, explanation: "सूरज पूर्व में उगता है।",
+        en: { question: "In which direction does the Sun rise?", options: ["East", "West", "North", "South"], explanation: "The Sun rises in the east." } },
+    ],
+    cards: [
+      { front: "Red Planet", back: "Mars — it looks red because of rusty iron dust." },
+      { front: "Even number", back: "A number you can share equally between two, like 4 or 10." },
     ],
   };
   function quickValidate(d) {
@@ -1099,10 +1434,17 @@
     if (!Array.isArray(d.questions) || !d.questions.length) return e.concat("questions must be a non-empty array");
     d.questions.slice(0, 500).forEach((q, i) => {
       const tag = `Q${i + 1}`;
-      if (!["single", "multiple", "boolean"].includes(q.type)) e.push(`${tag}: type must be single | multiple | boolean`);
+      if (!["single", "multiple", "boolean", "match", "fill", "order", "hotspot"].includes(q.type)) e.push(`${tag}: type must be single | multiple | boolean | match | fill | order | hotspot`);
       if (!q.question) e.push(`${tag}: missing question`);
       if (!q.explanation) e.push(`${tag}: missing explanation`);
       if (q.type === "boolean") { if (typeof q.answer !== "boolean") e.push(`${tag}: boolean answer must be true/false`); }
+      else if (q.type === "match") { if (!Array.isArray(q.pairs) || q.pairs.length < 2) e.push(`${tag}: match needs 'pairs' with 2+ [left, right] items`); }
+      else if (q.type === "order") { if (!Array.isArray(q.items) || q.items.length < 2) e.push(`${tag}: order needs 'items' (2+ in the correct order)`); }
+      else if (q.type === "fill") {
+        if (!/_{2,}/.test(q.question || "")) e.push(`${tag}: fill question needs a ___ blank`);
+        if (q.answer == null || q.answer === "") e.push(`${tag}: fill needs an 'answer' text`);
+      }
+      else if (q.type === "hotspot") { if (!q.image || !q.target || typeof q.target.x !== "number") e.push(`${tag}: hotspot needs 'image' and 'target' {x, y, r}`); }
       else {
         if (!Array.isArray(q.options) || q.options.length < 2) e.push(`${tag}: options needs 2+ items`);
         const idx = Array.isArray(q.answer) ? q.answer : [q.answer];
@@ -1136,6 +1478,22 @@
     return row;
   }
   function closeLoad() { $("#load-dlg").classList.add("hidden"); }
+  // one entry point for any quiz the user brings (file, pasted JSON/CSV, share link)
+  async function acceptQuiz(raw, { save = true } = {}) {
+    const errs = quickValidate(raw);
+    if (errs.length) { alert("This quiz has problems:\n• " + errs.slice(0, 6).join("\n• ") + "\n\nDownload the sample from the Load dialog to see the expected shape."); return false; }
+    if (save && window.RQStore) {
+      try {
+        await RQStore.put("quizzes", { id: raw.id, title: raw.title, subject: raw.subject, chapter: raw.chapter, topic: raw.topic,
+          grade: raw.grade, board: raw.board, count: raw.questions.length, quiz: raw, addedAt: Date.now() });
+        await refreshIndex();
+      } catch { /* storage unavailable: still playable once */ }
+    }
+    closeLoad();
+    activeQuiz = normalizeQuiz(raw);
+    openSetup();
+    return true;
+  }
   async function onPdfUpload(e) {
     e.preventDefault();
     const file = $("#pdf-file").files[0];
@@ -1205,6 +1563,17 @@
     });
     $("#btn-check").addEventListener("click", checkAnswer);
     $("#btn-next").addEventListener("click", nextQuestion);
+    $("#btn-bet").addEventListener("click", (e) => {
+      const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
+      e.currentTarget.setAttribute("aria-pressed", String(on));
+      e.currentTarget.textContent = on ? "😎 Sure! 2× XP" : "🤔 Not sure";
+      sndClick();
+    });
+    $("#btn-en").addEventListener("click", () => {
+      try { localStorage.setItem("raayan-quizz:show-en", showEn() ? "off" : "on"); } catch {}
+      if (session && !session.answers[session.idx]) renderQuestion();
+      else $("#btn-en").setAttribute("aria-pressed", String(showEn()));
+    });
     $("#btn-pause").addEventListener("click", pauseSession);
     $("#btn-quit").addEventListener("click", () => {
       if (session && session.pausable) { pauseSession(); return; } // never lose an all-questions run
@@ -1229,20 +1598,9 @@
       const file = e.target.files[0];
       if (!file) return;
       const reader = new FileReader();
-      reader.onload = async () => {
-        try {
-          const raw = JSON.parse(reader.result);
-          const errs = quickValidate(raw);
-          if (errs.length) { alert("This quiz JSON has problems:\n• " + errs.slice(0, 6).join("\n• ") + "\n\nDownload the sample from the Load dialog to see the expected shape."); return; }
-          if ($("#load-save").checked && window.RQStore) {
-            await RQStore.put("quizzes", { id: raw.id, title: raw.title, subject: raw.subject, chapter: raw.chapter, topic: raw.topic,
-              grade: raw.grade, board: raw.board, count: raw.questions.length, quiz: raw, addedAt: Date.now() });
-            await refreshIndex();
-          }
-          closeLoad();
-          activeQuiz = normalizeQuiz(raw);
-          openSetup();
-        } catch (err) { alert("Invalid quiz JSON: " + err.message); }
+      reader.onload = () => {
+        try { acceptQuiz(JSON.parse(reader.result), { save: $("#load-save").checked }); }
+        catch (err) { alert("Invalid quiz JSON: " + err.message); }
       };
       reader.readAsText(file);
       e.target.value = "";
@@ -1279,7 +1637,8 @@
     burstConfetti, sndRight, sndWrong, sndWin, sndClick,
     categoryOf, categoryList, subjectIcon, isDemoMeta, chapterNum, playableQuizzes, shelfOk, chosenShelves,
     fetchQuiz, normalizeQuiz, openSetup, startSession, renderHome, finish,
-    loadHistory, refreshIndex,
+    loadHistory, refreshIndex, qStats, loadQP, mulberry32, correctText, quickValidate, downloadJson,
+    openCategory, openSubject, readConfig, quizLang, acceptQuiz, SAMPLE_QUIZ,
   });
   // live state must be real accessors (Object.assign would snapshot getter values)
   Object.defineProperties(RQ, {
@@ -1301,9 +1660,11 @@
       const open = (sel) => { const n = document.querySelector(sel); return n && !n.classList.contains("hidden"); };
       if (open("#rd-zoomed")) { document.getElementById("rz-close").click(); return; }
       if (open("#reader")) { document.getElementById("rd-close").click(); return; }
-      const dlg = document.querySelector("#profile-dlg, #parent-dlg"); if (dlg) { dlg.remove(); return; }
+      const words = document.querySelector(".words-panel"); if (words && RQ.fun) { RQ.fun.closeWords(); return; }
+      const dlg = document.querySelector(".pdlg:not(#load-dlg)"); if (dlg) { dlg.remove(); return; }
       if (open("#load-dlg")) { document.getElementById("load-close").click(); return; }
       if (open("#view-quiz")) { document.getElementById("btn-quit").click(); return; }
+      if (open("#view-cards")) { openSetup(); return; }
       if (open("#view-setup")) { if (currentCat && currentSubject) openSubject(currentCat, currentSubject); else navTo("home"); return; }
       if (open("#view-subject")) { openCategory(currentCat); return; }
       if (!open("#view-home")) { navTo("home"); return; }

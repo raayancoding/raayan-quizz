@@ -1,0 +1,4959 @@
+{
+ "schemaVersion": 1,
+ "id": "science-ch38-respiratory-system",
+ "title": "Inside Us: Respiratory System",
+ "subject": "Science",
+ "grade": 4,
+ "sourceDir": "output/Science/38_Inside-Us-Respiratory-System",
+ "chapter": "38. Inside Us: Respiratory System",
+ "topic": "Full Chapter",
+ "description": "Breathing versus respiration, the organs on the path of a breath, gas exchange in the alveoli, how the diaphragm and ribs move air, exercise, and keeping our lungs and shared air healthy.",
+ "tags": [
+  "science",
+  "grade4",
+  "respiratory-system",
+  "breathing",
+  "lungs",
+  "alveoli",
+  "diaphragm",
+  "clean-air"
+ ],
+ "cards": [
+  {
+   "front": "Why do we need oxygen?",
+   "back": "Inside our cells, nutrients are used to release energy — and this needs a steady supply of oxygen."
+  },
+  {
+   "front": "Breathing vs respiration",
+   "back": "Breathing = taking air in and pushing it out. Respiration = cells using the oxygen to release energy from food."
+  },
+  {
+   "front": "What does the nose do?",
+   "back": "Hairs and sticky mucus filter dust and germs; narrow, curved passages warm and moisten the air."
+  },
+  {
+   "front": "Pharynx and larynx",
+   "back": "Pharynx: short passage shared by air and food. Larynx (voice box): vocal cords vibrate as air passes to make sound."
+  },
+  {
+   "front": "Windpipe (trachea)",
+   "back": "The tube that carries air towards the lungs. C-shaped rings of cartilage stop it from collapsing."
+  },
+  {
+   "front": "Bronchi and bronchioles",
+   "back": "The windpipe divides into two bronchi (one per lung). Inside the lungs they branch into many smaller bronchioles."
+  },
+  {
+   "front": "Path of one breath",
+   "back": "Nose → Pharynx → Larynx → Windpipe → Bronchi → Bronchioles → Alveoli"
+  },
+  {
+   "front": "Gas exchange",
+   "back": "In the alveoli, oxygen passes into the blood and carbon dioxide passes out, across the thin walls of capillaries."
+  },
+  {
+   "front": "Why millions of tiny alveoli?",
+   "back": "Like many small balloons, they give a much larger surface area for gas exchange than one big sac."
+  },
+  {
+   "front": "Breathing in (inhalation)",
+   "back": "Diaphragm contracts, moves down and flattens; ribs rise; chest has more room; lungs expand and fill with air."
+  },
+  {
+   "front": "Breathing out (exhalation)",
+   "back": "Diaphragm relaxes, moves up into a dome; ribs fall back; chest space shrinks; air is pushed out."
+  },
+  {
+   "front": "Breathing and exercise",
+   "back": "Working muscles need more energy, so breathing gets faster and deeper and the heart beats faster. Blood carries the oxygen."
+  },
+  {
+   "front": "When breathing is difficult",
+   "back": "Asthma narrows the airways; pneumonia is a lung infection; smoke, dust and pollution can trigger symptoms. Tell an adult."
+  },
+  {
+   "front": "Small actions, shared air",
+   "back": "Avoid smoke, ventilate rooms, don't burn waste, walk/cycle/use public transport, switch off idling engines."
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "At the start of the chapter, an ironsmith opens and squeezes an old tool to make the fire burn more strongly. What is this tool called?",
+   "options": [
+    "Bellows",
+    "Furnace",
+    "An anvil",
+    "Tongs"
+   ],
+   "answer": 0,
+   "explanation": "The old tool is a bellows. Each squeeze pushes air towards the fire so that it burns more strongly.",
+   "source": "book:page1"
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "Why does the ironsmith have to open and squeeze the bellows again and again?",
+   "options": [
+    "To keep pulling smoke away from the fire",
+    "To keep pushing air towards the fire",
+    "To keep the hot iron from melting",
+    "To keep the coal from burning away"
+   ],
+   "answer": 1,
+   "explanation": "A fire needs a steady supply of air. One squeeze gives only one puff, so the bellows must move again and again — just like your breathing.",
+   "source": "book:page1"
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "Which two body systems had you already met before this chapter?",
+   "options": [
+    "The digestive and circulatory systems",
+    "The excretory and circulatory systems",
+    "The digestive and excretory systems",
+    "The nervous and digestive systems"
+   ],
+   "answer": 2,
+   "explanation": "The chapter opens by recalling the digestive system (breaks down food) and the excretory system (removes wastes).",
+   "source": "book:page2"
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "What did the digestive system do with the food you ate?",
+   "options": [
+    "Turned it straight into oxygen",
+    "Pushed it out of the body as waste",
+    "Carried it around in the blood",
+    "Broke it down into nutrients"
+   ],
+   "answer": 3,
+   "explanation": "The digestive system breaks food down into nutrients the body can use. Removing wastes is the excretory system's job.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "What is the job of the excretory system?",
+   "options": [
+    "Removing wastes the body no longer needs",
+    "Breaking food down into useful nutrients",
+    "Carrying oxygen to every part of the body",
+    "Releasing energy from food inside cells"
+   ],
+   "answer": 0,
+   "explanation": "The excretory system helps remove wastes your body no longer needs. Breaking down food belongs to the digestive system.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Why We Need Oxygen",
+   "question": "Inside your cells, nutrients are used to release energy. What does this process need?",
+   "options": [
+    "Mucus",
+    "Oxygen",
+    "Cartilage",
+    "Carbon dioxide"
+   ],
+   "answer": 1,
+   "explanation": "Releasing energy from nutrients needs oxygen. Carbon dioxide is the gas that leaves the body, not the one the cells need.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Why We Need Oxygen",
+   "question": "What happens when your cells do not get a steady supply of oxygen?",
+   "options": [
+    "They cannot take in enough nutrients",
+    "They release far too much energy",
+    "They cannot release enough energy",
+    "They begin to store up extra air"
+   ],
+   "answer": 2,
+   "explanation": "Without a steady supply of oxygen, cells cannot release enough energy to keep the body working.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q8",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Why We Need Oxygen",
+   "question": "Breaking food down into nutrients is all your body needs to do to get energy from it.",
+   "answer": false,
+   "explanation": "Breaking down food is 'only part of the story'. The nutrients must then be used inside cells to release energy, and that needs oxygen.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q9",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "Energy is released from nutrients inside your cells.",
+   "answer": true,
+   "explanation": "The chapter says that inside your cells, nutrients are used to release energy — a process that needs oxygen.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "According to the chapter, where does oxygen's journey into your body begin?",
+   "options": [
+    "With every meal you eat",
+    "With every beat of your heart",
+    "With every sip of water",
+    "With every breath you take"
+   ],
+   "answer": 3,
+   "explanation": "'The answer begins with every breath you take.' Breathing brings in the air that carries oxygen.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Why We Need Oxygen",
+   "question": "The chapter compares breathing to the ironsmith's bellows. What do the two have in common?",
+   "options": [
+    "Both move air again and again",
+    "Both make heat by burning coal",
+    "Both store air to use much later",
+    "Both work only when squeezed by hand"
+   ],
+   "answer": 0,
+   "explanation": "Breathing is 'the very same simple movement' as the bellows: air is taken in and pushed out, again and again.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Why We Need Oxygen",
+   "question": "The bellows keeps a fire burning. In the same way, what does every breath help to keep going?",
+   "options": [
+    "Your voice",
+    "Your body",
+    "The windpipe",
+    "The alveoli"
+   ],
+   "answer": 1,
+   "explanation": "The closing paragraph says: just like the bellows keeps the fire burning, every breath helps keep your body going.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q13",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Why We Need Oxygen",
+   "question": "Which TWO things do your cells need in order to release energy?",
+   "options": [
+    "Nutrients from food",
+    "Oxygen from the air",
+    "Dust from the air",
+    "Mucus from the nose"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Cells use nutrients (from digested food) together with oxygen (from breathed-in air) to release energy. Dust and mucus play no part in it.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q14",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Why We Need Oxygen",
+   "question": "A Wonder Junction asks if your body could store up extra air for later, the way it stores extra food as fat. Which idea from the chapter helps you answer it?",
+   "options": [
+    "Cells need a steady supply of mucus",
+    "Lungs can hold a full week of air",
+    "Cells need a steady supply of oxygen",
+    "Body fat can be turned into oxygen"
+   ],
+   "answer": 2,
+   "explanation": "The chapter stresses a STEADY supply of oxygen, and the bellows must move again and again. That is why we keep breathing instead of 'saving up' air.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q15",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "Through which body system does every breath make its 'remarkable journey'?",
+   "options": [
+    "The circulatory system",
+    "The excretory system",
+    "The digestive system",
+    "The respiratory system"
+   ],
+   "answer": 3,
+   "explanation": "Air travels through the respiratory system — the nose, air tubes and lungs.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q16",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Why We Need Oxygen",
+   "question": "Inside your cells, nutrients are used to release ___.",
+   "options": [
+    "energy",
+    "oxygen",
+    "wastes",
+    "mucus"
+   ],
+   "answer": "energy",
+   "explanation": "Cells use nutrients, with the help of oxygen, to release energy that keeps the body working.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q17",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Why We Need Oxygen",
+   "question": "The end of the chapter sums up what one breath does for you. Put these events in order.",
+   "items": [
+    "Air moves into your lungs",
+    "Oxygen enters your blood",
+    "Blood carries oxygen to your cells",
+    "Cells release energy"
+   ],
+   "explanation": "Air fills the lungs → oxygen passes into the blood → blood carries it to the cells → the cells use it to release energy.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q18",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Why We Need Oxygen",
+   "question": "According to the chapter's ending, oxygen from the air enters your blood and helps your cells release energy.",
+   "answer": true,
+   "explanation": "The summary says: 'Oxygen from the air then enters your blood and helps your cells release energy.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q19",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Why We Need Oxygen",
+   "question": "Which sentence best explains WHY your body needs to breathe at all?",
+   "options": [
+    "Lungs use oxygen to break food into nutrients",
+    "Cells use oxygen to release energy from food",
+    "Blood uses air to push wastes out of the body",
+    "Bones use air to keep the chest in its shape"
+   ],
+   "answer": 1,
+   "explanation": "Breathing brings in oxygen, and cells need that oxygen to release energy from nutrients. Food is broken down by the digestive system, not the lungs.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q20",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Why We Need Oxygen",
+   "question": "The chapter says a fire can keep burning without any fresh supply of air, just as cells can work without oxygen.",
+   "answer": false,
+   "explanation": "It says the opposite: a fire needs a steady supply of air to keep burning, and cells need a steady supply of oxygen to release energy.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q21",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "What is breathing?",
+   "options": [
+    "Releasing energy from food in the cells",
+    "Carrying oxygen around in the blood",
+    "Taking air in and pushing it back out",
+    "Breaking food down into nutrients"
+   ],
+   "answer": 2,
+   "explanation": "Breathing is the action itself — taking air in, then pushing it back out, again and again.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q22",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "What is respiration?",
+   "options": [
+    "Moving air into and out of the lungs",
+    "Filtering dust and germs out of the air",
+    "Making sound with the vocal cords",
+    "Using oxygen in cells to release energy"
+   ],
+   "answer": 3,
+   "explanation": "Respiration happens inside the cells, where oxygen from the air is used to release energy from food.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q23",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "Where in your body does respiration happen?",
+   "options": [
+    "Deep inside your cells",
+    "Only inside your nose",
+    "Only inside the windpipe",
+    "Between the ribs and the lungs"
+   ],
+   "answer": 0,
+   "explanation": "Respiration is 'what happens next, deep inside your cells', after breathing has brought the oxygen in.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q24",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "Breathing and respiration mean exactly the same thing.",
+   "answer": false,
+   "explanation": "They sound alike but differ: breathing moves air in and out; respiration uses the oxygen inside cells to release energy.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q25",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "Breathing is how you get the oxygen into your body.",
+   "answer": true,
+   "explanation": "'Breathing is how you get the oxygen in. Respiration is what your body does with it once it is there.'",
+   "source": "book:page2"
+  },
+  {
+   "id": "q26",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breathing and Respiration",
+   "question": "Riya says, 'Respiration is just a fancy word for breathing in and out.' What is the best correction?",
+   "options": [
+    "Respiration is what the nose does with dust",
+    "Respiration is what cells do with the oxygen",
+    "Respiration is another word for breathing out",
+    "Respiration is the movement of the rib cage"
+   ],
+   "answer": 1,
+   "explanation": "Breathing is the in-and-out movement of air. Respiration is the next step: cells using that oxygen to release energy from food.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q27",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "Breathing is how you get the oxygen in; ___ is what your body does with it once it is there.",
+   "options": [
+    "circulation",
+    "digestion",
+    "respiration",
+    "excretion"
+   ],
+   "answer": "respiration",
+   "explanation": "Respiration is the use of oxygen inside the cells to release energy from food.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q28",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing and Respiration",
+   "question": "Which of these correctly orders the two processes?",
+   "options": [
+    "Respiration first, then breathing in the cells",
+    "Both happen together inside the windpipe",
+    "Respiration in the nose, then breathing in cells",
+    "Breathing first, then respiration in the cells"
+   ],
+   "answer": 3,
+   "explanation": "Air must first be breathed in; only then can the oxygen reach the cells, where respiration releases energy.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q29",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing and Respiration",
+   "question": "Respiration is compared to something that 'needs a steady supply of air to keep burning'. What is it?",
+   "options": [
+    "A fire",
+    "A candle wick",
+    "A kite",
+    "A balloon"
+   ],
+   "answer": 0,
+   "explanation": "Cells releasing energy with oxygen are compared to a fire that needs a steady supply of air to keep burning.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q30",
+   "type": "multiple",
+   "difficulty": "tricky",
+   "topic": "Breathing and Respiration",
+   "question": "Which of these describe BREATHING (not respiration)? Select all that apply.",
+   "options": [
+    "Taking air into the body",
+    "Releasing energy from food",
+    "Pushing air back out",
+    "Happening deep inside the cells"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Breathing is taking air in and pushing it out. Releasing energy deep inside the cells is respiration.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q31",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Breathing and Respiration",
+   "question": "Match each body process to what it does.",
+   "pairs": [
+    [
+     "Breathing",
+     "Takes air in and pushes it out"
+    ],
+    [
+     "Respiration",
+     "Releases energy from food in cells"
+    ],
+    [
+     "Digestion",
+     "Breaks food down into nutrients"
+    ],
+    [
+     "Excretion",
+     "Removes wastes from the body"
+    ]
+   ],
+   "explanation": "Breathing moves air; respiration releases energy in cells; digestion breaks down food; excretion removes wastes.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q32",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "In the first 'Try it!' investigation, where do you place your hands?",
+   "options": [
+    "Both hands on the front of your throat",
+    "One on your chest and one on your abdomen",
+    "One on your nose and one on your chest",
+    "Both hands flat against your back"
+   ],
+   "answer": 1,
+   "explanation": "You sit quietly with one hand on your chest and one on your abdomen to feel what moves as you breathe.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q33",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing and Respiration",
+   "question": "In that investigation, after breathing normally, what do you do next?",
+   "options": [
+    "Hold your breath for one minute",
+    "Run on the spot for one minute",
+    "Take three slightly deeper breaths",
+    "Hum a note with fingers on your throat"
+   ],
+   "answer": 2,
+   "explanation": "After noticing normal breathing, you take three slightly deeper breaths and notice what changes.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q34",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Breathing and Respiration",
+   "question": "Respiration takes place in the windpipe, where air is pushed in and out.",
+   "answer": false,
+   "explanation": "Pushing air in and out is breathing. Respiration takes place deep inside the cells, where oxygen is used to release energy.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q35",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breathing and Respiration",
+   "question": "Which of these is an example of RESPIRATION rather than breathing?",
+   "options": [
+    "Your chest rising as air flows into the lungs",
+    "Air sliding down the windpipe to the bronchi",
+    "Blowing warm air out onto your open palm",
+    "Leg-muscle cells using oxygen to release energy"
+   ],
+   "answer": 3,
+   "explanation": "Only the cells using oxygen to release energy is respiration. The other three are all about moving air — that is breathing.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q36",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing and Respiration",
+   "question": "The investigation asks why your chest moves when you breathe. Which fact from the chapter explains it?",
+   "options": [
+    "The lungs expand and the rib cage rises",
+    "The stomach fills and the ribs shrink",
+    "The heart swells and the ribs harden",
+    "The windpipe bends and the lungs fold"
+   ],
+   "answer": 0,
+   "explanation": "When you breathe in, the lungs expand and fill with air and the rib cage rises slightly — so you feel your chest move.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q37",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Breathing and Respiration",
+   "question": "In respiration, the oxygen from breathed-in air is used to release energy from your food.",
+   "answer": true,
+   "explanation": "That is exactly how the chapter defines respiration: oxygen is used inside cells to release energy from food.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q38",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "Through which part does air usually enter the body first?",
+   "options": [
+    "Larynx",
+    "Nose",
+    "Pharynx",
+    "Trachea"
+   ],
+   "answer": 1,
+   "explanation": "Air usually enters through the nose first, then crosses the pharynx.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q39",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "What catches dust and germs just inside the nose?",
+   "options": [
+    "Rings of firm cartilage",
+    "Folds called vocal cords",
+    "Tiny hairs and sticky mucus",
+    "Tiny sacs called alveoli"
+   ],
+   "answer": 2,
+   "explanation": "Tiny hairs and a thin, sticky layer of mucus trap dust and germs before the air goes further.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q40",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "How does the chapter describe the mucus inside the nose?",
+   "options": [
+    "A thick, dry layer",
+    "A hard, bony layer",
+    "A thin, oily layer",
+    "A thin, sticky layer"
+   ],
+   "answer": 3,
+   "explanation": "Mucus is a thin, sticky layer — its stickiness is what lets it catch dust and germs.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q41",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Nose and Pharynx",
+   "question": "The hairs and mucus in the nose are compared to which everyday thing?",
+   "options": [
+    "A fine sieve catching grit from flour",
+    "A coiled spring toy keeping its shape",
+    "A pipe splitting in two under a sink",
+    "Roots spreading out through the soil"
+   ],
+   "answer": 0,
+   "explanation": "They filter the air 'the way a fine sieve catches grit from flour'. The spring, pipe and roots describe the windpipe, bronchi and bronchioles.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q42",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "What do the narrow, curved passages of the nose do to the air?",
+   "options": [
+    "Cool and dry it",
+    "Warm and moisten it",
+    "Squeeze and push it",
+    "Split it into two"
+   ],
+   "answer": 1,
+   "explanation": "The narrow, curved passages warm and moisten the air before it travels any further.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q43",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "Which THREE jobs does the nose do for the air you breathe in?",
+   "options": [
+    "Warms it",
+    "Makes it vibrate",
+    "Moistens it",
+    "Filters it",
+    "Swaps its gases"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "The breathing-team table says the nose warms, moistens and filters the air. Vibration belongs to the vocal cords; gas exchange to the alveoli.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q44",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "Air is warmed and moistened in the nose before it travels any further.",
+   "answer": true,
+   "explanation": "The narrow, curved passages of the nose warm and moisten the air.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q45",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Nose and Pharynx",
+   "question": "In the nose, the tiny hairs warm the air while the curved passages catch the dust.",
+   "answer": false,
+   "explanation": "It is the other way round: hairs and mucus catch dust and germs; the narrow, curved passages warm and moisten the air.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q46",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "What is the pharynx?",
+   "options": [
+    "A short tube held open by cartilage",
+    "A small box that holds the vocal cords",
+    "A short passage for both air and food",
+    "A tiny sac where gases enter the blood"
+   ],
+   "answer": 2,
+   "explanation": "The pharynx is a short passage that both air and food pass through.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q47",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "After the nose, which part does the air cross next?",
+   "options": [
+    "Larynx",
+    "Trachea",
+    "Bronchi",
+    "Pharynx"
+   ],
+   "answer": 3,
+   "explanation": "The order is nose → pharynx → larynx → windpipe. The pharynx is the next stop after the nose.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q48",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Nose and Pharynx",
+   "question": "Which passage is shared by both the respiratory and digestive systems?",
+   "options": [
+    "Pharynx",
+    "Larynx",
+    "Trachea",
+    "Bronchioles"
+   ],
+   "answer": 0,
+   "explanation": "Both air (respiratory) and food (digestive) pass through the pharynx. The larynx, trachea and bronchioles carry only air.",
+   "source": "book:page15 A2"
+  },
+  {
+   "id": "q49",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Nose and Pharynx",
+   "question": "Why is the pharynx called a 'shared' passage?",
+   "options": [
+    "Both lungs open straight into it",
+    "Both air and food pass through it",
+    "Both bronchi begin inside it",
+    "Both vocal cords sit inside it"
+   ],
+   "answer": 1,
+   "explanation": "It is shared because air on its way to the windpipe and food both pass through it.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q50",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "The nose warms, moistens and ___ the air you breathe in.",
+   "options": [
+    "freezes",
+    "stores",
+    "filters",
+    "squeezes"
+   ],
+   "answer": "filters",
+   "explanation": "The nose filters the air: its hairs and mucus catch dust and germs.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q51",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Nose and Pharynx",
+   "question": "Sachin is running and breathing through his mouth instead of his nose. Which jobs of the nose are being missed?",
+   "options": [
+    "Making sound and holding the airway open",
+    "Swapping oxygen and carbon dioxide",
+    "Pushing the air down into the lungs",
+    "Warming, moistening and filtering the air"
+   ],
+   "answer": 3,
+   "explanation": "Air that skips the nose is not warmed, moistened or filtered by the hairs, mucus and curved passages.",
+   "source": "book:page16 E1"
+  },
+  {
+   "id": "q52",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "In the 'Try it!' with your open palm, which two breaths do you compare?",
+   "options": [
+    "One from your mouth and one from your nose",
+    "One breathed in and one breathed out",
+    "One before running and one after it",
+    "One taken sitting and one standing"
+   ],
+   "answer": 0,
+   "explanation": "You breathe out slowly through your mouth onto your palm, then through your nose, and compare how warm they feel.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q53",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Nose and Pharynx",
+   "question": "Only air passes through the pharynx; food takes a completely separate route from the mouth.",
+   "answer": false,
+   "explanation": "The pharynx is a passage that BOTH air and food pass through.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q54",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Nose and Pharynx",
+   "question": "The first breathing organ in the chapter is headed 'Nose and ___'. Which word completes it?",
+   "options": [
+    "bronchi",
+    "nostrils",
+    "alveoli",
+    "pharynx"
+   ],
+   "answer": 1,
+   "explanation": "The heading is 'Nose and nostrils' — the nostrils are the openings through which air enters the nose.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q55",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Nose and Pharynx",
+   "question": "A child breathes in dusty air through the nose. What happens to much of that dust?",
+   "options": [
+    "It is pushed out by the diaphragm",
+    "It is burnt up inside the alveoli",
+    "It is caught by the hairs and mucus",
+    "It is carried off by the capillaries"
+   ],
+   "answer": 2,
+   "explanation": "The tiny hairs and sticky mucus just inside the nose trap dust and germs, like a sieve.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q56",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Nose and Pharynx",
+   "question": "The chapter describes the pharynx as a quick stopping point on the way to the windpipe.",
+   "answer": true,
+   "explanation": "'For now, just think of it as a quick stopping point on the way to the windpipe.'",
+   "source": "book:page3"
+  },
+  {
+   "id": "q57",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "What is another name for the larynx?",
+   "options": [
+    "Windpipe",
+    "Air sac",
+    "Food pipe",
+    "Voice box"
+   ],
+   "answer": 3,
+   "explanation": "The larynx is also called the voice box because it holds the vocal cords that make sound.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q58",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "Where does the larynx sit?",
+   "options": [
+    "Just below the pharynx",
+    "Just below the lungs",
+    "Just above the nose",
+    "Just inside the lungs"
+   ],
+   "answer": 0,
+   "explanation": "Just below the pharynx sits the larynx; below the larynx is the windpipe.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q59",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "What does the larynx contain?",
+   "options": [
+    "Alveoli",
+    "Vocal cords",
+    "Bronchioles",
+    "Capillaries"
+   ],
+   "answer": 1,
+   "explanation": "The larynx contains the vocal cords, which vibrate to help produce sound.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q60",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "How do the vocal cords help produce sound?",
+   "options": [
+    "They stretch as food passes through",
+    "They harden as the air cools down",
+    "They vibrate as air passes through",
+    "They close when you breathe in"
+   ],
+   "answer": 2,
+   "explanation": "The vocal cords vibrate as air passes through them, and these vibrations create the sound of your voice.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q61",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "How does the 'Your Voice Is a Musical Instrument!' page describe the vocal cords?",
+   "options": [
+    "Three small rings",
+    "Two long tubes",
+    "Many small sacs",
+    "Two small folds"
+   ],
+   "answer": 3,
+   "explanation": "Inside the larynx are two small folds called vocal cords.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q62",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "When you hum with your fingers gently on your throat, you feel a tiny buzz. What is that buzz?",
+   "options": [
+    "Your larynx at work",
+    "Your pharynx at work",
+    "Your windpipe rings",
+    "Your diaphragm moving"
+   ],
+   "answer": 0,
+   "explanation": "'That buzz is your larynx at work' — the vocal cords inside it are vibrating.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q63",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Larynx and Voice",
+   "question": "In the vocal-cord diagram, where does the air that makes the cords vibrate come from?",
+   "options": [
+    "From the nose",
+    "From the lungs",
+    "From the stomach",
+    "From the blood"
+   ],
+   "answer": 1,
+   "explanation": "The arrow is labelled 'Air from lungs': air moving up from the lungs passes between the vocal cords.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q64",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "Which instrument on the page is said to work because 'moving air creates vibrations that produce musical notes'?",
+   "options": [
+    "Trumpet",
+    "Bottle",
+    "Bansuri",
+    "Bellows"
+   ],
+   "answer": 2,
+   "explanation": "That caption belongs to the bansuri (flute). The trumpet's caption is about the player's lips vibrating.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q65",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Larynx and Voice",
+   "question": "According to the page, how does a trumpet make sound?",
+   "options": [
+    "The player's fingers vibrate on the keys",
+    "The trumpet's strings vibrate when plucked",
+    "The trumpet's skin vibrates when struck",
+    "The player's lips vibrate as air passes"
+   ],
+   "answer": 3,
+   "explanation": "For the trumpet, the player's lips vibrate as air passes through them.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q66",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "Blowing across the top of which object can make a sound, according to the page?",
+   "options": [
+    "An empty bottle",
+    "A coiled spring",
+    "A fine sieve",
+    "A kitchen sink"
+   ],
+   "answer": 0,
+   "explanation": "'Even blowing across the top of a bottle can make a sound!' The spring, sieve and sink are comparisons used elsewhere in the chapter.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q67",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Larynx and Voice",
+   "question": "Match each sound-maker to how it makes sound.",
+   "pairs": [
+    [
+     "Bansuri",
+     "Moving air creates vibrations for notes"
+    ],
+    [
+     "Trumpet",
+     "Player's lips vibrate as air passes"
+    ],
+    [
+     "Empty bottle",
+     "Blowing across the top makes a sound"
+    ],
+    [
+     "Human voice",
+     "Vocal cords vibrate in the larynx"
+    ]
+   ],
+   "explanation": "All four use moving air: the bansuri's air vibrates, the trumpeter's lips vibrate, air blown across a bottle sounds, and vocal cords vibrate in the larynx.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q68",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Larynx and Voice",
+   "question": "Why can your voice make many different sounds?",
+   "options": [
+    "You have many different sets of vocal cords",
+    "You control the air flow and the vibrations",
+    "Your windpipe changes its length each time",
+    "Your lungs change their shape for each sound"
+   ],
+   "answer": 1,
+   "explanation": "You can control the flow of air and the vibrations of your vocal cords, so one pair of cords makes many sounds.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q69",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "The chapter says your body is carrying a tiny musical instrument inside it.",
+   "answer": true,
+   "explanation": "Your larynx, with its vibrating vocal cords, works like a musical instrument that uses moving air.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q70",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Larynx and Voice",
+   "question": "The vocal cords can make the sound of your voice even when no air is passing between them.",
+   "answer": false,
+   "explanation": "They vibrate only when air passes between them — moving air is what makes the sound.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q71",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Larynx and Voice",
+   "question": "The larynx sits just above the pharynx.",
+   "answer": false,
+   "explanation": "The larynx sits just BELOW the pharynx; air crosses the pharynx first.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q72",
+   "type": "multiple",
+   "difficulty": "tricky",
+   "topic": "Larynx and Voice",
+   "question": "A whisper and a shout come from the same vocal cords. Which TWO things does the page say you control to change the sounds you make?",
+   "options": [
+    "The flow of air",
+    "The number of vocal cords",
+    "The vibrations of the vocal cords",
+    "The width of the nostrils"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Your voice changes because you control the flow of air and the vibrations of your vocal cords — the cords themselves stay the same.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q73",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "The vocal cords ___ as air passes through them and help produce sound.",
+   "options": [
+    "collapse",
+    "contract",
+    "vibrate",
+    "moisten"
+   ],
+   "answer": "vibrate",
+   "explanation": "Vibration of the vocal cords, caused by moving air, produces the sound of the voice.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q74",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Larynx and Voice",
+   "question": "What do a bansuri, a trumpet and your voice all have in common?",
+   "options": [
+    "They use tight strings to make sound",
+    "They use rings of cartilage to hum",
+    "They use tiny hairs to filter sound",
+    "They use moving air to make sound"
+   ],
+   "answer": 3,
+   "explanation": "'Musical instruments also use moving air to make sound' — just as your voice does.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q75",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "In the breathing-team table, which part 'produces the sound of your voice'?",
+   "options": [
+    "Larynx",
+    "Pharynx",
+    "Bronchi",
+    "Trachea"
+   ],
+   "answer": 0,
+   "explanation": "The larynx (voice box) produces the sound of your voice.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q76",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Larynx and Voice",
+   "question": "Inside the larynx there are two small folds called vocal cords.",
+   "answer": true,
+   "explanation": "The Real Route page states that inside the larynx are two small folds called vocal cords.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q77",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "What is the scientific name for the windpipe?",
+   "options": [
+    "Pharynx",
+    "Trachea",
+    "Larynx",
+    "Bronchus"
+   ],
+   "answer": 1,
+   "explanation": "The windpipe is also called the trachea. The pharynx and larynx come before it; a bronchus comes after it.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q78",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "What does the windpipe do?",
+   "options": [
+    "Carries food onward to the stomach",
+    "Carries blood onward to the muscles",
+    "Carries air onward towards the lungs",
+    "Carries sound upward to the mouth"
+   ],
+   "answer": 2,
+   "explanation": "The windpipe, or trachea, is the tube that carries air onward towards the lungs.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q79",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "What keeps the windpipe from collapsing while air passes through it?",
+   "options": [
+    "Tiny hairs and sticky mucus",
+    "A dome-shaped muscle below",
+    "Thin walls of capillaries",
+    "C-shaped rings of cartilage"
+   ],
+   "answer": 3,
+   "explanation": "C-shaped rings of cartilage run along the windpipe and hold the airway open.",
+   "source": "book:page15 A3"
+  },
+  {
+   "id": "q80",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "The rings of cartilage along the windpipe are shaped like which letter?",
+   "options": [
+    "C",
+    "O",
+    "U",
+    "S"
+   ],
+   "answer": 0,
+   "explanation": "The chapter calls them C-shaped rings of cartilage.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q81",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "What would the windpipe do 'on its own', without its rings?",
+   "options": [
+    "Stretch out like a rubber band",
+    "Flop shut like an empty sleeve",
+    "Fill up like a small balloon",
+    "Split apart like a broken pipe"
+   ],
+   "answer": 1,
+   "explanation": "On its own the windpipe 'would flop shut like an empty sleeve', so the rings keep it open.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q82",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "The cartilage rings keeping the windpipe open are compared to which object?",
+   "options": [
+    "A fine flour sieve",
+    "A pipe under a sink",
+    "A coiled spring toy",
+    "A pair of bellows"
+   ],
+   "answer": 2,
+   "explanation": "They work 'in the same way a coiled spring toy keeps its shape even when you bend it'.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q83",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "The windpipe divides into two tubes. What are they called?",
+   "options": [
+    "Alveoli",
+    "Nostrils",
+    "Bronchioles",
+    "Bronchi"
+   ],
+   "answer": 3,
+   "explanation": "The windpipe divides into two bronchi. Bronchioles are the many smaller tubes further inside the lungs.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q84",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "Into how many bronchi does the windpipe divide?",
+   "options": [
+    "Two",
+    "Four",
+    "Seven",
+    "Many"
+   ],
+   "answer": 0,
+   "explanation": "The windpipe divides into two tubes called bronchi — one for each lung.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q85",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "The windpipe dividing into the bronchi is compared to which everyday thing?",
+   "options": [
+    "Roots spreading out through the soil",
+    "A pipe splitting in two under a sink",
+    "A sieve catching the grit in flour",
+    "A spring toy bending out of shape"
+   ],
+   "answer": 1,
+   "explanation": "It is 'much like a single pipe splitting into two branches under a sink'.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q86",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "Where does each bronchus carry air?",
+   "options": [
+    "Into one of the nostrils",
+    "Into the pharynx",
+    "Into one of the lungs",
+    "Into the voice box"
+   ],
+   "answer": 2,
+   "explanation": "Each bronchus carries air into one of the two lungs.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q87",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "'Bronchi' means more than one. What is the word for just ONE of these tubes?",
+   "options": [
+    "Bronchia",
+    "Bronchis",
+    "Bronchiole",
+    "Bronchus"
+   ],
+   "answer": 3,
+   "explanation": "One tube is a bronchus; two are bronchi. A bronchiole is a different, much smaller tube.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q88",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "The trachea and the windpipe are two different tubes.",
+   "answer": false,
+   "explanation": "They are the same tube: 'the windpipe, or trachea'.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q89",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "The rings that hold the windpipe open are made of cartilage.",
+   "answer": true,
+   "explanation": "C-shaped rings of cartilage run along the length of the windpipe.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q90",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Windpipe and Bronchi",
+   "question": "The rings of cartilage squeeze the windpipe to push air down into the lungs.",
+   "answer": false,
+   "explanation": "The rings do not push air. They only stop the airway from collapsing; the diaphragm does most of the work of moving air.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q91",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Windpipe and Bronchi",
+   "question": "Why does the windpipe have rings of cartilage?",
+   "options": [
+    "To stop the airway from collapsing",
+    "To stop dust from reaching the lungs",
+    "To make the sound of your voice",
+    "To warm the air before the lungs"
+   ],
+   "answer": 0,
+   "explanation": "The rings help stop the airway from collapsing while air passes through. Dust is stopped in the nose and sound is made in the larynx.",
+   "source": "book:page16 D1"
+  },
+  {
+   "id": "q92",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Windpipe and Bronchi",
+   "question": "The windpipe divides into two tubes called ___.",
+   "options": [
+    "alveoli",
+    "bronchi",
+    "nostrils",
+    "pharynx"
+   ],
+   "answer": "bronchi",
+   "explanation": "The two tubes are the bronchi; each one leads into a lung.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q93",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "The chapter explains several parts with everyday comparisons. Match each part to its comparison.",
+   "pairs": [
+    [
+     "Hairs and mucus in the nose",
+     "A fine sieve catching grit from flour"
+    ],
+    [
+     "Cartilage rings of the windpipe",
+     "A coiled spring toy keeping its shape"
+    ],
+    [
+     "Windpipe dividing into bronchi",
+     "A pipe splitting in two under a sink"
+    ],
+    [
+     "Bronchioles in the lungs",
+     "Roots spreading through soil"
+    ],
+    [
+     "Breathing in and out",
+     "Bellows working a fire"
+    ]
+   ],
+   "explanation": "Sieve = filtering in the nose; spring toy = rings holding the windpipe open; pipe under a sink = the fork into bronchi; roots = bronchioles; bellows = breathing.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q94",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "On a breath's journey, at which point does the airway 'fork in two'?",
+   "options": [
+    "At the back of the nose",
+    "Just above the voice box",
+    "At the bottom end of the windpipe",
+    "At the tips of the bronchioles"
+   ],
+   "answer": 2,
+   "explanation": "Air slides down the windpipe 'all the way to the point where the airway forks in two' — where it divides into the bronchi.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q95",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "Which TWO statements about the windpipe are correct?",
+   "options": [
+    "It is held open by rings of cartilage",
+    "It is where gases enter the blood",
+    "It contains the vocal cords",
+    "It carries air onward to the bronchi"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "The windpipe carries air onward and is held open by cartilage rings. Gas exchange happens in the alveoli and the vocal cords are in the larynx.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q96",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Windpipe and Bronchi",
+   "question": "At the fork of the airway, one bronchus leads into each lung.",
+   "answer": true,
+   "explanation": "'At this fork, one bronchus leads into each lung.'",
+   "source": "book:page6"
+  },
+  {
+   "id": "q97",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Inside the lungs, the bronchi divide into many smaller tubes. What are these called?",
+   "options": [
+    "Capillaries",
+    "Nostrils",
+    "Vocal cords",
+    "Bronchioles"
+   ],
+   "answer": 3,
+   "explanation": "The bronchi divide into many smaller tubes called bronchioles.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q98",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "The way bronchioles spread through the lungs is compared to what?",
+   "options": [
+    "Roots spreading through soil",
+    "A pipe splitting under a sink",
+    "A sieve catching grit in flour",
+    "A sleeve flopping shut"
+   ],
+   "answer": 0,
+   "explanation": "Bronchioles spread 'the way roots spread through soil, reaching into every corner instead of just the middle'.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q99",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Which statement correctly describes the bronchioles?",
+   "options": [
+    "They are the two main tubes branching from the windpipe.",
+    "They are smaller tubes that branch through the lungs.",
+    "They are tiny air sacs where gas exchange takes place.",
+    "They are muscles found just below the lungs."
+   ],
+   "answer": 1,
+   "explanation": "Bronchioles are the smaller tubes branching through the lungs. The two main tubes are bronchi, the air sacs are alveoli and the muscle is the diaphragm.",
+   "source": "book:page15 A4"
+  },
+  {
+   "id": "q100",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "How does the chapter describe the lungs?",
+   "options": [
+    "Hard, bony organs",
+    "Thin, flat muscles",
+    "Soft, spongy organs",
+    "Firm, hollow rings"
+   ],
+   "answer": 2,
+   "explanation": "The two lungs are soft, spongy organs that contain a network of branching air tubes.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q101",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "How many lungs do you have?",
+   "options": [
+    "One",
+    "Four",
+    "Three",
+    "Two"
+   ],
+   "answer": 3,
+   "explanation": "There are two lungs, and one bronchus leads into each.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q102",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "What are the tiny air sacs at the tips of the smallest bronchioles called?",
+   "options": [
+    "Alveoli",
+    "Bronchi",
+    "Nostrils",
+    "Capillaries"
+   ],
+   "answer": 0,
+   "explanation": "Air reaches the tips of the smallest bronchioles and enters tiny air sacs called alveoli.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q103",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "About how many alveoli are there at the ends of the bronchioles?",
+   "options": [
+    "Dozens",
+    "Millions",
+    "Hundreds",
+    "Thousands"
+   ],
+   "answer": 1,
+   "explanation": "The chapter says there are millions of tiny air sacs called alveoli.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q104",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "The bronchioles are smaller branches of the bronchi.",
+   "answer": true,
+   "explanation": "Inside the lungs, the bronchi divide into many smaller tubes called bronchioles.",
+   "source": "book:page16 C1"
+  },
+  {
+   "id": "q105",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "The bronchioles stay in the middle of each lung and do not reach its corners.",
+   "answer": false,
+   "explanation": "They reach 'into every corner instead of just the middle', like roots through soil.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q106",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "The lungs contain a network of branching air tubes.",
+   "answer": true,
+   "explanation": "The lungs are soft, spongy organs containing a network of branching air tubes.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q107",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Where exactly does air enter the alveoli?",
+   "options": [
+    "At the fork of the two main bronchi",
+    "At the top end of the windpipe",
+    "At the tips of the smallest bronchioles",
+    "At the back of the nose and pharynx"
+   ],
+   "answer": 2,
+   "explanation": "Air travels to the tips of the smallest bronchioles, where it enters the alveoli.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q108",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Which list goes from the widest air tube to the narrowest?",
+   "options": [
+    "Bronchi, windpipe, bronchioles",
+    "Bronchioles, bronchi, windpipe",
+    "Windpipe, bronchioles, bronchi",
+    "Windpipe, bronchi, bronchioles"
+   ],
+   "answer": 3,
+   "explanation": "One windpipe divides into two bronchi, which divide into many smaller and smaller bronchioles.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q109",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Arrange these from the single big tube down to the tiniest part.",
+   "items": [
+    "Windpipe",
+    "Bronchi",
+    "Bronchioles",
+    "Alveoli"
+   ],
+   "explanation": "The windpipe forks into two bronchi; these branch into bronchioles; and at their ends are the tiny alveoli.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q110",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "'Alveoli' means many air sacs. Which word does the chapter use for just ONE air sac?",
+   "options": [
+    "Alveolus",
+    "Alveola",
+    "Alveole",
+    "Alveolum"
+   ],
+   "answer": 0,
+   "explanation": "The Trail Treasure box says 'each tiny alveolus adds to the large surface area'. One alveolus, many alveoli.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q111",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Where are the alveoli found?",
+   "options": [
+    "At the top of the windpipe",
+    "At the ends of the bronchioles",
+    "Inside the voice box",
+    "Around the rib cage"
+   ],
+   "answer": 1,
+   "explanation": "At the ends of the bronchioles are millions of tiny air sacs called alveoli.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q112",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "The two lungs are soft, ___ organs that contain a network of branching air tubes.",
+   "options": [
+    "bony",
+    "hollow",
+    "spongy",
+    "stretchy"
+   ],
+   "answer": "spongy",
+   "explanation": "The lungs are described as soft and spongy.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q113",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Which of these is NOT a tube that air flows along?",
+   "options": [
+    "Trachea",
+    "Bronchi",
+    "Bronchioles",
+    "Alveoli"
+   ],
+   "answer": 3,
+   "explanation": "The trachea, bronchi and bronchioles are tubes. Alveoli are tiny air SACS at the ends of the bronchioles.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q114",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "In the diagram of the lungs, a circle zooms in on the end of a bronchiole. What does it show?",
+   "options": [
+    "A cluster of alveoli",
+    "A ring of cartilage",
+    "A pair of vocal cords",
+    "A sheet of muscle"
+   ],
+   "answer": 0,
+   "explanation": "The zoomed-in circle is labelled 'Alveoli' — the tiny air sacs at the ends of the bronchioles.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q115",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "Match each part to its description.",
+   "pairs": [
+    [
+     "Bronchi",
+     "Two tubes that carry air into each lung"
+    ],
+    [
+     "Bronchioles",
+     "Smaller tubes spreading air through lungs"
+    ],
+    [
+     "Alveoli",
+     "Tiny air sacs where gases are exchanged"
+    ],
+    [
+     "Lungs",
+     "Soft, spongy organs full of air tubes"
+    ]
+   ],
+   "explanation": "These descriptions come from the chapter and its breathing-team table.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q116",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Bronchioles, Lungs and Alveoli",
+   "question": "After the fork, how does the path of air keep changing inside the lungs?",
+   "options": [
+    "It joins up into wider and wider tubes",
+    "It branches into smaller and smaller tubes",
+    "It coils round and round the heart",
+    "It stays as two wide tubes all the way"
+   ],
+   "answer": 1,
+   "explanation": "'The path keeps branching, into smaller and smaller bronchioles', until the air reaches the very ends deep inside the chest.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q117",
+   "type": "order",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "Put the first five stops on a breath's journey in order.",
+   "items": [
+    "Nose",
+    "Pharynx",
+    "Larynx",
+    "Windpipe",
+    "Bronchi"
+   ],
+   "explanation": "Nose → Pharynx → Larynx → Windpipe → Bronchi (then bronchioles and alveoli).",
+   "source": "book:page5"
+  },
+  {
+   "id": "q118",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Journey of a Breath",
+   "question": "Put the last five stops on a breath's journey in order.",
+   "items": [
+    "Larynx",
+    "Windpipe",
+    "Bronchi",
+    "Bronchioles",
+    "Alveoli"
+   ],
+   "explanation": "Larynx → Windpipe → Bronchi → Bronchioles → Alveoli, where gas exchange happens.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q119",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "What is the last stop on a breath's journey into the lungs?",
+   "options": [
+    "Bronchi",
+    "Larynx",
+    "Alveoli",
+    "Pharynx"
+   ],
+   "answer": 2,
+   "explanation": "The pathway ends at the alveoli, the tiny air sacs.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q120",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "Which part does air reach straight after the larynx?",
+   "options": [
+    "Pharynx",
+    "Bronchioles",
+    "Alveoli",
+    "Windpipe"
+   ],
+   "answer": 3,
+   "explanation": "Nose → Pharynx → Larynx → Windpipe: the windpipe comes right after the larynx.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q121",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Journey of a Breath",
+   "question": "Which part does air pass through just BEFORE the bronchioles?",
+   "options": [
+    "Bronchi",
+    "Alveoli",
+    "Larynx",
+    "Windpipe"
+   ],
+   "answer": 0,
+   "explanation": "Windpipe → Bronchi → Bronchioles: the bronchi come just before the bronchioles.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q122",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Journey of a Breath",
+   "question": "Checkpoint 2 asks you to complete: Nose → ____ → ____ → Windpipe. Which pair fits, in order?",
+   "options": [
+    "Larynx, then pharynx",
+    "Pharynx, then larynx",
+    "Bronchi, then larynx",
+    "Pharynx, then bronchi"
+   ],
+   "answer": 1,
+   "explanation": "After the nose comes the pharynx, then the larynx, and only then the windpipe.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q123",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Journey of a Breath",
+   "question": "Checkpoint 2 also asks: Windpipe → ____ → ____ → Alveoli. Which pair fits, in order?",
+   "options": [
+    "Bronchioles, then bronchi",
+    "Larynx, then bronchi",
+    "Bronchi, then bronchioles",
+    "Pharynx, then bronchioles"
+   ],
+   "answer": 2,
+   "explanation": "The windpipe divides into bronchi, which divide into bronchioles, which end in alveoli.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q124",
+   "type": "order",
+   "difficulty": "tricky",
+   "topic": "Journey of a Breath",
+   "question": "Checkpoint 1: a breath meets four 'doors'. Arrange them in the order the breath meets them.",
+   "items": [
+    "Door A: I warm and filter the air",
+    "Door B: I am the voice box",
+    "Door C: a tube held open by cartilage rings",
+    "Door D: one of two branches into the lungs"
+   ],
+   "explanation": "A is the nose, B the larynx, C the windpipe and D a bronchus — and that is the order a breath meets them.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q125",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Journey of a Breath",
+   "question": "Checkpoint 1: match each door's clue to the correct part.",
+   "pairs": [
+    [
+     "I warm and filter the air",
+     "Nose"
+    ],
+    [
+     "I am the voice box",
+     "Larynx"
+    ],
+    [
+     "I am a tube held open by cartilage rings",
+     "Windpipe"
+    ],
+    [
+     "I am one of two main branches to the lungs",
+     "Bronchus"
+    ]
+   ],
+   "explanation": "The nose warms and filters; the larynx is the voice box; the windpipe has cartilage rings; each bronchus is one of two branches into the lungs.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q126",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "How many parts are named in the pathway from the nose to the alveoli (counting both)?",
+   "options": [
+    "Five",
+    "Six",
+    "Eight",
+    "Seven"
+   ],
+   "answer": 3,
+   "explanation": "Nose, pharynx, larynx, windpipe, bronchi, bronchioles, alveoli — seven parts.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q127",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Journey of a Breath",
+   "question": "On its way in, air passes through the larynx before it reaches the pharynx.",
+   "answer": false,
+   "explanation": "The pharynx comes first; the larynx sits just below it.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q128",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "Inside the lungs, the pathway keeps branching into smaller and smaller tubes.",
+   "answer": true,
+   "explanation": "The path keeps branching into smaller and smaller bronchioles until the air reaches the alveoli.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q129",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "The chapter says air 'slips past', 'crosses', 'dips through' and 'slides down' four parts. Which part does it slide down?",
+   "options": [
+    "The windpipe",
+    "The pharynx",
+    "The larynx",
+    "The nose"
+   ],
+   "answer": 0,
+   "explanation": "Air slips past the nose, crosses the pharynx, dips through the larynx and slides down the windpipe.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q130",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Journey of a Breath",
+   "question": "Which of these labelled parts is NOT a passage that air travels through?",
+   "options": [
+    "Pharynx",
+    "Diaphragm",
+    "Bronchi",
+    "Larynx"
+   ],
+   "answer": 1,
+   "explanation": "The diaphragm is a muscle below the lungs that helps you breathe. Air does not travel through it.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q131",
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "Match each member of 'the breathing team' to what it does.",
+   "pairs": [
+    [
+     "Nose",
+     "Warms, moistens and filters the air"
+    ],
+    [
+     "Pharynx",
+     "Shared passage on the way to the larynx"
+    ],
+    [
+     "Larynx",
+     "Produces the sound of your voice"
+    ],
+    [
+     "Windpipe",
+     "Held open by rings of cartilage"
+    ],
+    [
+     "Alveoli",
+     "Where oxygen and carbon dioxide swap"
+    ]
+   ],
+   "explanation": "These are the jobs listed in the chapter's breathing-team table.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q132",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "Nose → Pharynx → Larynx → ___ → Bronchi → Bronchioles → Alveoli",
+   "options": [
+    "Diaphragm",
+    "Capillary",
+    "Windpipe",
+    "Rib cage"
+   ],
+   "answer": "Windpipe",
+   "explanation": "The windpipe (trachea) comes between the larynx and the bronchi.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q133",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Journey of a Breath",
+   "question": "A tiny speck of dust slips past the hairs in the nose. Which part would it reach next?",
+   "options": [
+    "The larynx",
+    "The trachea",
+    "The bronchi",
+    "The pharynx"
+   ],
+   "answer": 3,
+   "explanation": "After the nose, air (and anything carried in it) crosses the pharynx next.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q134",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Journey of a Breath",
+   "question": "In which pair are the two parts listed in the WRONG order for air being breathed in?",
+   "options": [
+    "Bronchioles, then bronchi",
+    "Pharynx, then larynx",
+    "Larynx, then windpipe",
+    "Windpipe, then bronchi"
+   ],
+   "answer": 0,
+   "explanation": "Air reaches the bronchi BEFORE the smaller bronchioles, so 'bronchioles, then bronchi' is the wrong way round.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q135",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Journey of a Breath",
+   "question": "In the labelled diagram of the breathing organs, which label is at the very bottom, under the lungs?",
+   "options": [
+    "Bronchioles",
+    "Diaphragm",
+    "Trachea",
+    "Pharynx"
+   ],
+   "answer": 1,
+   "explanation": "The diaphragm is the dome-shaped muscle drawn just below the lungs.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q136",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Journey of a Breath",
+   "question": "In the diagram-based question, label P points to one of the two soft, spongy organs in the chest. What is P?",
+   "options": [
+    "A bronchus",
+    "The heart",
+    "A lung",
+    "The larynx"
+   ],
+   "answer": 2,
+   "explanation": "P points to a lung — one of the two soft, spongy organs filled with branching air tubes.",
+   "source": "book:page16 G"
+  },
+  {
+   "id": "q137",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Journey of a Breath",
+   "question": "In the same diagram, label Q points to the dome-shaped part just below the lungs. What is Q?",
+   "options": [
+    "The rib cage",
+    "The pharynx",
+    "The trachea",
+    "The diaphragm"
+   ],
+   "answer": 3,
+   "explanation": "Q is the diaphragm, the dome-shaped muscle below the lungs.",
+   "source": "book:page16 G"
+  },
+  {
+   "id": "q138",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Journey of a Breath",
+   "question": "The pathway of a breath is: Nose → Pharynx → Larynx → Windpipe → Bronchioles → Bronchi → Alveoli.",
+   "answer": false,
+   "explanation": "Bronchi and bronchioles are swapped. The correct order ends: Windpipe → Bronchi → Bronchioles → Alveoli.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q139",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Where does gas exchange take place?",
+   "options": [
+    "Alveoli",
+    "Nose",
+    "Windpipe",
+    "Bronchi"
+   ],
+   "answer": 0,
+   "explanation": "Gas exchange takes place in the alveoli. The nose, windpipe and bronchi only carry air.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q140",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Which gas passes from the air in the alveoli into the blood?",
+   "options": [
+    "Nitrogen",
+    "Oxygen",
+    "Water vapour",
+    "Carbon dioxide"
+   ],
+   "answer": 1,
+   "explanation": "Oxygen passes from the air in the alveoli into the blood.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q141",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Which gas passes from the blood into the alveoli to be breathed out?",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Water vapour"
+   ],
+   "answer": 2,
+   "explanation": "Carbon dioxide passes from the blood into the alveoli, and is then breathed out.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q142",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "What are the tiny blood vessels that surround the alveoli called?",
+   "options": [
+    "Bronchioles",
+    "Vocal cords",
+    "Cartilage",
+    "Capillaries"
+   ],
+   "answer": 3,
+   "explanation": "The alveoli are surrounded by tiny blood vessels called capillaries.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q143",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "The tiny blood vessels surrounding the alveoli are called ___.",
+   "options": [
+    "capillaries",
+    "bronchioles",
+    "vocal cords",
+    "nostrils"
+   ],
+   "answer": "capillaries",
+   "explanation": "Capillaries are the tiny blood vessels around the alveoli where gases move between air and blood.",
+   "source": "book:page15 B2"
+  },
+  {
+   "id": "q144",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Why can gases move easily between the air in the alveoli and the blood?",
+   "options": [
+    "The walls are sticky",
+    "The walls are thin",
+    "The walls are C-shaped",
+    "The walls are hairy"
+   ],
+   "answer": 1,
+   "explanation": "'Their thin walls let gases move easily between the air and the blood.'",
+   "source": "book:page6"
+  },
+  {
+   "id": "q145",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "During gas exchange, oxygen moves from the blood into the alveoli.",
+   "answer": false,
+   "explanation": "Oxygen moves from the alveoli INTO the blood. It is carbon dioxide that moves from the blood into the alveoli.",
+   "source": "book:page16 C2"
+  },
+  {
+   "id": "q146",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Carbon dioxide passes from the blood into the alveoli to be breathed out.",
+   "answer": true,
+   "explanation": "That is the second half of gas exchange: carbon dioxide leaves the blood and is breathed out.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q147",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "What happens to the carbon dioxide once it has entered the alveoli?",
+   "options": [
+    "It is used by cells",
+    "It is stored as fat",
+    "It is breathed out",
+    "It enters the blood"
+   ],
+   "answer": 2,
+   "explanation": "Carbon dioxide passes into the alveoli 'to be breathed out'.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q148",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Why do our lungs have millions of tiny alveoli instead of one large air sac?",
+   "options": [
+    "To give a strong frame for the rib cage",
+    "To give a warm place for air to rest",
+    "To give a narrow path for dust to pass",
+    "To give a huge surface for gas exchange"
+   ],
+   "answer": 3,
+   "explanation": "Each tiny alveolus adds to the large surface area, so together they give a huge working surface for exchanging oxygen and carbon dioxide.",
+   "source": "book:page16 D2"
+  },
+  {
+   "id": "q149",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "In the balloon clue, what is true of ONE large balloon?",
+   "options": [
+    "A relatively small surface area for its size",
+    "A much larger surface area for its size",
+    "A much smaller amount of air inside it",
+    "A relatively thin wall for its size"
+   ],
+   "answer": 0,
+   "explanation": "One large balloon has a relatively small surface area for its size.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q150",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "In the balloon clue, what do MANY small balloons holding the same total air have?",
+   "options": [
+    "A much smaller combined surface area",
+    "A much larger combined surface area",
+    "A much larger amount of air inside",
+    "A much thicker wall around each one"
+   ],
+   "answer": 1,
+   "explanation": "Many small balloons with the same total amount of air have a much larger combined surface area.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q151",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "In the balloon model, what stands for the alveoli in your lungs?",
+   "options": [
+    "The one large balloon",
+    "The air inside the balloons",
+    "The many small balloons",
+    "The knots on the balloons"
+   ],
+   "answer": 2,
+   "explanation": "Millions of tiny alveoli are like many small balloons: together they provide far more surface than one big sac.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q152",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "One large air sac would give more surface for gas exchange than millions of tiny alveoli.",
+   "answer": false,
+   "explanation": "It is the reverse — many tiny sacs give a much larger combined surface area than one large sac holding the same air.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q153",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "In the balloon comparison, the one large balloon and the many small balloons hold the same amount of air.",
+   "answer": true,
+   "explanation": "The clue says to imagine 'the same amount of air' — only the surface area differs.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q154",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "According to the Trail Treasure box, what does each tiny alveolus add to?",
+   "options": [
+    "The strong muscle of the diaphragm",
+    "The firm rings of the windpipe",
+    "The sticky mucus of the nose",
+    "The large surface area for exchange"
+   ],
+   "answer": 3,
+   "explanation": "Each tiny alveolus adds to the large surface area through which oxygen and carbon dioxide can be exchanged.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q155",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Which TWO statements about gas exchange are correct?",
+   "options": [
+    "It takes place in the bronchi",
+    "Oxygen passes from the alveoli into the blood",
+    "Capillaries around the alveoli have thick walls",
+    "Carbon dioxide passes from the blood into the alveoli"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Gas exchange happens in the alveoli: oxygen goes into the blood and carbon dioxide comes out of it, across thin walls.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q156",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Which arrow correctly shows the movement of OXYGEN during gas exchange?",
+   "options": [
+    "Alveoli → blood",
+    "Blood → alveoli",
+    "Blood → bronchi",
+    "Bronchi → alveoli"
+   ],
+   "answer": 0,
+   "explanation": "Oxygen moves from the air in the alveoli into the blood. 'Blood → alveoli' is the direction of carbon dioxide.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q157",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Match each item to its part in gas exchange.",
+   "pairs": [
+    [
+     "Oxygen",
+     "Passes from the alveoli into the blood"
+    ],
+    [
+     "Carbon dioxide",
+     "Passes from the blood into the alveoli"
+    ],
+    [
+     "Capillaries",
+     "Tiny blood vessels around the alveoli"
+    ],
+    [
+     "Thin walls",
+     "Let gases move across easily"
+    ]
+   ],
+   "explanation": "Oxygen goes in, carbon dioxide comes out, capillaries carry the blood, and thin walls let the gases cross.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q158",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Follow some oxygen from the outside air to a cell. Put these in order.",
+   "items": [
+    "Air entering the nose",
+    "Air inside the alveoli",
+    "Blood in the capillaries",
+    "A cell in your toes"
+   ],
+   "explanation": "Air enters the nose and reaches the alveoli; oxygen crosses into blood in the capillaries; the blood carries it to the cells.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q159",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "Millions of tiny alveoli provide a huge ___ for oxygen and carbon dioxide to be exchanged.",
+   "options": [
+    "muscle",
+    "surface",
+    "passage",
+    "supply"
+   ],
+   "answer": "surface",
+   "explanation": "Many tiny alveoli give a huge surface for exchanging oxygen and carbon dioxide.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q160",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "The tiny alveoli give a huge working surface for gas exchange. What else does the box say about them?",
+   "options": [
+    "They still fit inside your nose",
+    "They slowly join into one sac",
+    "They still fit inside your lungs",
+    "They move air without muscles"
+   ],
+   "answer": 2,
+   "explanation": "Together the tiny sacs provide a huge working surface for gas exchange 'while fitting inside your lungs'.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q161",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "The alveoli are surrounded by tiny blood vessels called capillaries.",
+   "answer": true,
+   "explanation": "Capillaries wrap around the alveoli so gases can pass between the air and the blood.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q162",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Gas Exchange in the Alveoli",
+   "question": "In the breathing-team table, which TWO gases are 'exchanged' in the alveoli?",
+   "options": [
+    "Oxygen and nitrogen",
+    "Nitrogen and carbon dioxide",
+    "Oxygen and water vapour",
+    "Oxygen and carbon dioxide"
+   ],
+   "answer": 3,
+   "explanation": "The alveoli are 'tiny air sacs where oxygen and carbon dioxide are exchanged'.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q163",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "What is the dome-shaped muscle just below your lungs called?",
+   "options": [
+    "Diaphragm",
+    "Cartilage",
+    "Bronchus",
+    "Pharynx"
+   ],
+   "answer": 0,
+   "explanation": "Just below the lungs is a dome-shaped muscle called the diaphragm, and it does most of the work of breathing.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q164",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "What does 'inhalation' mean?",
+   "options": [
+    "Breathing out",
+    "Breathing in",
+    "Holding a breath",
+    "Humming a note"
+   ],
+   "answer": 1,
+   "explanation": "Inhalation is breathing in; exhalation is breathing out.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q165",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "What does 'exhalation' mean?",
+   "options": [
+    "Breathing in",
+    "Breathing deeply",
+    "Breathing out",
+    "Breathing fast"
+   ],
+   "answer": 2,
+   "explanation": "Exhalation is breathing out — air moves out of the lungs.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q166",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "When you breathe in, what does your diaphragm do?",
+   "options": [
+    "Relaxes and moves upward",
+    "Contracts and moves upward",
+    "Relaxes and moves downward",
+    "Contracts and moves downward"
+   ],
+   "answer": 3,
+   "explanation": "On inhalation the diaphragm contracts and moves downward, making more room inside the chest.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q167",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "When you breathe out, what does your diaphragm do?",
+   "options": [
+    "Relaxes and moves upward",
+    "Contracts and moves downward",
+    "Relaxes and moves downward",
+    "Contracts and moves upward"
+   ],
+   "answer": 0,
+   "explanation": "On exhalation the diaphragm relaxes and moves upward, so the space in the chest becomes smaller.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q168",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "When you breathe out, the diaphragm ___ and moves upward.",
+   "options": [
+    "contracts",
+    "relaxes",
+    "flattens",
+    "expands"
+   ],
+   "answer": "relaxes",
+   "explanation": "The diaphragm relaxes and moves upward when you breathe out; it contracts and flattens when you breathe in.",
+   "source": "book:page15 B3"
+  },
+  {
+   "id": "q169",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "When the diaphragm moves downward, what happens inside your chest?",
+   "options": [
+    "There is less room, so the lungs empty",
+    "There is more room, so the lungs empty",
+    "There is more room, so the lungs fill",
+    "There is less room, so the lungs fill"
+   ],
+   "answer": 2,
+   "explanation": "Moving down makes more room inside the chest, so the lungs can fill with air.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q170",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Why does air move OUT of your lungs during exhalation?",
+   "options": [
+    "The space inside the chest gets bigger",
+    "The windpipe squeezes itself shut",
+    "The alveoli stop taking in oxygen",
+    "The space inside the chest gets smaller"
+   ],
+   "answer": 3,
+   "explanation": "When the diaphragm relaxes and moves up, the space inside the chest becomes smaller and air moves out.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q171",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Air moves in and out of your lungs on its own, without help from any muscle.",
+   "answer": false,
+   "explanation": "'Air does not move in and out of your lungs on its own.' The diaphragm does most of the work.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q172",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "The diaphragm does most of the work of breathing.",
+   "answer": true,
+   "explanation": "The chapter says the dome-shaped diaphragm 'does most of the work'.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q173",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "When you breathe in, the diaphragm relaxes and becomes dome-shaped.",
+   "answer": false,
+   "explanation": "That describes breathing OUT. When you breathe in, the diaphragm contracts, moves down and becomes flat.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q174",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "When you breathe in, the diaphragm moves down and becomes flat.",
+   "answer": true,
+   "explanation": "The Inhale picture is labelled 'Diaphragm moves down and flattens'.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q175",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "What does the rib cage do when you breathe in?",
+   "options": [
+    "Rises slightly, making more room",
+    "Falls back gently, making less room",
+    "Stays still while the lungs move",
+    "Squeezes inward on the lungs"
+   ],
+   "answer": 0,
+   "explanation": "The table says that on breathing in the rib cage rises slightly, making more room.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q176",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "What does the rib cage do when you breathe out?",
+   "options": [
+    "Rises up slightly",
+    "Falls back gently",
+    "Flattens out",
+    "Contracts hard"
+   ],
+   "answer": 1,
+   "explanation": "On breathing out, the rib cage falls back gently.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q177",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Which two organs does the rib cage wrap around and protect?",
+   "options": [
+    "The lungs and the stomach",
+    "The heart and the larynx",
+    "The lungs and the heart",
+    "The nose and the pharynx"
+   ],
+   "answer": 2,
+   "explanation": "'Wrapped around your lungs and heart, the rib cage protects them both.'",
+   "source": "book:page8"
+  },
+  {
+   "id": "q178",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "The rib cage helps protect the lungs and heart.",
+   "answer": true,
+   "explanation": "The rib cage is wrapped around the lungs and heart and protects them both.",
+   "source": "book:page16 C3"
+  },
+  {
+   "id": "q179",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "What happens to the lungs when you breathe in?",
+   "options": [
+    "They shrink and push air out",
+    "They flatten and move down",
+    "They relax and move upward",
+    "They expand and fill with air"
+   ],
+   "answer": 3,
+   "explanation": "On breathing in, the lungs expand and fill with air.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q180",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "What happens to the lungs when you breathe out?",
+   "options": [
+    "They become smaller and air moves out",
+    "They become larger and air moves in",
+    "They become flatter and move downward",
+    "They become harder and stop moving"
+   ],
+   "answer": 0,
+   "explanation": "On breathing out, the lungs become smaller and air moves out.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q181",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Match each body part and moment to what happens (from the 'Breathing in and breathing out' table).",
+   "pairs": [
+    [
+     "Diaphragm, breathing in",
+     "Contracts and moves downward"
+    ],
+    [
+     "Diaphragm, breathing out",
+     "Relaxes and moves upward"
+    ],
+    [
+     "Rib cage, breathing in",
+     "Rises slightly, making more room"
+    ],
+    [
+     "Rib cage, breathing out",
+     "Falls back gently"
+    ],
+    [
+     "Lungs, breathing in",
+     "Expand and fill with air"
+    ]
+   ],
+   "explanation": "Breathing in: diaphragm contracts and moves down, ribs rise, lungs expand. Breathing out: diaphragm relaxes and moves up, ribs fall back.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q182",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Put the steps of breathing IN (inhalation) in order.",
+   "items": [
+    "The diaphragm contracts",
+    "It moves down and becomes flat",
+    "There is more space in the chest",
+    "Air is pulled into the lungs"
+   ],
+   "explanation": "The diaphragm contracts → moves down and flattens → makes more space in the chest → air is pulled into the lungs.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q183",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Put the steps of breathing OUT (exhalation) in order.",
+   "items": [
+    "The diaphragm relaxes",
+    "It moves up and becomes dome-shaped",
+    "There is less space in the chest",
+    "Air is pushed out of the lungs"
+   ],
+   "explanation": "The diaphragm relaxes → moves up into a dome → reduces the space in the chest → air is pushed out of the lungs.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q184",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Your lungs cannot move by themselves. What mainly helps air move in and out of them?",
+   "options": [
+    "The cartilage rings above them",
+    "The diaphragm below them",
+    "The capillaries around them",
+    "The bronchioles inside them"
+   ],
+   "answer": 1,
+   "explanation": "The diaphragm, the dome-shaped muscle just below the lungs, does most of the work (with the rib cage rising and falling).",
+   "source": "book:page7"
+  },
+  {
+   "id": "q185",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "During inhalation, what do the diaphragm and the rib cage BOTH help to do?",
+   "options": [
+    "Make less room inside the chest",
+    "Push the air out of the lungs",
+    "Make more room inside the chest",
+    "Filter the dust out of the air"
+   ],
+   "answer": 2,
+   "explanation": "The diaphragm moves down and the rib cage rises slightly — both make more room so the lungs can fill.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q186",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Label Q in the diagram is the diaphragm. What happens to Q when you breathe in and breathe out?",
+   "options": [
+    "It moves up, then back down",
+    "It stays flat the whole time",
+    "It swells, then goes hard",
+    "It moves down, then back up"
+   ],
+   "answer": 3,
+   "explanation": "The diaphragm moves down (and flattens) when you breathe in, and moves back up (dome-shaped) when you breathe out.",
+   "source": "book:page16 G"
+  },
+  {
+   "id": "q187",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "At which moment is the diaphragm dome-shaped rather than flat?",
+   "options": [
+    "When you have breathed out",
+    "When you have breathed in",
+    "When your lungs are fullest",
+    "When your ribs have risen"
+   ],
+   "answer": 0,
+   "explanation": "The Exhale picture shows the diaphragm moved up and dome-shaped. When you breathe in, it flattens.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q188",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Which TWO things happen when you breathe IN?",
+   "options": [
+    "The diaphragm contracts",
+    "The lungs become smaller",
+    "The rib cage rises slightly",
+    "Air is pushed out of the lungs"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "On inhalation the diaphragm contracts and the rib cage rises; the lungs expand and air is pulled in.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q189",
+   "type": "multiple",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Which THREE things happen when you breathe OUT?",
+   "options": [
+    "The diaphragm relaxes",
+    "The diaphragm becomes flat",
+    "The rib cage falls back gently",
+    "The lungs expand",
+    "The diaphragm moves upward"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "On exhalation the diaphragm relaxes and moves upward (dome-shaped), the rib cage falls back and the lungs become smaller.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q190",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Kabir says, 'My lungs are strong muscles that suck the air in.' What does the chapter actually say?",
+   "options": [
+    "The windpipe muscle does most of the work",
+    "The diaphragm muscle does most of the work",
+    "The lungs are muscles that push air out",
+    "The vocal cords pull the air into the lungs"
+   ],
+   "answer": 1,
+   "explanation": "Air does not move in and out of the lungs on its own, and the lungs are soft, spongy organs. The diaphragm, a muscle, does most of the work.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q191",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "Which set of labels belongs to the 'Inhale' picture?",
+   "options": [
+    "Air out, lungs expand, diaphragm flattens",
+    "Air in, lungs get smaller, diaphragm domes",
+    "Air in, lungs expand, diaphragm flattens",
+    "Air out, lungs get smaller, diaphragm domes"
+   ],
+   "answer": 2,
+   "explanation": "Inhale: air moves in, the lungs expand, and the diaphragm moves down and flattens. The last option describes Exhale.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q192",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "The rib cage rises and falls gently with every breath you take.",
+   "answer": true,
+   "explanation": "The rib cage 'protects them both, rising and falling gently with every breath you take'.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q193",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "How We Breathe: Diaphragm and Ribs",
+   "question": "When the diaphragm moves up, it makes more space in the chest, so air is pulled into the lungs.",
+   "answer": false,
+   "explanation": "Moving UP reduces the space in the chest, so air is pushed OUT. It is moving down that makes more space and pulls air in.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q194",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "In yoga, what is the practice of consciously regulating the breath called?",
+   "options": [
+    "Upanishad",
+    "Namaskāra",
+    "Bansuri",
+    "Prāṇāyāma"
+   ],
+   "answer": 3,
+   "explanation": "The Heritage Route page says the practice of consciously regulating the breath is called prāṇāyāma.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q195",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "In ancient Indian texts, what does the word 'prāṇa' stand for?",
+   "options": [
+    "The vital breath or life force",
+    "The dome-shaped breathing muscle",
+    "The tiny air sacs of the lungs",
+    "The practice of sitting very still"
+   ],
+   "answer": 0,
+   "explanation": "The texts often used the word prāṇa for the vital breath or life force.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q196",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "Which ancient Indian texts does the page name as using the word 'prāṇa'?",
+   "options": [
+    "The Jataka tales",
+    "The Upanishads",
+    "The Panchatantra",
+    "The Arthashastra"
+   ],
+   "answer": 1,
+   "explanation": "'Ancient Indian texts, such as the Upanishads, often used the word prāṇa.'",
+   "source": "book:page9"
+  },
+  {
+   "id": "q197",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "What is the simple idea behind prāṇāyāma?",
+   "options": [
+    "Hold the breath for as long as you possibly can",
+    "Breathe as fast and as hard as you possibly can",
+    "Observe the breath and gently control its rhythm",
+    "Let every single breath happen quite unnoticed"
+   ],
+   "answer": 2,
+   "explanation": "Instead of letting every breath happen unnoticed, a person learns to observe the breath and gently control its rhythm.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q198",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "According to the page, research suggests slow, controlled breathing can do which of these? Select all that apply.",
+   "options": [
+    "Promote relaxation",
+    "Replace the need for oxygen",
+    "Reduce feelings of stress",
+    "Help with attention and alertness",
+    "Make the windpipe wider"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "Research suggests it can promote relaxation, reduce feelings of stress, and help with attention and alertness.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q199",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "Research suggests that slow, controlled breathing can reduce feelings of stress.",
+   "answer": true,
+   "explanation": "The page lists relaxation, reduced stress, and better attention and alertness.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q200",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "In prāṇāyāma, a person lets every breath happen unnoticed.",
+   "answer": false,
+   "explanation": "The idea is the opposite: to observe the breath and gently control its rhythm rather than let it pass unnoticed.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q201",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "The ancient texts described a close relationship between prāṇa and what?",
+   "options": [
+    "The heart",
+    "The voice",
+    "The bones",
+    "The mind"
+   ],
+   "answer": 3,
+   "explanation": "They described a close relationship between prāṇa and the mind.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q202",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "What did those texts suggest that paying attention to the breath could do?",
+   "options": [
+    "Bring the mind to a steadier state",
+    "Bring the heart to a complete stop",
+    "Bring more dust into the lungs",
+    "Bring the voice to a higher note"
+   ],
+   "answer": 0,
+   "explanation": "They suggested that paying attention to the breath could help bring the mind to a steadier state.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q203",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "The speech bubble on the page says: 'A calmer breath helps you ___ more clearly.'",
+   "options": [
+    "sing",
+    "think",
+    "hear",
+    "walk"
+   ],
+   "answer": "think",
+   "explanation": "'A calmer breath helps you think more clearly.'",
+   "source": "book:page9"
+  },
+  {
+   "id": "q204",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "The line at the bottom of the page reads: 'Breathe. ___. Be Present.'",
+   "options": [
+    "Exhale",
+    "Listen",
+    "Observe",
+    "Relax"
+   ],
+   "answer": "Observe",
+   "explanation": "'Breathe. Observe. Be Present.' — observing the breath is the heart of the practice.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q205",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "Even in slow, controlled breathing, what happens when you breathe in?",
+   "options": [
+    "The diaphragm moves up and the lungs expand",
+    "The diaphragm moves down and the lungs shrink",
+    "The diaphragm moves up and the lungs shrink",
+    "The diaphragm moves down and the lungs expand"
+   ],
+   "answer": 3,
+   "explanation": "The page repeats the science: breathing in, the diaphragm moves down and the lungs expand; breathing out, it moves up and the lungs become smaller.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q206",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "Which of these is NOT something the page says about slow, controlled breathing?",
+   "options": [
+    "It can cure asthma",
+    "It can promote relaxation",
+    "It can reduce stress",
+    "It can help attention"
+   ],
+   "answer": 0,
+   "explanation": "The page mentions relaxation, less stress, and better attention and alertness. It never claims that breathing exercises cure asthma.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q207",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "What is the title of the Heritage Route page about yoga and breathing?",
+   "options": [
+    "When Breath Meets the Sea",
+    "When Breath Meets the Mind",
+    "Built for Breath",
+    "A Young Idea for Cleaner Air"
+   ],
+   "answer": 1,
+   "explanation": "The page is titled 'When Breath Meets the Mind'. 'Built for Breath' is the seal page and 'A Young Idea for Cleaner Air' is about Vinisha.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q208",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "In controlled breathing, what do we become more aware of?",
+   "options": [
+    "The colour and smell of the air",
+    "The number of alveoli in the lungs",
+    "The movement and rhythm of each breath",
+    "The sound made by the vocal cords"
+   ],
+   "answer": 2,
+   "explanation": "We become more aware of the diaphragm-and-lungs movement and the rhythm of each breath.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q209",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "Match each term from the Heritage Route page to its meaning.",
+   "pairs": [
+    [
+     "Prāṇāyāma",
+     "Consciously regulating the breath"
+    ],
+    [
+     "Prāṇa",
+     "The vital breath or life force"
+    ],
+    [
+     "Upanishads",
+     "Ancient Indian texts"
+    ],
+    [
+     "Slow, controlled breathing",
+     "Can promote relaxation"
+    ]
+   ],
+   "explanation": "Prāṇāyāma is the yoga practice of regulating the breath; prāṇa means vital breath or life force; the Upanishads are ancient Indian texts; slow breathing can promote relaxation.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q210",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Breath and the Mind (Pranayama)",
+   "question": "The 'Thought to Take Away' asks whether paying attention to your breath could help your mind become calmer and more focused.",
+   "answer": true,
+   "explanation": "It says: your breath keeps your body going, but when you pause and pay attention to it, could it also help your mind become calmer and more focused?",
+   "source": "book:page9"
+  },
+  {
+   "id": "q211",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "What do humans and seals BOTH use to breathe air?",
+   "options": [
+    "Gills",
+    "Skin",
+    "Fins",
+    "Lungs"
+   ],
+   "answer": 3,
+   "explanation": "Humans and seals both breathe air and have lungs.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q212",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Where do seals spend much of their time?",
+   "options": [
+    "Underwater",
+    "On mountains",
+    "In deserts",
+    "In tall trees"
+   ],
+   "answer": 0,
+   "explanation": "Humans live on land, while seals spend much of their time underwater.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q213",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "When a human holds their breath, what oxygen do they have to use?",
+   "options": [
+    "Oxygen freshly taken in from the water around",
+    "Oxygen already stored in lungs, blood and muscles",
+    "Oxygen newly made inside the stomach and bones",
+    "Oxygen slowly passed in through the skin"
+   ],
+   "answer": 1,
+   "explanation": "If we hold our breath, the oxygen already stored in our lungs, blood and muscles is all we have until we breathe again.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q214",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "In which two places can a seal store more oxygen than a human?",
+   "options": [
+    "Its bones and skin",
+    "Its fins and tail",
+    "Its blood and muscles",
+    "Its nose and throat"
+   ],
+   "answer": 2,
+   "explanation": "A seal can store more oxygen in its blood and muscles, helping it stay underwater for a long time.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q215",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "What happens to a seal's heart rate during a dive?",
+   "options": [
+    "It speeds up",
+    "It stays the same",
+    "It stops fully",
+    "It slows down"
+   ],
+   "answer": 3,
+   "explanation": "One of the three seal facts shown is 'Heart rate slows down during a dive'.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q216",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "For how long can some elephant seals stay underwater in a single dive?",
+   "options": [
+    "Up to 2 hours",
+    "Up to 2 minutes",
+    "Up to 20 minutes",
+    "Up to 20 hours"
+   ],
+   "answer": 0,
+   "explanation": "Some elephant seals can stay underwater for up to 2 hours in a single dive.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q217",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "How deep can elephant seals dive?",
+   "options": [
+    "More than 15 metres",
+    "More than 1,500 metres",
+    "More than 150 metres",
+    "More than 15,000 metres"
+   ],
+   "answer": 1,
+   "explanation": "They can dive to depths of more than 1,500 metres — deeper than many tall buildings.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q218",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Compared with humans, how much oxygen can elephant seals carry per kilogram of body mass?",
+   "options": [
+    "A little less than half as much",
+    "Almost exactly the same amount",
+    "More than three times as much",
+    "More than thirty times as much"
+   ],
+   "answer": 2,
+   "explanation": "Elephant seals can carry more than three times as much oxygen per kilogram of body mass as humans.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q219",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Seals breathe underwater with gills, the way fish do.",
+   "answer": false,
+   "explanation": "A seal breathes air with lungs, just like a human. It simply stores more oxygen for its dives.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q220",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "A seal's body is specially adapted for diving.",
+   "answer": true,
+   "explanation": "The page says a seal's body is specially adapted for diving.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q221",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Elephant seals can carry more than ten times as much oxygen per kilogram of body mass as humans.",
+   "answer": false,
+   "explanation": "The figure given is more than THREE times as much, not ten.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q222",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Which TWO of these are seal adaptations shown on the page?",
+   "options": [
+    "More oxygen stored in the blood",
+    "Gills for breathing water",
+    "Heart rate slows down during a dive",
+    "Heart rate speeds up during a dive"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "The page shows: more oxygen stored in the blood, more oxygen stored in muscles, and a heart rate that slows down during a dive.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q223",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Seals' special adaptations help them do three things with oxygen underwater. Which list is correct?",
+   "options": [
+    "Make it, breathe it and waste it quickly",
+    "Store it, warm it and filter it slowly",
+    "Catch it, swallow it and digest it fully",
+    "Store it, conserve it and use it efficiently"
+   ],
+   "answer": 3,
+   "explanation": "Seals have evolved adaptations that help them store oxygen, conserve it and use it efficiently underwater.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q224",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Humans and seals both breathe air with lungs. So what mainly makes a seal so much better at staying underwater?",
+   "options": [
+    "It stores far more oxygen in its body",
+    "It takes oxygen straight from water",
+    "It does not need oxygen when diving",
+    "It has more lungs than a human has"
+   ],
+   "answer": 0,
+   "explanation": "The seal still needs oxygen and still uses lungs, but it stores more oxygen in its blood and muscles and uses it carefully.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q225",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "The page says 1,500 metres is deeper than what?",
+   "options": [
+    "Many small ponds",
+    "Many tall buildings",
+    "Many school pools",
+    "Many garden wells"
+   ],
+   "answer": 1,
+   "explanation": "'More than 1,500 metres — that is deeper than many tall buildings!'",
+   "source": "book:page10"
+  },
+  {
+   "id": "q226",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "In a human, where does the blood carry the oxygen from the lungs?",
+   "options": [
+    "To the nose, mouth and windpipe only",
+    "To the stomach and intestines only",
+    "To the brain, muscles and other parts",
+    "To the hair, nails and teeth only"
+   ],
+   "answer": 2,
+   "explanation": "Our blood carries oxygen to the brain, muscles and other parts of the body.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q227",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Match each 'Amazing Fact' number to what it tells us about elephant seals.",
+   "pairs": [
+    [
+     "Up to 2 hours",
+     "Time underwater in a single dive"
+    ],
+    [
+     "More than 1,500 metres",
+     "Depth they can dive to"
+    ],
+    [
+     "More than three times",
+     "Oxygen per kilogram compared with humans"
+    ],
+    [
+     "Slows down",
+     "Heart rate during a dive"
+    ]
+   ],
+   "explanation": "Elephant seals can stay under for up to 2 hours, dive deeper than 1,500 m, carry over three times the oxygen per kg, and slow their heart rate while diving.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q228",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Over a very long time, seals have ___ special adaptations that help them store and save oxygen.",
+   "options": [
+    "borrowed",
+    "invented",
+    "learned",
+    "evolved"
+   ],
+   "answer": "evolved",
+   "explanation": "The page says that over a very long time seals have evolved special adaptations.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q229",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "Which statement is true of BOTH a human and a seal?",
+   "options": [
+    "Both need oxygen and both have lungs",
+    "Both can dive for up to two hours",
+    "Both slow the heart when on land",
+    "Both breathe water when swimming"
+   ],
+   "answer": 0,
+   "explanation": "'A human and a seal both need oxygen. Both have lungs.' The differences lie in how much oxygen the seal stores and saves.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q230",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "A seal's heart rate slows during a dive. Which of the seal's oxygen 'skills' does this fit best?",
+   "options": [
+    "Breathing in fresh oxygen",
+    "Conserving its stored oxygen",
+    "Filtering the sea water",
+    "Warming up its muscles"
+   ],
+   "answer": 1,
+   "explanation": "The page says seals' adaptations help them store oxygen, conserve it and use it efficiently; a slower heart rate is shown as one of those adaptations.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q231",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Built for Breath: Human vs Seal",
+   "question": "When humans hold their breath, their lungs keep taking in fresh oxygen from the water.",
+   "answer": false,
+   "explanation": "When we hold our breath, the oxygen already stored in our lungs, blood and muscles is all we have until we breathe again.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q232",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "What happens to your breathing when you exercise?",
+   "options": [
+    "It becomes slower and shallower.",
+    "It stops for a short time.",
+    "It becomes faster and deeper.",
+    "It becomes completely irregular."
+   ],
+   "answer": 2,
+   "explanation": "When you exercise, your body makes your breathing faster and deeper so that more oxygen can enter.",
+   "source": "book:page15 A5"
+  },
+  {
+   "id": "q233",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Why do your muscles need more energy when you exercise?",
+   "options": [
+    "They are growing longer",
+    "They are cooling down",
+    "They are resting more",
+    "They are working harder"
+   ],
+   "answer": 3,
+   "explanation": "When you exercise, your muscles work harder and need more energy.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q234",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Why does your body make your breathing faster and deeper during exercise?",
+   "options": [
+    "So that more oxygen can enter the body",
+    "So that more dust can leave the nose",
+    "So that less energy is used by muscles",
+    "So that the heart can slow right down"
+   ],
+   "answer": 0,
+   "explanation": "Faster, deeper breathing lets more oxygen enter your body for the hard-working muscles.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q235",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "What does your heart do when you exercise?",
+   "options": [
+    "Beats slower",
+    "Beats faster",
+    "Stops briefly",
+    "Grows larger"
+   ],
+   "answer": 1,
+   "explanation": "Your heart also beats faster during exercise.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q236",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Why does your heart beat faster during exercise?",
+   "options": [
+    "To carry oxygen-rich blood away from muscles",
+    "To push more air down into the windpipe",
+    "To carry oxygen-rich blood to working muscles",
+    "To keep the diaphragm from moving too fast"
+   ],
+   "answer": 2,
+   "explanation": "The heart beats faster to carry oxygen-rich blood to your working muscles.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q237",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Exercise can make your breathing rate increase.",
+   "answer": true,
+   "explanation": "During exercise breathing becomes faster and deeper, so the breathing rate goes up.",
+   "source": "book:page16 C4"
+  },
+  {
+   "id": "q238",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "When you exercise, your breathing becomes slower and shallower so that your body can save energy.",
+   "answer": false,
+   "explanation": "Breathing becomes FASTER and DEEPER, because working muscles need more energy and therefore more oxygen.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q239",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "In the breathing-rate investigation, you count your breaths for 30 seconds. What do you do with that number?",
+   "options": [
+    "Divide it by 2",
+    "Multiply it by 30",
+    "Add 30 to it",
+    "Multiply it by 2"
+   ],
+   "answer": 3,
+   "explanation": "You count for 30 seconds and multiply by 2 to get breaths per minute.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q240",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Why is the 30-second count multiplied by 2?",
+   "options": [
+    "To get the breaths in one full minute",
+    "To get the breaths in one full hour",
+    "To count breathing in and breathing out",
+    "To count both of the lungs separately"
+   ],
+   "answer": 0,
+   "explanation": "One minute is 60 seconds — twice 30 seconds — so doubling the count gives breaths per minute.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q241",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Meera counts 11 breaths in 30 seconds while sitting still. What is her breathing rate per minute?",
+   "options": [
+    "11",
+    "22",
+    "33",
+    "41"
+   ],
+   "answer": 1,
+   "explanation": "11 × 2 = 22 breaths per minute.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q242",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "After walking briskly on the spot, Arjun counts 17 breaths in 30 seconds. What is his rate per minute?",
+   "options": [
+    "17",
+    "47",
+    "34",
+    "51"
+   ],
+   "answer": 2,
+   "explanation": "17 × 2 = 34 breaths per minute.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q243",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Which 'safe activity' does the investigation suggest doing for one minute?",
+   "options": [
+    "Swimming a length underwater",
+    "Climbing up a tall tree",
+    "Lifting some heavy weights",
+    "Walking briskly on the spot"
+   ],
+   "answer": 3,
+   "explanation": "Step 2 says: do a safe activity, such as walking briskly on the spot, for one minute.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q244",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Put the steps of the breathing-rate investigation in order.",
+   "items": [
+    "Sit quietly, then count your breaths",
+    "Walk briskly on the spot for one minute",
+    "Count your breaths again",
+    "Rest a few minutes and count once more"
+   ],
+   "explanation": "First a resting count, then one minute of activity, a second count, and finally a third count after resting.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q245",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "For which three moments do you record 'breaths per minute' in the investigation?",
+   "options": [
+    "Sitting still, after activity, after resting again",
+    "Lying down, sitting up, standing on one leg",
+    "Before eating, while eating, after eating",
+    "Morning time, afternoon time, night time"
+   ],
+   "answer": 0,
+   "explanation": "The record line reads: Sitting still, After activity, After resting again.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q246",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Which pattern would you expect from the three breathing-rate counts?",
+   "options": [
+    "High, then low, then high again",
+    "Low, then high, then lower again",
+    "Low, then lower, then lowest",
+    "The same number all three times"
+   ],
+   "answer": 1,
+   "explanation": "Breathing is slowest at rest, speeds up after activity, and returns towards the resting rate after you rest again.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q247",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Why does your breathing gradually return towards normal after you rest following exercise?",
+   "options": [
+    "Resting muscles need more energy and oxygen",
+    "The lungs get tired and stop working hard",
+    "Resting muscles need less energy and oxygen",
+    "The windpipe narrows after any exercise"
+   ],
+   "answer": 2,
+   "explanation": "Once you stop, your muscles no longer work as hard, so they need less energy — and less oxygen — and breathing slows again.",
+   "source": "book:page16 D3"
+  },
+  {
+   "id": "q248",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Which body system carries oxygen through your blood to every cell?",
+   "options": [
+    "The respiratory system",
+    "The digestive system",
+    "The excretory system",
+    "The circulatory system"
+   ],
+   "answer": 3,
+   "explanation": "Another body system, the circulatory system, carries the oxygen the rest of the way, through your blood to every cell.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q249",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "The chapter says oxygen has to travel to every part of you, 'from your brain to your ___'. Which word completes it?",
+   "options": [
+    "toes",
+    "nose",
+    "lungs",
+    "ribs"
+   ],
+   "answer": 0,
+   "explanation": "Oxygen must travel 'to every part of you, from your brain to your toes'.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q250",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "The oxygen that crosses into your blood inside the alveoli stays there in the lungs.",
+   "answer": false,
+   "explanation": "It 'does not stay there' — the circulatory system carries it through the blood to every cell.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q251",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "The circulatory system moves oxygen through your blood to every cell that is waiting for it.",
+   "answer": true,
+   "explanation": "That is how oxygen breathed in reaches all the way to your toes.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q252",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Tara counts 14 breaths in 30 seconds while sitting, and 23 breaths in 30 seconds after skipping. By how much did her breaths per minute go up?",
+   "options": [
+    "9",
+    "18",
+    "23",
+    "46"
+   ],
+   "answer": 1,
+   "explanation": "Sitting: 14 × 2 = 28 per minute. After skipping: 23 × 2 = 46 per minute. 46 − 28 = 18 more breaths per minute.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q253",
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Match each body system to its job.",
+   "pairs": [
+    [
+     "Respiratory system",
+     "Brings oxygen into the body"
+    ],
+    [
+     "Circulatory system",
+     "Carries oxygen in blood to every cell"
+    ],
+    [
+     "Digestive system",
+     "Breaks food down into nutrients"
+    ],
+    [
+     "Excretory system",
+     "Removes wastes the body no longer needs"
+    ]
+   ],
+   "explanation": "The respiratory system brings in oxygen, the circulatory system delivers it, the digestive system breaks down food and the excretory system removes wastes.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q254",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Which of these happen when you exercise? Select all that apply.",
+   "options": [
+    "Breathing becomes faster",
+    "Muscles need less energy",
+    "Breathing becomes deeper",
+    "The heart beats faster",
+    "Less oxygen enters the body"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "During exercise breathing is faster and deeper and the heart beats faster, so more oxygen reaches the hard-working muscles.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q255",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "In step 1 of the investigation, for how long do you sit quietly before counting?",
+   "options": [
+    "Ten seconds",
+    "Five minutes",
+    "One minute",
+    "Half an hour"
+   ],
+   "answer": 2,
+   "explanation": "Step 1: sit quietly for one minute, then count your breaths for 30 seconds.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q256",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Breathing, Exercise and the Blood",
+   "question": "Oxygen 'cannot make that journey alone' to your toes. What does this mean?",
+   "options": [
+    "Air must blow it around the body",
+    "Muscles must squeeze it downward",
+    "Nerves must send it as a signal",
+    "Blood must carry it around the body"
+   ],
+   "answer": 3,
+   "explanation": "Oxygen needs the circulatory system: it is moved through your blood to every cell.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q257",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "According to the chapter, where does every breath begin?",
+   "options": [
+    "Outside your body",
+    "Inside your lungs",
+    "Inside your heart",
+    "Under your ribs"
+   ],
+   "answer": 0,
+   "explanation": "'Every breath begins outside your body' — in the air around you.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q258",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "With every breath, what does the respiratory system connect us to?",
+   "options": [
+    "The food inside us",
+    "The world around us",
+    "The bones beneath us",
+    "The sounds behind us"
+   ],
+   "answer": 1,
+   "explanation": "The respiratory system connects us to the world around us with every breath.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q259",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Which thing that our bodies need does the air around us usually contain?",
+   "options": [
+    "Mould",
+    "Smoke",
+    "Oxygen",
+    "Exhaust"
+   ],
+   "answer": 2,
+   "explanation": "The air usually contains many things our bodies need, including oxygen. Smoke, mould and exhaust are pollutants.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q260",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Which TWO of these does the chapter name as sources of air pollution?",
+   "options": [
+    "Vehicles",
+    "Open windows",
+    "Factories",
+    "Garden plants"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Air pollution can come from vehicles, factories, construction, burning waste and other sources.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q261",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Which TWO of these can affect INDOOR air, according to the chapter?",
+   "options": [
+    "Fresh breeze",
+    "Mould",
+    "Dust",
+    "Clean water"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Indoor air can also be affected by smoke, dust, mould and other pollutants.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q262",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "What can asthma cause the airways to do?",
+   "options": [
+    "Become wider",
+    "Become longer",
+    "Become spongy",
+    "Become narrow"
+   ],
+   "answer": 3,
+   "explanation": "Asthma can cause the airways to become narrow, making breathing difficult for some people.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q263",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "What is pneumonia, as described in the chapter?",
+   "options": [
+    "An infection that can affect the lungs",
+    "A muscle that sits below the lungs",
+    "A gas that is breathed out of lungs",
+    "A habit that keeps the lungs healthy"
+   ],
+   "answer": 0,
+   "explanation": "'Some infections, such as pneumonia, can also affect the lungs.'",
+   "source": "book:page12"
+  },
+  {
+   "id": "q264",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "What can trigger asthma symptoms in some people?",
+   "options": [
+    "Clean, fresh garden air",
+    "Smoke, dust or air pollution",
+    "Warm, moist indoor air",
+    "Slow, calm breathing"
+   ],
+   "answer": 1,
+   "explanation": "Smoke, dust or air pollution can trigger symptoms in some people.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q265",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "What should someone do if they are having difficulty breathing?",
+   "options": [
+    "Keep quiet and wait until the next day",
+    "Run around quickly to open up the lungs",
+    "Tell a trusted adult and get medical help",
+    "Hold their breath until it feels better"
+   ],
+   "answer": 2,
+   "explanation": "They should tell a trusted adult and get appropriate medical help.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q266",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Asthma makes the airways wider, so breathing becomes easier.",
+   "answer": false,
+   "explanation": "Asthma can make the airways NARROW, which makes breathing difficult.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q267",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "The chapter names pneumonia as an infection that can affect the lungs.",
+   "answer": true,
+   "explanation": "Pneumonia is given as an example of an infection that can affect the lungs.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q268",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Air pollution is only an outdoor problem; the air indoors is always clean.",
+   "answer": false,
+   "explanation": "Indoor air can also be affected by smoke, dust, mould and other pollutants.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q269",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Dust, smoke and pollutants can enter the air around us.",
+   "answer": true,
+   "explanation": "Besides useful things like oxygen, dust, smoke and pollutants can also enter the air.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q270",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "In Checkpoint 3, what is the drawback of Place A, the open ground?",
+   "options": [
+    "There is far too little space to run",
+    "It is too far from the school building",
+    "It is indoors and has no fresh air",
+    "Many vehicles pass by on the busy road"
+   ],
+   "answer": 3,
+   "explanation": "Place A is spacious but beside a busy road, where many vehicles pass by and can pollute the air.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q271",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "In Checkpoint 3, what is the drawback of Place B, the courtyard inside the school?",
+   "options": [
+    "There is less space to run",
+    "There is a busy road beside it",
+    "There are many vehicles passing",
+    "There is smoke from a factory"
+   ],
+   "answer": 0,
+   "explanation": "Place B is farther from the road, but it is smaller, so there is less space to run.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q272",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Thinking about her team's respiratory systems, what should Aarika consider besides how much space there is?",
+   "options": [
+    "How loud the echo is at each place",
+    "How clean the air is at each place",
+    "How green the walls are at each place",
+    "How shiny the floor is at each place"
+   ],
+   "answer": 1,
+   "explanation": "Children breathe faster and deeper when they exercise, so the quality of the air — far from vehicle exhaust — matters as well as space.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q273",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Two children sit in a dusty room. One starts coughing; the other does not. Does this mean the dusty air is harmless?",
+   "options": [
+    "Yes, since only one child coughed",
+    "Yes, as dust is filtered by the ribs",
+    "No, dust can still affect the airways",
+    "No, since dust always causes asthma"
+   ],
+   "answer": 2,
+   "explanation": "Dust is a pollutant that 'can trigger symptoms in some people'. One child not coughing does not make the dusty air clean or safe.",
+   "source": "book:page16 E2"
+  },
+  {
+   "id": "q274",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Why does caring for our respiratory system also mean caring for the air around us?",
+   "options": [
+    "The air around us is made by our lungs",
+    "The air around us is stored in our bones",
+    "The air around us is cleaned by our ribs",
+    "The air around us is what we breathe in"
+   ],
+   "answer": 3,
+   "explanation": "Every breath begins outside the body, so whatever is in the surrounding air — clean or polluted — enters our respiratory system.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q275",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "The chapter lists places the air may have travelled through before reaching your nose. Which of these is NOT on that list?",
+   "options": [
+    "A swimming pool",
+    "A classroom",
+    "A busy road",
+    "A playground"
+   ],
+   "answer": 0,
+   "explanation": "The list is: your home, your classroom, a garden, a busy road or a playground. A swimming pool is not mentioned.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q276",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "What is our respiratory system 'constantly exposed to'?",
+   "options": [
+    "The food we eat",
+    "The air around us",
+    "The water we drink",
+    "The light we see"
+   ],
+   "answer": 1,
+   "explanation": "'Our respiratory system is constantly exposed to the air around us.'",
+   "source": "book:page12"
+  },
+  {
+   "id": "q277",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Match each item to what the chapter says about it.",
+   "pairs": [
+    [
+     "Asthma",
+     "Airways can become narrow"
+    ],
+    [
+     "Pneumonia",
+     "An infection that can affect the lungs"
+    ],
+    [
+     "Vehicles and factories",
+     "Sources of air pollution"
+    ],
+    [
+     "Mould",
+     "Can affect indoor air"
+    ],
+    [
+     "Oxygen",
+     "Something in air that our bodies need"
+    ]
+   ],
+   "explanation": "Asthma narrows airways; pneumonia is a lung infection; vehicles and factories pollute; mould affects indoor air; oxygen is what we need from air.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q278",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "A school is beside a busy road, and each morning many vehicles wait outside with their engines running. How could this affect the air around the school?",
+   "options": [
+    "It adds oxygen to the air",
+    "It removes dust from the air",
+    "It adds exhaust to the air",
+    "It adds moisture to the air"
+   ],
+   "answer": 2,
+   "explanation": "Running engines add exhaust to the air — the same example given in the chapter's table.",
+   "source": "book:page16 F"
+  },
+  {
+   "id": "q279",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Which TWO actions could that school take to help keep the air cleaner?",
+   "options": [
+    "Ask drivers to switch off engines while waiting",
+    "Burn the fallen leaves near the gate",
+    "Encourage walking, cycling or public transport",
+    "Ask drivers to keep engines running"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Switching off waiting engines and using fewer vehicles both cut exhaust. Burning leaves and idling engines add pollution.",
+   "source": "book:page16 F"
+  },
+  {
+   "id": "q280",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Clean Air and Breathing Problems",
+   "question": "Construction and burning waste are both named as sources of air pollution.",
+   "answer": true,
+   "explanation": "The list of sources is: vehicles, factories, construction, burning waste and other sources.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q281",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "What did Vinisha Umashankar design?",
+   "options": [
+    "A wind powered water pump",
+    "A solar powered school bus",
+    "A battery powered air filter",
+    "A solar powered ironing cart"
+   ],
+   "answer": 3,
+   "explanation": "Vinisha designed a solar powered ironing cart that uses energy from the Sun instead of charcoal.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q282",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "How old was Vinisha when she noticed the problem with the ironing vendors?",
+   "options": [
+    "12",
+    "10",
+    "15",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "'When Vinisha Umashankar was 12, she noticed that ironing vendors used charcoal to heat their irons.'",
+   "source": "book:page13"
+  },
+  {
+   "id": "q283",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "What did the ironing vendors use to heat their irons?",
+   "options": [
+    "Sunlight",
+    "Charcoal",
+    "Electricity",
+    "Kerosene"
+   ],
+   "answer": 1,
+   "explanation": "The vendors used charcoal, and burning it produced smoke.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q284",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Why was burning charcoal a problem?",
+   "options": [
+    "It used up the water and added to drought",
+    "It made the irons too cool to press clothes",
+    "It produced smoke and added to air pollution",
+    "It took the vendors too long to get ready"
+   ],
+   "answer": 2,
+   "explanation": "Burning charcoal produced smoke and added to air pollution.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q285",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "Where does Vinisha's ironing cart get its energy?",
+   "options": [
+    "From the wind",
+    "From charcoal",
+    "From petrol",
+    "From the Sun"
+   ],
+   "answer": 3,
+   "explanation": "The cart is 'powered by the Sun' — a clean source of energy.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q286",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Which award did Vinisha win in 2020?",
+   "options": [
+    "The Children's Climate Prize",
+    "The Earthshot Prize",
+    "The Clean Our Air Medal",
+    "The UNICEF Youth Prize"
+   ],
+   "answer": 0,
+   "explanation": "In 2020 she won the Children's Climate Prize, recognised for her innovative solution to an environmental problem.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q287",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "What happened for Vinisha in 2021?",
+   "options": [
+    "She won the Children's Climate Prize",
+    "She was a finalist for The Earthshot Prize",
+    "She became a UNICEF Youth Advocate",
+    "She first noticed the charcoal irons"
+   ],
+   "answer": 1,
+   "explanation": "In 2021 she was a finalist for The Earthshot Prize.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q288",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Small Actions, Shared Air",
+   "question": "In which Earthshot Prize category was Vinisha selected?",
+   "options": [
+    "Fix Our Climate",
+    "Revive Our Oceans",
+    "Clean Our Air",
+    "Protect Our Forests"
+   ],
+   "answer": 2,
+   "explanation": "She was selected in the 'Clean Our Air' category.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q289",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Where did Vinisha speak at the age of 15, sharing her ideas with world leaders?",
+   "options": [
+    "COP26 in Chennai",
+    "UNICEF in Geneva",
+    "Earthshot in London",
+    "COP26 in Glasgow"
+   ],
+   "answer": 3,
+   "explanation": "At age 15 she spoke at COP26 in Glasgow.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q290",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "For 2024–2025, Vinisha was recognised as what?",
+   "options": [
+    "A UNICEF India Youth Advocate",
+    "An Earthshot Prize winner",
+    "A COP26 world leader",
+    "A Climate Prize judge"
+   ],
+   "answer": 0,
+   "explanation": "She was recognised as a UNICEF India Youth Advocate (2024–2025) for her work towards a cleaner and greener future.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q291",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Match each date or age to Vinisha's achievement.",
+   "pairs": [
+    [
+     "2020",
+     "Won the Children's Climate Prize"
+    ],
+    [
+     "2021",
+     "Finalist for The Earthshot Prize"
+    ],
+    [
+     "Age 15",
+     "Spoke at COP26 in Glasgow"
+    ],
+    [
+     "2024–2025",
+     "UNICEF India Youth Advocate"
+    ]
+   ],
+   "explanation": "These four achievements are listed under 'Her Achievements' on the Eco Route page.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q292",
+   "type": "order",
+   "difficulty": "tricky",
+   "topic": "Small Actions, Shared Air",
+   "question": "Put these events from Vinisha's story in order.",
+   "items": [
+    "At 12, she notices vendors heating irons with charcoal",
+    "She wins the Children's Climate Prize (2020)",
+    "She speaks at COP26 in Glasgow at age 15",
+    "She is a UNICEF India Youth Advocate (2024–2025)"
+   ],
+   "explanation": "She noticed the problem at 12, won the Children's Climate Prize in 2020, spoke at COP26 at 15, and was a UNICEF India Youth Advocate in 2024–2025.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q293",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "Vinisha's ironing cart works by burning charcoal more cleanly.",
+   "answer": false,
+   "explanation": "It does not burn charcoal at all — it uses energy from the Sun instead.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q294",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "The sign on Vinisha's cart says it is 'Powered by the Sun'.",
+   "answer": true,
+   "explanation": "The cart in the picture carries the words 'IRON-MAX' and 'Powered by the Sun'.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q295",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Small Actions, Shared Air",
+   "question": "Vinisha won The Earthshot Prize in 2021.",
+   "answer": false,
+   "explanation": "She was a FINALIST for The Earthshot Prize in 2021. The prize she won (in 2020) was the Children's Climate Prize.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q296",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "'From Noticing to Creating' says Vinisha turned an everyday problem into what?",
+   "options": [
+    "An excuse for doing less",
+    "An opportunity for change",
+    "A reason to stop ironing",
+    "A way to burn more coal"
+   ],
+   "answer": 1,
+   "explanation": "She 'turned an everyday problem into an opportunity for change'.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q297",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "In the 'Try it!' table, the example of what is happening is 'Vehicles left running while waiting'. How could it affect the air?",
+   "options": [
+    "It adds mould to the air",
+    "It adds pollen to the air",
+    "It adds exhaust to the air",
+    "It adds oxygen to the air"
+   ],
+   "answer": 2,
+   "explanation": "The worked example says running vehicles add exhaust to the air.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q298",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "For that same example, what does the table say we could do differently?",
+   "options": [
+    "Keep the windows shut while waiting",
+    "Drive round the block while waiting",
+    "Sound the horn loudly while waiting",
+    "Switch off the engine while waiting"
+   ],
+   "answer": 3,
+   "explanation": "'Switch off the engine while waiting' stops the exhaust at its source.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q299",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "How should indoor spaces be kept, according to the chapter's tips?",
+   "options": [
+    "Clean and well ventilated",
+    "Warm and tightly sealed",
+    "Dark and slightly damp",
+    "Dusty but well lit"
+   ],
+   "answer": 0,
+   "explanation": "'Keep indoor spaces clean and well ventilated.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q300",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "Which things does the chapter say you should NOT burn?",
+   "options": [
+    "Candles, lamps or incense",
+    "Leaves, plastic or other waste",
+    "Wood, coal or cooking gas",
+    "Paper, cloth or cardboard"
+   ],
+   "answer": 1,
+   "explanation": "'Do not burn leaves, plastic or other waste.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q301",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "What does the chapter suggest for short journeys, when it is safe?",
+   "options": [
+    "Take a car",
+    "Ride a scooter",
+    "Walk or cycle",
+    "Hire a taxi"
+   ],
+   "answer": 2,
+   "explanation": "'Walk or cycle for short journeys when it is safe to do so.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q302",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "What should you do when you cough or sneeze?",
+   "options": [
+    "Cover your eyes and ears",
+    "Hold your breath tightly",
+    "Turn towards a friend",
+    "Cover your mouth and nose"
+   ],
+   "answer": 3,
+   "explanation": "'Wash your hands and cover your mouth and nose when you cough or sneeze.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q303",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "The chapter says to tell an adult if you have a persistent cough, wheezing or what?",
+   "options": [
+    "Difficulty breathing",
+    "Difficulty sleeping",
+    "A sudden hunger",
+    "A humming voice"
+   ],
+   "answer": 0,
+   "explanation": "'Tell an adult if you have a persistent cough, wheezing or difficulty breathing.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q304",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Which TWO of these are tips given in 'Small actions, shared air'?",
+   "options": [
+    "Keep away from smoke and strong fumes",
+    "Burn dry leaves to clear the garden",
+    "Keep dust under control at home and school",
+    "Keep all windows shut at all times"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "The tips include keeping away from smoke and strong fumes and keeping dust under control. Burning leaves and sealing rooms go against the advice.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q305",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Small Actions, Shared Air",
+   "question": "The chapter advises keeping indoor spaces tightly closed so that no outside air can get in.",
+   "answer": false,
+   "explanation": "It advises keeping indoor spaces clean and WELL VENTILATED — letting fresh air move through.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q306",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "Washing your hands is one of the healthy habits shown in the chapter.",
+   "answer": true,
+   "explanation": "'Wash your hands and cover your mouth and nose when you cough or sneeze.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q307",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Which tip most directly cuts down vehicle exhaust in the air we share?",
+   "options": [
+    "Wash your hands before each meal",
+    "Use public transport when possible",
+    "Keep dust under control at home",
+    "Cover your nose when you sneeze"
+   ],
+   "answer": 1,
+   "explanation": "Using public transport (or walking and cycling) means fewer vehicles on the road and so less exhaust.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q308",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "Keep indoor spaces clean and well ___.",
+   "options": [
+    "decorated",
+    "insulated",
+    "ventilated",
+    "heated"
+   ],
+   "answer": "ventilated",
+   "explanation": "Well-ventilated rooms let fresh air in and stale or polluted air out.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q309",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Every breath is described as 'a quiet connection' between which two things?",
+   "options": [
+    "Your heart and the lungs beside it",
+    "Your nose and the mouth below it",
+    "Your voice and the ears that hear it",
+    "Your body and the world around you"
+   ],
+   "answer": 3,
+   "explanation": "'Every breath is a quiet connection between your body and the world around you. Take care of both.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q310",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "The chapter says your body works in isolation from the air around you.",
+   "answer": false,
+   "explanation": "'Your body does not work in isolation. With every breath, you interact with the air around you.'",
+   "source": "book:page14"
+  },
+  {
+   "id": "q311",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Small Actions, Shared Air",
+   "question": "In the neighbourhood 'Try it!', how many examples of things that may affect the air are you asked to find?",
+   "options": [
+    "Two",
+    "One",
+    "Five",
+    "Ten"
+   ],
+   "answer": 0,
+   "explanation": "'Find two examples and complete the table. One example has been done for you.'",
+   "source": "book:page13"
+  },
+  {
+   "id": "q312",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Tell an adult if you have a persistent cough, ___ or difficulty breathing.",
+   "options": [
+    "humming",
+    "wheezing",
+    "yawning",
+    "sneezing"
+   ],
+   "answer": "wheezing",
+   "explanation": "A persistent cough, wheezing or difficulty breathing are signs to tell an adult about.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q313",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Small Actions, Shared Air",
+   "question": "Which of these would go AGAINST the chapter's advice for healthy lungs and clean air?",
+   "options": [
+    "Cycling to a nearby friend's home",
+    "Opening windows to air a room",
+    "Burning plastic waste in the yard",
+    "Taking the bus to the market"
+   ],
+   "answer": 2,
+   "explanation": "The chapter says do not burn leaves, plastic or other waste. Cycling, ventilating rooms and public transport are all recommended.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q314",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Besides reducing smoke, what else is good about Vinisha's idea?",
+   "options": [
+    "It uses a cheap kind of charcoal",
+    "It makes clothes dry much faster",
+    "It needs no vendor to do the work",
+    "It uses a clean source of energy"
+   ],
+   "answer": 3,
+   "explanation": "Her idea could help reduce smoke 'while also using a clean source of energy' — the Sun.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q315",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Small Actions, Shared Air",
+   "question": "Taking care of your respiratory system also means caring for the surroundings we share.",
+   "answer": true,
+   "explanation": "The chapter's closing message: caring for your respiratory system also means caring for the surroundings we share.",
+   "source": "book:page14"
+  }
+ ]
+}

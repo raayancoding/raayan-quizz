@@ -597,7 +597,7 @@
     window.addEventListener("pagehide", () => { if (cur) markPage(cur.book, cur.page); });
   }
 
-  RQ.books = { bookFor, quizFor, openReader, renderBooks, loadRead, reload, get list() { return books; } };
+  RQ.books = { bookFor, quizFor, openReader, renderBooks, loadRead, reload, pageText, langFor, closeReader, get list() { return books; }, get cur() { return cur; } };
   RQ.views.books = renderBooks;
   bind();
   RQ.ready.then(loadIndex).then(() => RQ.renderHome());

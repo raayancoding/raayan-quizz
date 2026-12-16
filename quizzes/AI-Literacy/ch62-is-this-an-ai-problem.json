@@ -1,0 +1,3083 @@
+{
+  "schemaVersion": 1,
+  "id": "ai-literacy-ch62-is-this-an-ai-problem",
+  "title": "Is This an AI Problem?",
+  "subject": "AI-Literacy",
+  "grade": 4,
+  "sourceDir": "output/AI-Literacy/62_Is-This-an-AI-Problem",
+  "chapter": "62. Is This an AI Problem?",
+  "topic": "Full Chapter",
+  "description": "Use the 3-Condition Test (clear, specific, uses data) to decide whether a problem is ready for AI, and spot the parts that still need people.",
+  "tags": [
+    "ai-literacy",
+    "grade4",
+    "ai-ready-problems",
+    "3-condition-test",
+    "problem-definition",
+    "data",
+    "human-judgment",
+    "amazon-go"
+  ],
+  "cards": [
+    {
+      "front": "AI-ready problem",
+      "back": "A problem that is clear, specific and uses data, so AI can actually work on it."
+    },
+    {
+      "front": "The 3-Condition Test",
+      "back": "Ask three things: Is it clear? Is it specific? Does it use data? It must pass all three."
+    },
+    {
+      "front": "Clear",
+      "back": "Everyone can tell exactly what is being asked. 'Improve learner health' is not clear."
+    },
+    {
+      "front": "Specific",
+      "back": "It names exactly who, what, how many and when - like 'Grade 4A, more than 3 PE classes, this term'."
+    },
+    {
+      "front": "Uses data",
+      "back": "There is real information to work on, such as an attendance register or a messaging history."
+    },
+    {
+      "front": "Problem A vs Problem B",
+      "back": "'Improve learner health' is too vague. 'Use the register to find 4A learners who missed more than 3 PE classes' is AI-ready."
+    },
+    {
+      "front": "Why do 'Help...' problems fail?",
+      "back": "'Help our team win more' and 'help learners feel happier' are wishes: no exact task, no data named."
+    },
+    {
+      "front": "A perfect job for AI",
+      "back": "'Sort 3,500 learners' records by class and last name' - an exact rule on records that already exist."
+    },
+    {
+      "front": "Ananya's story",
+      "back": "AI can find WHEN messages dropped by more than 50%, but not WHY. Mending a friendship needs people."
+    },
+    {
+      "front": "Define before you build",
+      "back": "The Pune company began building before clearly defining 'improve well-being' - the wrong way round."
+    },
+    {
+      "front": "Problem Surgeon report",
+      "back": "Before Surgery, Diagnosis Report, After Surgery, Human Check, then your name."
+    },
+    {
+      "front": "Human Check",
+      "back": "One important part of any problem that still needs human thinking, care or judgment."
+    },
+    {
+      "front": "Amazon Go lesson",
+      "back": "A problem that looked AI-ready still needed 1,000+ workers in India, because real-world data is messy."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "How many conditions does the worksheet's test use to check whether a problem is AI-ready?",
+      "options": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "answer": 0,
+      "explanation": "It is called the 3-Condition Test because it asks three things: is the problem clear, is it specific, and does it use data.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "Which set lists the three conditions of the 3-Condition Test?",
+      "options": [
+        "Fast, cheap, uses robots",
+        "Clear, specific, uses data",
+        "Clear, popular, uses money",
+        "New, specific, uses games"
+      ],
+      "answer": 1,
+      "explanation": "The worksheet names the test's conditions as clear, specific and uses data. Speed, cost, popularity and newness are not part of it.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "The worksheet's big question is: 'What makes a problem a good ___ for AI?'",
+      "options": [
+        "test",
+        "rule",
+        "fit",
+        "name"
+      ],
+      "answer": "fit",
+      "explanation": "The heading asks what makes a problem a good FIT for AI - meaning a problem AI is suited to work on.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q4",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "A problem that is clear, specific and uses data is a good fit for AI.",
+      "answer": true,
+      "explanation": "Those are exactly the three conditions the worksheet gives for an AI-ready problem.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q5",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "A problem only needs to pass one of the three conditions to be called AI-ready.",
+      "answer": false,
+      "explanation": "The final verdict 'AI-ready' depends on all three: clear, specific AND data-ready. Passing just one is not enough.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The 3-Condition Test",
+      "question": "What does the 'Clear?' condition check about a problem?",
+      "options": [
+        "Whether the problem is fun enough to solve",
+        "Whether a computer was already bought for it",
+        "Whether the problem was written in neat ink",
+        "Whether everyone can tell what is being asked"
+      ],
+      "answer": 3,
+      "explanation": "A clear problem leaves no doubt about what is being asked. 'Improve learner health' is unclear because 'health' could mean many things.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The 3-Condition Test",
+      "question": "What does the 'Specific?' condition check?",
+      "options": [
+        "Whether it names exactly who, what and when",
+        "Whether it covers as many topics as it can",
+        "Whether it was written by a famous expert",
+        "Whether it can be solved in under a minute"
+      ],
+      "answer": 0,
+      "explanation": "A specific problem pins down the details, like Problem B: Grade 4A, more than 3 PE classes, this term. Covering many topics makes it LESS specific.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The 3-Condition Test",
+      "question": "What does the 'Does it use data?' condition check?",
+      "options": [
+        "Whether the problem has a very exciting title",
+        "Whether there is information for AI to work on",
+        "Whether the AI system costs a lot of money",
+        "Whether people enjoy talking about the idea"
+      ],
+      "answer": 1,
+      "explanation": "AI works on data. Problem B passes because it uses the attendance register; a problem with no information to work on fails.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "Which of these is an example of data in the worksheet?",
+      "options": [
+        "A feeling of happiness",
+        "A wish to win matches",
+        "An attendance register",
+        "A hope for good health"
+      ],
+      "answer": 2,
+      "explanation": "The attendance register is a real record that can be counted. Feelings, wishes and hopes are not data until something is recorded.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The 3-Condition Test",
+      "question": "A problem is clear and specific, but there is no data at all. What is the verdict?",
+      "options": [
+        "It is fully AI-ready",
+        "It needs no test at all",
+        "It is too easy for AI",
+        "It is not AI-ready yet"
+      ],
+      "answer": 3,
+      "explanation": "All three conditions must pass. Without data the AI has nothing to work on, so the problem is not AI-ready yet, however clear it sounds.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q11",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "The 3-Condition Test",
+      "question": "Select ALL the conditions in the 3-Condition Test.",
+      "options": [
+        "Is it clear?",
+        "Is it specific?",
+        "Does it use data?",
+        "Is it expensive?",
+        "Is it brand new?"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The test asks only three things: clear, specific and uses data. Cost and newness are not conditions.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "Match each condition to the question it asks.",
+      "pairs": [
+        [
+          "Clear",
+          "Can everyone tell what is being asked?"
+        ],
+        [
+          "Specific",
+          "Does it say exactly who, what and when?"
+        ],
+        [
+          "Data",
+          "Is there information for AI to use?"
+        ]
+      ],
+      "explanation": "Clear = the ask is understood; Specific = exact details are named; Data = there is information to work on.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "Put the three conditions in the order the worksheet lists them.",
+      "items": [
+        "Is it clear?",
+        "Is it specific?",
+        "Does it use data?"
+      ],
+      "explanation": "The worksheet lists them as: Is it clear? Is it specific? Does it use data?",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q14",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "A problem that passes all three conditions is called AI-___.",
+      "options": [
+        "ready",
+        "proof",
+        "shaped",
+        "driven"
+      ],
+      "answer": "ready",
+      "explanation": "The worksheet uses the word AI-ready for a problem that is clear, specific and data-ready.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q15",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "The 3-Condition Test",
+      "question": "A problem can sound important and still fail the 3-Condition Test.",
+      "answer": true,
+      "explanation": "'Improve learner health' matters a lot, yet it is too vague to pass. The test checks how the problem is written, not how important it is.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q16",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "Which word in the worksheet's table means a problem passes the data condition?",
+      "options": [
+        "Data-proof",
+        "Data-ready",
+        "Data-heavy",
+        "Data-free"
+      ],
+      "answer": 1,
+      "explanation": "The table's third column is headed 'Data-ready?' - the data needed is available to use.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The 3-Condition Test",
+      "question": "Why should the 3-Condition Test be done BEFORE building an AI system?",
+      "options": [
+        "So the AI can be sold for a much higher price later",
+        "So the builders can skip collecting any information",
+        "So the AI is built for a problem that is well defined",
+        "So nobody has to think about the problem ever again"
+      ],
+      "answer": 2,
+      "explanation": "In the Pune story the company built first and defined later - the wrong way round. Testing first makes sure the system aims at a well-defined problem.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The 3-Condition Test",
+      "question": "What is the title of this worksheet?",
+      "options": [
+        "Is this an AI Robot?",
+        "Who built this AI?",
+        "Can AI do my work?",
+        "Is this an AI Problem?"
+      ],
+      "answer": 3,
+      "explanation": "The worksheet is titled 'Is this an AI Problem?' - it is about judging whether a problem suits AI.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The 3-Condition Test",
+      "question": "Which statement about the three conditions is correct?",
+      "options": [
+        "A vague problem can fail more than one of them",
+        "A problem can never fail more than one of them",
+        "Only problems about sport can pass all of them",
+        "Passing them means humans are no longer needed"
+      ],
+      "answer": 0,
+      "explanation": "'Improve learner health' is unclear, not specific and names no data - it fails several at once. And the Human Check shows people are still needed.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "What does Problem A say?",
+      "options": [
+        "Improve learner marks at our school",
+        "Improve learner health at our school",
+        "Count the learners in our school",
+        "Build a new gym hall at our school"
+      ],
+      "answer": 1,
+      "explanation": "Problem A is 'Improve learner health at our school' - a big aim with no exact task.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q21",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Which of the two problems in question 1 is the most AI-ready?",
+      "options": [
+        "Problem A, the learner health one",
+        "Both problems, in the same way",
+        "Problem B, the PE attendance one",
+        "Neither problem, as both are vague"
+      ],
+      "answer": 2,
+      "explanation": "Problem B is clear, specific and uses the attendance register. Problem A is too broad.",
+      "source": "worksheet:Q1a"
+    },
+    {
+      "id": "q22",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Which record does Problem B use as its data?",
+      "options": [
+        "The school lunch menu",
+        "The library book list",
+        "The sports day photos",
+        "The attendance register"
+      ],
+      "answer": 3,
+      "explanation": "Problem B says 'Use the attendance register' - that is the data the AI works on.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q23",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Which class does Problem B look at?",
+      "options": [
+        "Grade 4A",
+        "Grade 4B",
+        "Grade 5A",
+        "Grade 3A"
+      ],
+      "answer": 0,
+      "explanation": "Problem B names Grade 4A learners only - one exact class.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q24",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Problem B looks for learners who missed more than how many PE classes?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "The problem says 'missed more than 3 PE classes this term'.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q25",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Which lessons does Problem B count?",
+      "options": [
+        "Art classes",
+        "Maths classes",
+        "PE classes",
+        "Music classes"
+      ],
+      "answer": 2,
+      "explanation": "Problem B is about missed PE classes, which links back to learner health.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q26",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Over what time period does Problem B count missed classes?",
+      "options": [
+        "This week",
+        "This year",
+        "This month",
+        "This term"
+      ],
+      "answer": 3,
+      "explanation": "Problem B ends with 'this term', so the time period is fixed - part of what makes it specific.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q27",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem A vs Problem B",
+      "question": "Why is Problem B clear?",
+      "options": [
+        "It says exactly what must be found",
+        "It uses very long and hard words",
+        "It asks for health to be improved",
+        "It leaves the goal open to anyone"
+      ],
+      "answer": 0,
+      "explanation": "Anyone reading Problem B knows the task: find the Grade 4A learners who missed more than 3 PE classes.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q28",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem A vs Problem B",
+      "question": "Which detail makes Problem B specific?",
+      "options": [
+        "It talks about the health of everyone",
+        "It names one class and an exact number",
+        "It lets the AI choose its own target",
+        "It avoids naming any group or number"
+      ],
+      "answer": 1,
+      "explanation": "Grade 4A and 'more than 3' are exact details. Talking about everyone's health is what makes Problem A broad.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem A vs Problem B",
+      "question": "Why does Problem A NOT fit AI well as it is written?",
+      "options": [
+        "It is too short to type into a PC",
+        "It names too many exact numbers",
+        "It is too broad and names no data",
+        "It is only about a single learner"
+      ],
+      "answer": 2,
+      "explanation": "'Improve learner health' does not say what to measure, for whom, or which data to use.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q30",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Problem B tells the AI which data to use.",
+      "answer": true,
+      "explanation": "It begins 'Use the attendance register', so the data source is named.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q31",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Problem A names the exact learners whose health should be checked.",
+      "answer": false,
+      "explanation": "Problem A only says 'learner health at our school' - no class, group or number is named.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q32",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Problem A vs Problem B",
+      "question": "Problem A is not AI-ready because learner health does not matter.",
+      "answer": false,
+      "explanation": "Health matters a great deal. Problem A fails because of how it is written - too vague - not because the topic is unimportant.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q33",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Problem A vs Problem B",
+      "question": "Select ALL the details Problem B gives.",
+      "options": [
+        "The name of the PE teacher",
+        "The class: Grade 4A",
+        "The data: attendance register",
+        "The reason each learner was absent"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "Problem B names the class and the register. It says nothing about why learners were absent or who teaches PE.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q34",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Problem A vs Problem B",
+      "question": "Select ALL the reasons Problem A fails the test.",
+      "options": [
+        "It is about a school",
+        "It mentions learners",
+        "It does not say what 'health' means",
+        "It names no data to use"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "Problem A is unclear about 'health' and names no data. Being about a school or learners is not a fault - Problem B is too.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q35",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Problem A vs Problem B",
+      "question": "Problem B uses the attendance ___ as its data.",
+      "options": [
+        "timetable",
+        "notebook",
+        "calendar",
+        "register"
+      ],
+      "answer": "register",
+      "explanation": "The problem reads: 'Use the attendance register to find Grade 4A learners who missed more than 3 PE classes this term.'",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q36",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Problem A vs Problem B",
+      "question": "Match each part of Problem B to what it tells the AI.",
+      "pairs": [
+        [
+          "Attendance register",
+          "Which data to use"
+        ],
+        [
+          "Grade 4A",
+          "Which learners to look at"
+        ],
+        [
+          "More than 3 PE classes",
+          "What to count"
+        ],
+        [
+          "This term",
+          "Which time period"
+        ]
+      ],
+      "explanation": "Every part of Problem B answers a question: which data, which learners, what to count and over what time.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q37",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Problem A vs Problem B",
+      "question": "Problem B finds learners who missed many PE classes. What does it NOT tell us?",
+      "options": [
+        "Why each learner missed the classes",
+        "Which class the learners belong to",
+        "Which register holds the records",
+        "How many missed classes to look for"
+      ],
+      "answer": 0,
+      "explanation": "The register shows who was absent and how often, but not the reason. Finding out why needs a person to ask.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q38",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Problem A vs Problem B",
+      "question": "A Grade 4A learner missed exactly 3 PE classes this term. Is this learner in Problem B's list?",
+      "options": [
+        "Yes, 3 is enough here",
+        "No, it needs more than 3",
+        "Yes, any miss counts",
+        "No, it needs 10 or more"
+      ],
+      "answer": 1,
+      "explanation": "'More than 3' means 4 or more. Exactly 3 does not count - a specific problem can be checked this precisely.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem A vs Problem B",
+      "question": "A Grade 4B learner missed 6 PE classes this term. Why is this learner not in Problem B's list?",
+      "options": [
+        "The learner missed too few classes",
+        "The register has no PE records",
+        "The problem only looks at Grade 4A",
+        "The problem only looks at Grade 5"
+      ],
+      "answer": 2,
+      "explanation": "Six is more than 3, but Problem B is specific to Grade 4A, so a Grade 4B learner is outside it.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q40",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Problem A vs Problem B",
+      "question": "Order these problems from MOST vague to MOST AI-ready.",
+      "items": [
+        "Improve learner health at our school",
+        "Find learners who miss PE classes",
+        "Use the register to find 4A learners who missed over 3 PE classes this term"
+      ],
+      "explanation": "Each step adds detail: first a broad aim, then a rough task, then an exact task with class, number, time period and data.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Which of these problems gets the verdict AI-ready?",
+      "options": [
+        "Help learners feel happier",
+        "Help our cricket team win",
+        "Improve learners' well-being",
+        "Sort 3,500 learners' records"
+      ],
+      "answer": 3,
+      "explanation": "Sorting 3,500 records by class and last name is clear, specific and data-ready. The other three are broad wishes.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "How many learners' records must be sorted in problem (c)?",
+      "options": [
+        "3,500",
+        "350",
+        "5,300",
+        "35,000"
+      ],
+      "answer": 0,
+      "explanation": "Problem (c) reads 'Sort 3,500 learners' records by class and last name.'",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q43",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "By what are the records in problem (c) sorted?",
+      "options": [
+        "Age and first name",
+        "Class and last name",
+        "Height and weight",
+        "Marks and roll number"
+      ],
+      "answer": 1,
+      "explanation": "The rule is stated exactly: by class and last name.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q44",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Why is 'Help learners feel happier at school' hard for AI?",
+      "options": [
+        "Schools are not allowed to use any computers",
+        "There are too few learners in most schools",
+        "'Happier' is a feeling that is hard to measure",
+        "Happy learners never write anything down"
+      ],
+      "answer": 2,
+      "explanation": "The problem does not say what 'happier' means or how to measure it, and no data is named.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "What is missing from 'Help our cricket team win more matches'?",
+      "options": [
+        "The name of the sport being played",
+        "The wish for the team to do better",
+        "The word 'help' at the very start",
+        "The exact task and the data to use"
+      ],
+      "answer": 3,
+      "explanation": "It names the sport and the wish, but not what exactly the AI should do or which data it should work on.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q46",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "'Help our cricket team win more matches' gets the verdict AI-ready.",
+      "answer": false,
+      "explanation": "It gives no exact task and names no data, so it is not AI-ready as written.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q47",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "'Sort 3,500 learners' records by class and last name' passes all three conditions.",
+      "answer": true,
+      "explanation": "The task is clear, the sorting rule is specific, and the records are the data.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q48",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "'Help learners feel happier at school' is data-ready because every school has learners.",
+      "answer": false,
+      "explanation": "Having learners is not the same as having data. The problem names no records or measurements about happiness.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q49",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Why is sorting 3,500 records a good job for AI?",
+      "options": [
+        "The rule is exact and the records already exist",
+        "The records are secret and nobody may see them",
+        "The task needs kindness and careful listening",
+        "The goal is a feeling that changes every day"
+      ],
+      "answer": 0,
+      "explanation": "A fixed rule (class, then last name) applied to existing data is just the kind of task a computer does well.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q50",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Which rewrite would make the cricket problem more AI-ready?",
+      "options": [
+        "Make everyone on the team try much harder at practice",
+        "Use last season's scorecards to count each player's runs",
+        "Help the cricket team become the best in the country",
+        "Ask the coach to feel more hopeful about every match"
+      ],
+      "answer": 1,
+      "explanation": "The rewrite names data (scorecards) and an exact task (count each player's runs). The others are still wishes.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q51",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Which rewrite makes the 'feel happier' problem more specific and data-based?",
+      "options": [
+        "Make every learner smile a lot more during the day",
+        "Help all the learners love their school very much",
+        "Count how many Grade 4 learners joined clubs this term",
+        "Improve the mood of the whole school for evermore"
+      ],
+      "answer": 2,
+      "explanation": "Counting club sign-ups is exact and uses records. It measures only one small piece of happiness, so people are still needed for the rest.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q52",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Select ALL the problems that are NOT AI-ready.",
+      "options": [
+        "Help learners feel happier at school",
+        "Sort 3,500 learners' records by class and last name",
+        "Find Grade 4A learners who missed more than 3 PE classes",
+        "Help our cricket team win more matches"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "The two 'Help...' problems are vague wishes. Sorting records and counting missed PE classes are exact, data-based tasks.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q53",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Match each problem to its verdict.",
+      "pairs": [
+        [
+          "Help our cricket team win more matches",
+          "Not AI-ready: no exact task or data"
+        ],
+        [
+          "Help learners feel happier at school",
+          "Not AI-ready: a feeling, hard to measure"
+        ],
+        [
+          "Sort 3,500 records by class and last name",
+          "AI-ready: clear, specific, has data"
+        ]
+      ],
+      "explanation": "Only the sorting problem passes all three conditions; the two 'Help...' problems are too vague.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q54",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Which sport is named in problem (a) of the table?",
+      "options": [
+        "Hockey",
+        "Tennis",
+        "Football",
+        "Cricket"
+      ],
+      "answer": 3,
+      "explanation": "Problem (a) is 'Help our cricket team win more matches.'",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q55",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Which problem sounds kind and important but still fails the test?",
+      "options": [
+        "Help learners feel happier at school",
+        "Sort learners' records by last name",
+        "Count missed PE classes in Grade 4A",
+        "Find the week when messages dropped"
+      ],
+      "answer": 0,
+      "explanation": "Wanting happier learners is a good aim, but it is not clear, specific or data-ready. The other three are exact tasks.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q56",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "In the table, what does a cross under 'Data-ready?' mean?",
+      "options": [
+        "The problem has far too much data",
+        "The problem has no data ready to use",
+        "The data has already been sorted",
+        "The AI has finished the whole job"
+      ],
+      "answer": 1,
+      "explanation": "A cross means the problem fails that condition - here, there is no data ready for AI to work on.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q57",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "In the table, which column gives the final verdict?",
+      "options": [
+        "Clear?",
+        "Specific?",
+        "AI-ready?",
+        "Data-ready?"
+      ],
+      "answer": 2,
+      "explanation": "The first three columns are the conditions; the last column, 'AI-ready?', is the final verdict.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q58",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Put the table's column headings in order from left to right.",
+      "items": [
+        "Clear?",
+        "Specific?",
+        "Data-ready?",
+        "AI-ready?"
+      ],
+      "explanation": "The table checks Clear?, then Specific?, then Data-ready?, and ends with the verdict AI-ready?",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q59",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "Problems (a) and (b) both begin with the word 'Help'. What do they have in common?",
+      "options": [
+        "Both name the data to be used",
+        "Both give an exact number to reach",
+        "Both ask for records to be sorted",
+        "Neither says exactly what to do"
+      ],
+      "answer": 3,
+      "explanation": "'Help the team win' and 'help learners feel happier' are aims, not exact tasks. Neither names data or a number.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q60",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Cricket, Happiness and Records",
+      "question": "How many of the three problems in the table get the verdict AI-ready?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Only (c), sorting 3,500 records, is AI-ready. (a) and (b) are too vague.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q61",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ananya's Friendship Problem",
+      "question": "What has happened between Ananya and her best friend?",
+      "options": [
+        "They have swapped schools",
+        "They have stopped speaking",
+        "They have started a club",
+        "They have won a contest"
+      ],
+      "answer": 1,
+      "explanation": "The story begins: 'Ananya and her best friend have stopped speaking.'",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q62",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ananya's Friendship Problem",
+      "question": "How many months of messaging history does the AI analyse?",
+      "options": [
+        "3",
+        "9",
+        "6",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "The AI system analyses 6 months of Ananya's messaging history with her best friend.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q63",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ananya's Friendship Problem",
+      "question": "What does the AI try to detect in Ananya's messages?",
+      "options": [
+        "The reason the two friends got upset",
+        "The best words for saying sorry",
+        "The name of a new friend for Ananya",
+        "The week their chatting dropped sharply"
+      ],
+      "answer": 3,
+      "explanation": "The AI looks for the week when communication dropped by more than 50%. It does not look for reasons or advice.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q64",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ananya's Friendship Problem",
+      "question": "The AI looks for a week when communication dropped by more than what amount?",
+      "options": [
+        "50%",
+        "5%",
+        "15%",
+        "90%"
+      ],
+      "answer": 0,
+      "explanation": "The task is to detect the week when their communication dropped by more than 50% - more than half.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q65",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Is the AI task in Ananya's story clear, specific and based on data?",
+      "options": [
+        "No, it fails all three conditions",
+        "Yes, it passes all three conditions",
+        "It is clear but it uses no data",
+        "It uses data but it is very vague"
+      ],
+      "answer": 1,
+      "explanation": "The task is clear (find a drop), specific (the week, more than 50%) and uses data (6 months of messages).",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q66",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Which data does the AI use in Ananya's story?",
+      "options": [
+        "Her school report card",
+        "Her class attendance",
+        "Her messaging history",
+        "Her friend's diary"
+      ],
+      "answer": 2,
+      "explanation": "The AI analyses 6 months of Ananya's messaging history with her best friend.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q67",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Does the AI's answer solve what Ananya really needs?",
+      "options": [
+        "Fully: the week is all she needs",
+        "Fully: AI can mend the friendship",
+        "Partly: it shows why, not when",
+        "Partly: it shows when, not why"
+      ],
+      "answer": 3,
+      "explanation": "The AI can pinpoint WHEN the chats dropped. It cannot explain WHY or repair the friendship - that needs the two friends to talk.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q68",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Ananya's Friendship Problem",
+      "question": "What can the AI NOT tell Ananya from the message counts?",
+      "options": [
+        "Why her friend stopped talking",
+        "When the messages dropped",
+        "How many messages were sent",
+        "Which weeks had fewer chats"
+      ],
+      "answer": 0,
+      "explanation": "Counts show how much and when. The reason behind the silence is about feelings, which the counts do not hold.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q69",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "What does Ananya most likely need that AI cannot give?",
+      "options": [
+        "A longer list of old messages",
+        "A caring talk with her friend",
+        "A faster phone for chatting",
+        "A chart of message numbers"
+      ],
+      "answer": 1,
+      "explanation": "Her real problem is a hurt friendship. Lists and charts describe it; only a caring conversation between people can mend it.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q70",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Ananya's Friendship Problem",
+      "question": "The AI in Ananya's story uses real data: six months of messages.",
+      "answer": true,
+      "explanation": "The system analyses 6 months of her messaging history, so the data condition is met.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q71",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Because the AI task passes the 3-Condition Test, Ananya's friendship problem is fully solved.",
+      "answer": false,
+      "explanation": "Passing the test means AI can do the task well. It still only finds the week of the drop - not why it happened or how to fix it.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q72",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Passing the 3-Condition Test does not always mean the real human need is met.",
+      "answer": true,
+      "explanation": "Ananya's AI task passes all three conditions, yet what she needs - her friend back - is not something the analysis delivers.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q73",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Select ALL the things the AI CAN do in Ananya's story.",
+      "options": [
+        "Count messages week by week",
+        "Spot the week with a big drop",
+        "Understand how Ananya feels",
+        "Make the friends talk again"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Counting and spotting a drop are data tasks. Understanding feelings and bringing friends together are human jobs.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q74",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Select ALL the details that make the AI task in Ananya's story specific.",
+      "options": [
+        "Why the friend is upset",
+        "6 months of history",
+        "A drop of more than 50%",
+        "How sad Ananya feels"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "The exact time span (6 months) and the exact size of drop (more than 50%) make the task specific. Feelings and reasons are not in the task.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q75",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "The AI finds WHEN the chats dropped, but not ___ they dropped.",
+      "options": [
+        "why",
+        "where",
+        "which"
+      ],
+      "answer": "why",
+      "explanation": "The data shows the timing of the drop. The reason - the 'why' - is what Ananya really needs and the AI cannot supply.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q76",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Match each part of Ananya's story to what it shows.",
+      "pairs": [
+        [
+          "Detect a drop in communication",
+          "Clear"
+        ],
+        [
+          "The week it fell by more than 50%",
+          "Specific"
+        ],
+        [
+          "6 months of messaging history",
+          "Uses data"
+        ],
+        [
+          "Mending the friendship",
+          "Needs people"
+        ]
+      ],
+      "explanation": "The AI task is clear, specific and uses data - but mending the friendship is the part that needs people.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q77",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Put the events of Ananya's story in order.",
+      "items": [
+        "Ananya and her best friend stop speaking",
+        "An AI system analyses 6 months of messages",
+        "The AI detects the week the chats dropped",
+        "Ananya still has to talk things through"
+      ],
+      "explanation": "First the friends fall silent, then the AI studies the messages and finds the week of the drop - and the human part still remains.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q78",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Which statement about Ananya's story is correct?",
+      "options": [
+        "A well-defined AI task always fixes the real need",
+        "The AI task fails because it uses no data at all",
+        "A well-defined AI task can still miss the real need",
+        "The AI task fails because it is far too vague"
+      ],
+      "answer": 2,
+      "explanation": "The task is well defined and uses data, so it passes the test - yet it only partly helps with what Ananya needs.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q79",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ananya's Friendship Problem",
+      "question": "Whose messaging history does the AI study?",
+      "options": [
+        "Ananya's, with her class teacher",
+        "Ananya's, with her cousin",
+        "Ananya's, with her coach",
+        "Ananya's, with her best friend"
+      ],
+      "answer": 3,
+      "explanation": "The AI analyses Ananya's messaging history with her best friend.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q80",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ananya's Friendship Problem",
+      "question": "The AI only measures how MUCH the two friends chatted. What does that leave out?",
+      "options": [
+        "Their feelings and reasons",
+        "The dates of the messages",
+        "The number of the messages",
+        "The length of the six months"
+      ],
+      "answer": 0,
+      "explanation": "Message counts and dates are in the data. Feelings and reasons are not, and those matter most to Ananya.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q81",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Pune School Project",
+      "question": "In which city is the school that wants AI to improve well-being?",
+      "options": [
+        "Delhi",
+        "Pune",
+        "Kochi",
+        "Jaipur"
+      ],
+      "answer": 1,
+      "explanation": "The worksheet says 'A school in Pune wants to use AI to improve learners' well-being.'",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q82",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Pune School Project",
+      "question": "What does the Pune school want AI to do?",
+      "options": [
+        "Improve learners' handwriting",
+        "Sort learners' exam papers",
+        "Improve learners' well-being",
+        "Count learners' bus journeys"
+      ],
+      "answer": 2,
+      "explanation": "The school's aim is to 'improve learners' well-being' - a broad goal.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q83",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Pune School Project",
+      "question": "Who has started building the AI system for the Pune school?",
+      "options": [
+        "A group of parents",
+        "The Grade 4 learners",
+        "The school PE teacher",
+        "A technology company"
+      ],
+      "answer": 3,
+      "explanation": "The technology company has already started building the AI system.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q84",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "What mistake did the technology company make?",
+      "options": [
+        "It began building before defining the problem",
+        "It defined the problem before it began building",
+        "It asked the learners far too many questions",
+        "It tested the system for far too many months"
+      ],
+      "answer": 0,
+      "explanation": "The company started building 'without clearly defining the problem first'. Defining first would have been the right order.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q85",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "Which phrase in the story shows the Pune project fails the 'Clear' condition?",
+      "options": [
+        "'a school in Pune wants to use AI'",
+        "'without clearly defining the problem'",
+        "'the technology company has already'",
+        "'apply the 3-Condition test to this'"
+      ],
+      "answer": 1,
+      "explanation": "The words 'without clearly defining the problem first' tell us nobody has made clear what the AI should actually do.",
+      "source": "worksheet:Q4a"
+    },
+    {
+      "id": "q86",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "The Pune School Project",
+      "question": "The technology company clearly defined the problem before it started building.",
+      "answer": false,
+      "explanation": "The worksheet says the company started building WITHOUT clearly defining the problem first.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q87",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "'Improve learners' well-being' does not say what will be measured.",
+      "answer": true,
+      "explanation": "Well-being could mean sleep, friendships, food, mood and more. The goal names none of them, so it is not clear or specific.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q88",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "The Pune School Project",
+      "question": "The Pune project is AI-ready because a company has already started building it.",
+      "answer": false,
+      "explanation": "Starting to build does not make a problem AI-ready. It still has to be clear, specific and data-ready.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q89",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The Pune School Project",
+      "question": "Could the Pune problem ever become AI-ready?",
+      "options": [
+        "Fully, as soon as the company buys more computers",
+        "Never, because schools should not use any data",
+        "Partly, if a small piece is made clear and specific",
+        "Fully, because well-being is very easy to count"
+      ],
+      "answer": 2,
+      "explanation": "A narrow, data-based piece could be rewritten for AI, but caring for well-being as a whole is mostly a job for people.",
+      "source": "worksheet:Q4b"
+    },
+    {
+      "id": "q90",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "Which rewrite gives the Pune school a more AI-ready piece of its problem?",
+      "options": [
+        "Make every learner in the school feel safe, calm and cheerful always",
+        "Improve the well-being of all the learners by using the newest AI",
+        "Help learners, teachers and parents become much happier this year",
+        "Use the library log to find learners who borrowed no books this term"
+      ],
+      "answer": 3,
+      "explanation": "The rewrite names data (the library log), a group and a time period. The others are still broad wishes.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q91",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "Who should mostly look after learners' well-being?",
+      "options": [
+        "Caring people, with AI as a helper",
+        "AI alone, with no people involved",
+        "The company that sells the system",
+        "Nobody, since it cannot be counted"
+      ],
+      "answer": 0,
+      "explanation": "Question 4 asks whether this is 'a problem that should mostly be solved by people'. Well-being needs human care; AI can only help with small, clear parts.",
+      "source": "worksheet:Q4b"
+    },
+    {
+      "id": "q92",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "Select ALL that are true about the Pune project.",
+      "options": [
+        "The data to be used is clearly named",
+        "The exact learners are listed by class",
+        "The goal is 'improve learners' well-being'",
+        "Building began before the problem was defined"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "The goal is broad and the company built first. No data and no exact group of learners are named.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q93",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "The company started building the AI system without clearly ___ the problem first.",
+      "options": [
+        "deleting",
+        "defining",
+        "drawing",
+        "debating"
+      ],
+      "answer": "defining",
+      "explanation": "The worksheet says the system was started 'without clearly defining the problem first'.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q94",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The Pune School Project",
+      "question": "Why is building first and defining later a risky plan?",
+      "options": [
+        "The system may run a little too fast",
+        "The problem may become far too clear",
+        "The system may solve the wrong problem",
+        "The builders may collect too much data"
+      ],
+      "answer": 2,
+      "explanation": "If nobody has said what the problem is, the finished system may answer a question that nobody actually needed answered.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q95",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Pune School Project",
+      "question": "Which test is the Pune project checked with?",
+      "options": [
+        "The 5-Step Spelling Test",
+        "The 2-Minute Speed Test",
+        "The 4-Corner Safety Test",
+        "The 3-Condition Test"
+      ],
+      "answer": 3,
+      "explanation": "Question 4 says: 'Apply the 3-Condition test to this' - Clear, Specific, Data ready.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q96",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "Match each detail of the Pune story to what it is.",
+      "pairs": [
+        [
+          "Pune",
+          "City of the school"
+        ],
+        [
+          "Improve learners' well-being",
+          "The school's goal"
+        ],
+        [
+          "Technology company",
+          "Who started building"
+        ],
+        [
+          "Defining the problem",
+          "The step that was skipped"
+        ]
+      ],
+      "explanation": "A school in Pune wants AI to improve well-being; a technology company began building without first defining the problem.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q97",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Pune School Project",
+      "question": "The Pune goal and Problem A ('improve learner health') are alike because both...",
+      "options": [
+        "name a big aim but no exact task",
+        "name the register that holds data",
+        "ask for records to be sorted",
+        "count classes missed in a term"
+      ],
+      "answer": 0,
+      "explanation": "Both start with 'improve' and state a broad wish. Neither says what to measure, for whom, or with which data.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q98",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Pune School Project",
+      "question": "Which three words does question 4 list for checking the Pune project?",
+      "options": [
+        "Quick, Simple, Low cost",
+        "Clear, Specific, Data ready",
+        "Clear, Friendly, Popular",
+        "Safe, Specific, Colourful"
+      ],
+      "answer": 1,
+      "explanation": "Question 4 lists the bullet points Clear, Specific and Data ready.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q99",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "In question 5, what job do you pretend to have?",
+      "options": [
+        "Problem Painter",
+        "Data Detective",
+        "Problem Surgeon",
+        "Robot Builder"
+      ],
+      "answer": 2,
+      "explanation": "The activity says: 'you will become a Problem surgeon.'",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q100",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "What does a surgeon do before beginning an operation?",
+      "options": [
+        "Builds an AI system quickly",
+        "Sorts the hospital records",
+        "Writes the report's last page",
+        "Understands the problem clearly"
+      ],
+      "answer": 3,
+      "explanation": "The worksheet says a surgeon does not begin an operation without first understanding the problem clearly.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q101",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "What kind of problem do you choose for the Problem Surgeon activity?",
+      "options": [
+        "A real but vague one",
+        "A made-up but clear one",
+        "A solved and old one",
+        "A secret and silly one"
+      ],
+      "answer": 0,
+      "explanation": "Your job is to take 'one real but vague problem' and transform it.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q102",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "Where should the Problem Surgeon's problem come from?",
+      "options": [
+        "A film or cartoon show",
+        "Your school or community",
+        "A shop in another country",
+        "A book of fairy tales"
+      ],
+      "answer": 1,
+      "explanation": "The worksheet asks for a problem 'from your school or community'.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q103",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "Which section of the Problem Surgeon report shows the original problem?",
+      "options": [
+        "Diagnosis Report",
+        "After Surgery",
+        "Before Surgery",
+        "Human Check"
+      ],
+      "answer": 2,
+      "explanation": "'Before Surgery' holds the original, vague problem - before anything has been changed.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q104",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "Which section tells which of the 3 conditions failed, and why?",
+      "options": [
+        "Before Surgery",
+        "After Surgery",
+        "Human Check",
+        "Diagnosis Report"
+      ],
+      "answer": 3,
+      "explanation": "The 'Diagnosis Report' names which of the 3 conditions failed and explains why.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q105",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "Which section holds the rewritten, AI-ready version of the problem?",
+      "options": [
+        "After Surgery",
+        "Before Surgery",
+        "Diagnosis Report",
+        "Human Check"
+      ],
+      "answer": 0,
+      "explanation": "'After Surgery' is the rewritten version that is clear, specific and data-ready for AI.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q106",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem Surgeon",
+      "question": "Which section names a part that still needs human thinking, care or judgment?",
+      "options": [
+        "Before Surgery",
+        "Human Check",
+        "Diagnosis Report",
+        "After Surgery"
+      ],
+      "answer": 1,
+      "explanation": "The 'Human Check' gives one important part that still needs human thinking, care or judgment.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q107",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "What goes in the 'Problem Surgeon' line of the report?",
+      "options": [
+        "Your class",
+        "Your school",
+        "Your name",
+        "Your score"
+      ],
+      "answer": 2,
+      "explanation": "The last line reads 'Problem Surgeon: Your name' - you sign the report.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q108",
+      "type": "multiple",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "Select ALL the tools the worksheet names for making the report.",
+      "options": [
+        "PowerPoint",
+        "Scratch",
+        "Notepad",
+        "Canva"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "The worksheet says: 'Create using: Canva, Google Slides, PowerPoint.' Scratch and Notepad are not listed.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q109",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Problem Surgeon",
+      "question": "Select ALL the sections a Problem Surgeon report must include.",
+      "options": [
+        "Before Surgery",
+        "Human Check",
+        "Final Exam",
+        "Price List"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The report has Before Surgery, Diagnosis Report, After Surgery, Human Check and your name. There is no exam or price list.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q110",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "What must the 'After Surgery' problem be?",
+      "options": [
+        "Short, funny and easy to read",
+        "Vague, broad and very exciting",
+        "Secret, safe and hard to find",
+        "Clear, specific and data-ready"
+      ],
+      "answer": 3,
+      "explanation": "After Surgery is 'a rewritten version that is clear, specific, and data-ready for AI'.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q111",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "The Problem Surgeon report includes a 'Human Check'.",
+      "answer": true,
+      "explanation": "The Human Check is one of the listed parts of the report.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q112",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "In the report, 'Before Surgery' shows the rewritten AI-ready problem.",
+      "answer": false,
+      "explanation": "'Before Surgery' shows the ORIGINAL problem. The rewritten one goes in 'After Surgery'.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q113",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Problem Surgeon",
+      "question": "Even after 'surgery', the report expects one part to need human judgment.",
+      "answer": true,
+      "explanation": "The Human Check asks for one important part that still needs human thinking, care or judgment.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q114",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "Put the parts of the Problem Surgeon report in order.",
+      "items": [
+        "Before Surgery",
+        "Diagnosis Report",
+        "After Surgery",
+        "Human Check",
+        "Problem Surgeon"
+      ],
+      "explanation": "The report runs: Before Surgery, Diagnosis Report, After Surgery, Human Check, then the Problem Surgeon's name.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q115",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "Match each report section to what goes in it.",
+      "pairs": [
+        [
+          "Before Surgery",
+          "The original problem"
+        ],
+        [
+          "Diagnosis Report",
+          "Which conditions failed, and why"
+        ],
+        [
+          "After Surgery",
+          "The clear, specific, data-ready rewrite"
+        ],
+        [
+          "Human Check",
+          "A part needing human care or judgment"
+        ],
+        [
+          "Problem Surgeon",
+          "Your name"
+        ]
+      ],
+      "explanation": "Original problem, then what failed, then the rewrite, then the human part, then your name.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q116",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Problem Surgeon",
+      "question": "The 'Diagnosis Report' tells which of the 3 conditions ___ and why.",
+      "options": [
+        "failed",
+        "passed",
+        "changed",
+        "started"
+      ],
+      "answer": "failed",
+      "explanation": "The Diagnosis Report says 'which of the 3 conditions failed - and why'.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q117",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Problem Surgeon",
+      "question": "A surgeon does not begin an ___ without first understanding the problem clearly.",
+      "options": [
+        "invention",
+        "operation",
+        "adventure",
+        "explosion"
+      ],
+      "answer": "operation",
+      "explanation": "The worksheet's opening line compares defining a problem to a surgeon preparing for an operation.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q118",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Problem Surgeon",
+      "question": "Why does the activity compare you to a surgeon?",
+      "options": [
+        "Both must work as fast as they possibly can",
+        "Both must use cameras to watch each shopper",
+        "Both must understand a problem before acting",
+        "Both must keep the problem as vague as it was"
+      ],
+      "answer": 2,
+      "explanation": "A surgeon understands the problem before operating; you must understand and sharpen a problem before AI works on it.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q119",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem Surgeon",
+      "question": "A report has Before Surgery, Diagnosis Report and After Surgery only. What is missing besides the name?",
+      "options": [
+        "The Data Count",
+        "The Final Score",
+        "The AI Verdict",
+        "The Human Check"
+      ],
+      "answer": 3,
+      "explanation": "The fourth required part is the Human Check - the piece that still needs human thinking, care or judgment.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q120",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem Surgeon",
+      "question": "'Use the cleaning log to count the days the bins were not emptied in March.' Where does this sentence go in the report?",
+      "options": [
+        "After Surgery",
+        "Before Surgery",
+        "Diagnosis Report",
+        "Human Check"
+      ],
+      "answer": 0,
+      "explanation": "It is a rewritten problem with data (cleaning log), an exact task and a time period - so it belongs in After Surgery.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q121",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem Surgeon",
+      "question": "A report says: 'The problem did not say which learners or what to count.' Which section is this?",
+      "options": [
+        "Before Surgery",
+        "Diagnosis Report",
+        "After Surgery",
+        "Human Check"
+      ],
+      "answer": 1,
+      "explanation": "It explains which condition failed (Specific) and why - that is the Diagnosis Report.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q122",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Problem Surgeon",
+      "question": "A report says: 'A teacher should still talk kindly to each learner.' Which section is this?",
+      "options": [
+        "Before Surgery",
+        "Diagnosis Report",
+        "Human Check",
+        "After Surgery"
+      ],
+      "answer": 2,
+      "explanation": "Talking kindly is human care, not an AI task - it is the Human Check.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q123",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Problem Surgeon",
+      "question": "A report says: 'Our playground is messy.' Which section is this?",
+      "options": [
+        "Diagnosis Report",
+        "After Surgery",
+        "Human Check",
+        "Before Surgery"
+      ],
+      "answer": 3,
+      "explanation": "It is a real but vague problem, not yet rewritten - the Before Surgery part.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q124",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "In which year did Amazon launch Amazon Go?",
+      "options": [
+        "2016",
+        "2006",
+        "2010",
+        "2024"
+      ],
+      "answer": 0,
+      "explanation": "The case study says: 'In 2016, Amazon launched Amazon Go.' 2024 is when the reports came out.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q125",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "What was special about Amazon Go stores?",
+      "options": [
+        "They had no cameras",
+        "They had no cashiers",
+        "They sold only toys",
+        "They opened at night"
+      ],
+      "answer": 1,
+      "explanation": "Amazon Go was a cashier-free store. It had plenty of cameras - that is how items were tracked.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q126",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "What was the technology in Amazon Go called?",
+      "options": [
+        "Just Scan It",
+        "Grab and Run",
+        "Just Walk Out",
+        "Pay and Walk"
+      ],
+      "answer": 2,
+      "explanation": "The stores used 'Just Walk Out' technology.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q127",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "What tracked the items that shoppers took?",
+      "options": [
+        "Cashiers and barcodes",
+        "Guards and paper lists",
+        "Trolleys and weighing pans",
+        "Cameras and AI systems"
+      ],
+      "answer": 3,
+      "explanation": "Cameras and AI systems tracked what customers took and charged them automatically.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q128",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "How were Amazon Go customers charged?",
+      "options": [
+        "Automatically",
+        "By a cashier",
+        "At a coin box",
+        "By post later"
+      ],
+      "answer": 0,
+      "explanation": "Customers picked up items and left; the system charged them automatically.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q129",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Amazon Go Case Study",
+      "question": "Why did the Amazon Go problem look perfect for AI?",
+      "options": [
+        "It was vague, broad and had no data at all",
+        "It was clear, specific and rich in camera data",
+        "It was cheap, small and needed no cameras",
+        "It was secret, new and tested by nobody yet"
+      ],
+      "answer": 1,
+      "explanation": "The case study says it looked perfect 'because it was clear, specific, and based on huge amounts of camera data'.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q130",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "In which year did reports reveal the hidden human work behind the stores?",
+      "options": [
+        "2016",
+        "2018",
+        "2024",
+        "2020"
+      ],
+      "answer": 2,
+      "explanation": "'But in 2024, reports revealed...' - 2016 was the launch year.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q131",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "About how many workers reviewed the shopping footage?",
+      "options": [
+        "Fewer than 100",
+        "Exactly 3,500",
+        "About 50,000",
+        "More than 1,000"
+      ],
+      "answer": 3,
+      "explanation": "The system relied on more than 1,000 workers. (3,500 is the number of records in the sorting problem.)",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q132",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "In which country were the workers who reviewed the footage?",
+      "options": [
+        "India",
+        "Japan",
+        "Brazil",
+        "Canada"
+      ],
+      "answer": 0,
+      "explanation": "The case study says the system relied on more than 1,000 workers in India.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q133",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "What did the workers in India do?",
+      "options": [
+        "Stacked shelves and greeted shoppers",
+        "Reviewed footage and fixed AI mistakes",
+        "Built cameras and repaired the doors",
+        "Drove vans and delivered the shopping"
+      ],
+      "answer": 1,
+      "explanation": "They reviewed shopping footage and corrected mistakes when the AI got confused.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q134",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Amazon Go Case Study",
+      "question": "Select ALL the reasons real Amazon Go stores were messier than expected.",
+      "options": [
+        "Shoppers paid in coins",
+        "Products looked alike",
+        "Cameras were blocked",
+        "Stores had no lights"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "The case study lists products that looked alike, blocked cameras and shoppers moving items unpredictably. Lights and coins are not mentioned.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q135",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Amazon Go Case Study",
+      "question": "Select ALL the true statements about Amazon Go.",
+      "options": [
+        "It launched in 2016",
+        "Workers corrected the AI's mistakes",
+        "It needed no humans at all",
+        "The workers were cashiers in the stores",
+        "The reports came out in 2010"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "It launched in 2016 and workers in India corrected AI mistakes. The stores were cashier-free, and the reports came in 2024.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q136",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Amazon Go Case Study",
+      "question": "What is the lesson of the Amazon Go story?",
+      "options": [
+        "Real-world data is always neat and simple",
+        "AI-ready problems never need any people",
+        "Real-world data can be messier than expected",
+        "Cameras can replace every kind of worker"
+      ],
+      "answer": 2,
+      "explanation": "Even when a problem seems AI-ready, real-world data can be far more complicated than designers first assume.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q137",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "Amazon Go shoppers could pick up items and leave without paying a cashier.",
+      "answer": true,
+      "explanation": "That was the whole idea of the cashier-free 'Just Walk Out' store.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q138",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "The Amazon Go problem failed the 3-Condition Test from the very start.",
+      "answer": false,
+      "explanation": "It looked perfect for AI: clear, specific and based on huge amounts of camera data. The trouble came later, in real stores.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q139",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Amazon Go Case Study",
+      "question": "The reports in 2024 showed that the AI worked perfectly with no human help.",
+      "answer": false,
+      "explanation": "They showed the opposite: the system relied heavily on more than 1,000 workers who corrected its mistakes.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q140",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Amazon Go Case Study",
+      "question": "A problem can pass the 3-Condition Test and still need people when used in real life.",
+      "answer": true,
+      "explanation": "Amazon Go seemed AI-ready, yet real stores were so messy that over 1,000 people had to check the AI's work.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q141",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "Which news source reported the story used in the worksheet?",
+      "options": [
+        "National Geographic",
+        "Sports Illustrated",
+        "Reader's Digest",
+        "Business Insider"
+      ],
+      "answer": 3,
+      "explanation": "The worksheet gives the source as Business Insider.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q142",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Amazon Go Case Study",
+      "question": "Why did the AI get confused in real stores?",
+      "options": [
+        "Real shopping was messy and hard to predict",
+        "Real shoppers never picked up any items",
+        "The problem was never clear or specific",
+        "The stores had no cameras fitted at all"
+      ],
+      "answer": 0,
+      "explanation": "Products looked alike, cameras were blocked and shoppers moved items in unpredictable ways.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q143",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "Amazon Go used 'Just ___ Out' technology.",
+      "options": [
+        "Step",
+        "Walk",
+        "Roll",
+        "Jump"
+      ],
+      "answer": "Walk",
+      "explanation": "The technology was named 'Just Walk Out' because shoppers simply walked out with their items.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q144",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Amazon Go Case Study",
+      "question": "Put the Amazon Go story in order.",
+      "items": [
+        "Amazon launches Amazon Go in 2016",
+        "Shoppers take items and leave with no cashier",
+        "Reports in 2024 reveal 1,000+ workers checking footage",
+        "The lesson: real-world data is messier than expected"
+      ],
+      "explanation": "Launch in 2016, cashier-free shopping, the 2024 reports about human workers, and finally the lesson drawn from it.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q145",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "Put a shopper's Amazon Go visit in order.",
+      "items": [
+        "Shopper picks up items",
+        "Cameras and AI track what was taken",
+        "Shopper walks out without a cashier",
+        "Shopper is charged automatically"
+      ],
+      "explanation": "Customers picked up items and left while cameras and AI tracked what they took, then they were charged automatically.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q146",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Amazon Go Case Study",
+      "question": "Match each Amazon Go fact to its detail.",
+      "pairs": [
+        [
+          "2016",
+          "Amazon Go was launched"
+        ],
+        [
+          "2024",
+          "Reports revealed the human workers"
+        ],
+        [
+          "More than 1,000",
+          "Workers in India reviewing footage"
+        ],
+        [
+          "Just Walk Out",
+          "Name of the store technology"
+        ]
+      ],
+      "explanation": "Amazon Go launched in 2016 with Just Walk Out technology; in 2024 reports revealed more than 1,000 workers in India reviewing footage.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q147",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Amazon Go Case Study",
+      "question": "The headline puts 'AI-Powered' in quote marks. What does that hint?",
+      "options": [
+        "AI did every bit of the real work",
+        "The stores used no cameras at all",
+        "People did much of the real work",
+        "The stores never opened to anyone"
+      ],
+      "answer": 2,
+      "explanation": "The headline continues: 'but the real work was done by over 1,000 people in India watching cameras.'",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q148",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Amazon Go Case Study",
+      "question": "Which condition did the Amazon Go problem seem to FAIL when it was designed?",
+      "options": [
+        "Clear; nobody knew the store's goal",
+        "Specific; no task was named at all",
+        "Data; there were no cameras used",
+        "None; it seemed to pass all three"
+      ],
+      "answer": 3,
+      "explanation": "On paper it was clear, specific and data-rich. The surprise was how messy the real-world data turned out to be.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q149",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Amazon Go Case Study",
+      "question": "What did the cameras in the Amazon Go stores provide?",
+      "options": [
+        "Huge amounts of data",
+        "Bright lights for shelves",
+        "Short queues at the tills",
+        "Small price tags only"
+      ],
+      "answer": 0,
+      "explanation": "The problem was 'based on huge amounts of camera data' - the footage was the data.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q150",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "What Still Needs People",
+      "question": "Which three things does the 'Human Check' say may still need a person?",
+      "options": [
+        "Typing, saving and printing",
+        "Thinking, care and judgment",
+        "Speed, power and memory",
+        "Cameras, wires and screens"
+      ],
+      "answer": 1,
+      "explanation": "The Human Check is 'one important part that still needs human thinking, care, or judgment'.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q151",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "In both Ananya's story and Amazon Go, what was still needed?",
+      "options": [
+        "Robots, instead of the AI",
+        "Nothing, beyond the AI",
+        "People, alongside the AI",
+        "Cashiers, at every door"
+      ],
+      "answer": 2,
+      "explanation": "Ananya needs a human conversation; Amazon Go needed over 1,000 workers checking footage. In both, AI alone was not enough.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q152",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "Which task from the chapter is best left mostly to people?",
+      "options": [
+        "Sorting 3,500 records",
+        "Counting missed PE classes",
+        "Finding a drop in messages",
+        "Comforting an upset friend"
+      ],
+      "answer": 3,
+      "explanation": "Comforting needs care and understanding of feelings. The other three are exact, data-based tasks that suit AI.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q153",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "Which task from the chapter is a good one to hand to AI?",
+      "options": [
+        "Sorting records by last name",
+        "Deciding how a learner feels",
+        "Mending a broken friendship",
+        "Caring for a sad classmate"
+      ],
+      "answer": 0,
+      "explanation": "Sorting follows an exact rule on existing data. Feelings, friendships and care need people.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q154",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "What Still Needs People",
+      "question": "In the Amazon Go stores, humans checked the AI's work.",
+      "answer": true,
+      "explanation": "More than 1,000 workers in India reviewed shopping footage and corrected the AI's mistakes.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q155",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "What Still Needs People",
+      "question": "Once a problem is AI-ready, people are no longer needed at all.",
+      "answer": false,
+      "explanation": "The Human Check and the Amazon Go story both show that people are still needed, even for AI-ready problems.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q156",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "What Still Needs People",
+      "question": "AI was able to understand why Ananya and her friend stopped speaking.",
+      "answer": false,
+      "explanation": "The AI only detects the week the messages dropped. The reason is something only the two friends can explain.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q157",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "Well-being and happiness involve feelings, which are hard to turn into data.",
+      "answer": true,
+      "explanation": "That is why 'feel happier' and 'improve well-being' fail the test as written - there is nothing exact to measure.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q158",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "What Still Needs People",
+      "question": "A problem is clear, specific and uses data. What should a careful designer STILL ask?",
+      "options": [
+        "Which part needs more wires?",
+        "Which part needs human care?",
+        "Why should people be involved?",
+        "How can humans be left out?"
+      ],
+      "answer": 1,
+      "explanation": "The Problem Surgeon report ends with a Human Check for exactly this reason: some part still needs human thinking, care or judgment.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q159",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "What Still Needs People",
+      "question": "Select ALL the jobs that still needed people in the chapter's stories.",
+      "options": [
+        "Talking to a friend to mend a friendship",
+        "Sorting 3,500 records by class and last name",
+        "Counting the messages sent each week",
+        "Correcting the AI when it got confused in stores"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "People corrected Amazon Go's AI, and only people can mend Ananya's friendship. Sorting and counting are AI-suited tasks.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q160",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "Why can't AI simply 'improve learners' well-being' on its own?",
+      "options": [
+        "Well-being is a number in a register",
+        "Well-being is the same as attendance",
+        "Well-being needs care that people give",
+        "Well-being only matters in big cities"
+      ],
+      "answer": 2,
+      "explanation": "Well-being is about how learners feel and are looked after. AI can help with small, clear pieces, but the caring comes from people.",
+      "source": "worksheet:Q4b"
+    },
+    {
+      "id": "q161",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "Match each task to who suits it best.",
+      "pairs": [
+        [
+          "Sorting thousands of records",
+          "AI: fast, exact rule-following"
+        ],
+        [
+          "Comforting a sad friend",
+          "People: care and feelings"
+        ],
+        [
+          "Fixing an AI's camera mistakes",
+          "People: checking and judging"
+        ],
+        [
+          "Counting missed classes in a register",
+          "AI: counting from data"
+        ]
+      ],
+      "explanation": "Exact, data-based tasks suit AI; care, feelings and checking the AI's work need people.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q162",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "What Still Needs People",
+      "question": "The Human Check names a part that still needs human thinking, care or ___.",
+      "options": [
+        "computer",
+        "keyboard",
+        "software",
+        "judgment"
+      ],
+      "answer": "judgment",
+      "explanation": "The worksheet's words are 'human thinking, care, or judgment'.",
+      "source": "worksheet:Q5"
+    },
+    {
+      "id": "q163",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "More than 1,000 workers corrected mistakes when the AI got ___.",
+      "options": [
+        "confused",
+        "charged",
+        "tracked",
+        "launched"
+      ],
+      "answer": "confused",
+      "explanation": "The case study says workers 'corrected mistakes when the AI got confused'.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q164",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "What Still Needs People",
+      "question": "Which idea do the Amazon Go story and the Human Check share?",
+      "options": [
+        "AI work never needs people watching",
+        "AI work still needs people watching",
+        "People's work is always done by AI",
+        "AI should define its own problems"
+      ],
+      "answer": 1,
+      "explanation": "Amazon Go needed human reviewers, and the Human Check asks you to name the part that still needs a person.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q165",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "What Still Needs People",
+      "question": "Who corrected the AI's mistakes in the Amazon Go stores?",
+      "options": [
+        "Other robots",
+        "Store shoppers",
+        "Human workers",
+        "Smart cameras"
+      ],
+      "answer": 2,
+      "explanation": "More than 1,000 human workers in India reviewed footage and corrected the mistakes.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q166",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "What Still Needs People",
+      "question": "What is the best way to think about AI and people in this chapter?",
+      "options": [
+        "AI handles feelings; people add speed",
+        "AI handles everything; people rest",
+        "AI handles nothing; people do it all",
+        "AI handles clear tasks; people add care"
+      ],
+      "answer": 3,
+      "explanation": "AI suits clear, specific, data-based tasks. People bring thinking, care and judgment - the Human Check.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q167",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "What Still Needs People",
+      "question": "A school uses AI to list learners who missed many PE classes. What is the human part?",
+      "options": [
+        "Asking each learner kindly why",
+        "Counting every class again by hand",
+        "Sorting the list by last name",
+        "Adding up the register totals"
+      ],
+      "answer": 0,
+      "explanation": "The AI can make the list from the register. Finding out why a learner stays away, and helping, needs a caring person.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q168",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "What Still Needs People",
+      "question": "In Ananya's story, which part is a job for people rather than AI?",
+      "options": [
+        "Counting the messages",
+        "Mending the friendship",
+        "Finding the weak week",
+        "Reading six months of chats"
+      ],
+      "answer": 1,
+      "explanation": "AI can count messages and find the week of the drop. Making up with a friend is something only people can do.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q169",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Applying the Test",
+      "question": "Which of these new problems is AI-ready?",
+      "options": [
+        "Make our school library a much nicer place",
+        "Help every learner fall in love with books",
+        "Count library books borrowed by Grade 4 in June",
+        "Improve reading for everybody everywhere"
+      ],
+      "answer": 2,
+      "explanation": "It names an exact task (count), a group (Grade 4), a time (June) and data (borrowing records). The others are wishes.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q170",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Applying the Test",
+      "question": "Which of these problems is too vague for AI?",
+      "options": [
+        "Sort names from A to Z",
+        "Count buses late in May",
+        "List books due on Friday",
+        "Make our school better"
+      ],
+      "answer": 3,
+      "explanation": "'Better' could mean anything. Sorting, counting and listing are exact tasks.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q171",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "'Use the canteen sales sheet to find the 3 snacks sold least in July.' How does this do on the test?",
+      "options": [
+        "It passes all three",
+        "It passes clear only",
+        "It passes data only",
+        "It fails all three"
+      ],
+      "answer": 0,
+      "explanation": "The task is clear, it is specific (3 snacks, sold least, July) and it uses data (the sales sheet).",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q172",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "Which word makes 'Find Grade 4 learners who are often late' less specific?",
+      "options": [
+        "Grade",
+        "often",
+        "learners",
+        "late"
+      ],
+      "answer": 1,
+      "explanation": "'Often' is not an exact amount. Compare Problem B, which says 'more than 3'.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q173",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "How could 'often late' be made specific?",
+      "options": [
+        "Late quite a lot of the time",
+        "Late again and again and again",
+        "Late more than 5 times this month",
+        "Late whenever it is raining hard"
+      ],
+      "answer": 2,
+      "explanation": "An exact number and time period ('more than 5 times this month') can be checked, just like 'more than 3 PE classes this term'.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q174",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "Why does 'Use AI to make learners kinder' fail the test?",
+      "options": [
+        "Kindness is already stored in the register",
+        "Kindness is far too specific a target",
+        "Kindness uses too much camera data already",
+        "Kindness is not clearly defined or measured"
+      ],
+      "answer": 3,
+      "explanation": "Like 'feel happier', kindness is a quality with no exact task or data named - so the problem is not clear, specific or data-ready.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q175",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "A problem says: 'Use the bus log to find routes late more than 4 times in March.' But the school keeps no bus log. Which condition fails?",
+      "options": [
+        "Clear",
+        "Data",
+        "Specific"
+      ],
+      "answer": 1,
+      "explanation": "The wording is clear and specific, but the data it depends on does not exist - so it is not data-ready.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q176",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "'Use the marks sheet to help learners.' It names data, so what is still wrong?",
+      "options": [
+        "It does not say what to find",
+        "It does not name any data",
+        "It names too many classes",
+        "It gives too exact a number"
+      ],
+      "answer": 0,
+      "explanation": "Naming data is only one condition. 'Help learners' is still unclear and not specific.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q177",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Applying the Test",
+      "question": "'Sort the library's 800 books by author's last name' is clear and specific.",
+      "answer": true,
+      "explanation": "It has an exact task, an exact number and an exact rule - very like sorting 3,500 records by class and last name.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q178",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Applying the Test",
+      "question": "'Make our town a better place' is specific enough for AI to start work.",
+      "answer": false,
+      "explanation": "It names no exact task, group, number, time or data - it is as vague as 'improve learner health'.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q179",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "A problem becomes AI-ready just by adding the word 'AI' to it.",
+      "answer": false,
+      "explanation": "The Pune school said it would 'use AI' to improve well-being, yet the problem still failed the test.",
+      "source": "worksheet:Q4"
+    },
+    {
+      "id": "q180",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "Naming the data is not enough; the problem must also say exactly what to find.",
+      "answer": true,
+      "explanation": "All three conditions are needed. Data without a clear, specific task still leaves the AI with nothing exact to do.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q181",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "If a problem uses data, it must also be clear and specific.",
+      "answer": false,
+      "explanation": "The conditions are separate. 'Use the marks sheet to help learners' names data but is neither clear nor specific.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q182",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "Select ALL the AI-ready problems.",
+      "options": [
+        "Use the register to count Grade 4 learners absent on Mondays in July",
+        "Sort 200 sports-day entries by house and event",
+        "Make sports day more fun for everyone",
+        "Help learners enjoy coming to school"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The first two give exact tasks on existing records. 'More fun' and 'enjoy' are feelings with no exact task.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q183",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "Select ALL the changes that make a vague problem more AI-ready.",
+      "options": [
+        "Add more exciting words",
+        "Make the goal much bigger",
+        "Remove all the numbers",
+        "Name the exact group",
+        "Name the data to use"
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "Naming the group makes it specific and naming the data makes it data-ready. Bigger goals and fewer numbers make it vaguer.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q184",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "Match each vague problem to a sharper version.",
+      "pairs": [
+        [
+          "Improve learner health",
+          "Find learners who missed over 3 PE classes"
+        ],
+        [
+          "Make the library better",
+          "Count books borrowed by each class in June"
+        ],
+        [
+          "Fix late buses",
+          "List routes late over 4 times in March"
+        ]
+      ],
+      "explanation": "Each sharper version names an exact task, a number or time, and records that could be used as data.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q185",
+      "type": "match",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "Match each problem to how it does on the test.",
+      "pairs": [
+        [
+          "Make lunch nicer",
+          "Fails: 'nicer' is not clear"
+        ],
+        [
+          "Find learners who read a lot",
+          "Fails: 'a lot' is not specific"
+        ],
+        [
+          "Use a bus log that does not exist",
+          "Fails: the data is not ready"
+        ],
+        [
+          "Sort 50 names A to Z from the class list",
+          "Passes all three conditions"
+        ]
+      ],
+      "explanation": "'Nicer' is unclear, 'a lot' is not specific, a missing log means no data, and sorting names from a list passes everything.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q186",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "'Help learners do better' is too ___ for AI to work on.",
+      "options": [
+        "exact",
+        "vague",
+        "clear",
+        "sharp"
+      ],
+      "answer": "vague",
+      "explanation": "It does not say who, what or how much - the opposite of exact, clear or sharp.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q187",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Applying the Test",
+      "question": "Adding an exact class, number and time period makes a problem more ___.",
+      "options": [
+        "exciting",
+        "confusing",
+        "specific",
+        "expensive"
+      ],
+      "answer": "specific",
+      "explanation": "Problem B is specific because it names Grade 4A, more than 3 PE classes and this term.",
+      "source": "worksheet:Q1b"
+    },
+    {
+      "id": "q188",
+      "type": "order",
+      "difficulty": "tricky",
+      "topic": "Applying the Test",
+      "question": "Arrange these library problems from vaguest to most AI-ready.",
+      "items": [
+        "Make the library better",
+        "Get more learners to borrow books",
+        "Use the library log to count books Grade 4 borrowed in June"
+      ],
+      "explanation": "The first is a wish, the second names a direction, and the third names data, a group, a task and a time.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q189",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Applying the Test",
+      "question": "A problem passes 'Clear?' and 'Specific?' and its data is ready. What is its verdict in the table?",
+      "options": [
+        "Not AI-ready",
+        "Half AI-ready",
+        "Data-ready only",
+        "AI-ready"
+      ],
+      "answer": 3,
+      "explanation": "Passing all three conditions gives the final verdict AI-ready.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q190",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Applying the Test",
+      "question": "Which word describes a problem like 'Make things better'?",
+      "options": [
+        "Vague",
+        "Exact",
+        "Sorted",
+        "Specific"
+      ],
+      "answer": 0,
+      "explanation": "A vague problem does not say exactly what is wanted - like 'improve learner health'.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q191",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Applying the Test",
+      "question": "Which detail would make 'Count absent learners' more specific?",
+      "options": [
+        "Which AI brand is the best",
+        "Which class and which week",
+        "Which colour the chart is",
+        "Which learner is the tallest"
+      ],
+      "answer": 1,
+      "explanation": "Naming the class and the week tells the AI exactly whose absences to count and when.",
+      "source": "(synthesis)"
+    }
+  ]
+}

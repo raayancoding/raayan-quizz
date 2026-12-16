@@ -79,6 +79,8 @@
         </div>
       </div>
       <div id="awards-strip" class="awards-strip hidden"></div>
+      <div id="quick-row" class="quick-row"></div>
+      <div id="home-progress" class="prog-wrap"></div>
       <div id="home-categories" class="cat-grid"></div>
       <div id="library-empty" class="empty hidden">
         <p class="big-emoji">🗂️</p>
@@ -118,6 +120,7 @@
         <h1 id="setup-title">Quiz</h1>
         <p class="muted" id="setup-desc"></p>
         <div id="setup-stats" class="chips"></div>
+        <div id="setup-progress" class="prog-wrap"></div>
         <button class="ghost-btn read-btn hidden" id="btn-read-book">📖 Read the book first</button>
         <button class="link-inline hidden" id="btn-remove-quiz">🗑 Remove this quiz from my device</button>
       </div>
@@ -135,6 +138,10 @@
       </div>
 
       <form id="setup-form" class="card">
+        <div class="field">
+          <label for="cfg-scope">🧩 Which questions?</label>
+          <select id="cfg-scope"></select>
+        </div>
         <div class="field">
           <label for="cfg-count">🔢 How many questions?</label>
           <select id="cfg-count"></select>
@@ -170,6 +177,11 @@
         <button class="primary big" type="submit">🚀 Start quiz!</button>
       </form>
 
+      <div class="card modes-card">
+        <h3>🎮 More ways to play</h3>
+        <div id="setup-modes" class="mode-row"></div>
+      </div>
+
       <div id="history-box" class="card history hidden">
         <h3>🏅 Your past attempts</h3>
         <div id="history-list"></div>
@@ -183,10 +195,12 @@
         <div class="quiz-meta">
           <span id="q-counter" class="pill soft">1 / 10</span>
           <span id="q-score" class="pill score-pill">⭐ 0</span>
+          <span id="q-combo" class="pill combo-pill hidden">🔥 x2</span>
           <span id="ch-hud" class="pill soft hidden">❤️❤️❤️ · 🔥x0</span>
           <span id="q-timer" class="pill timer-pill hidden">⏱ 10:00</span>
         </div>
       </div>
+      <div id="boss-hud" class="boss-hud hidden"></div>
 
       <div class="quiz-stage">
         <div class="mascot-buddy" id="mascot" aria-hidden="true">
@@ -198,8 +212,10 @@
           <div class="q-tags">
             <span id="q-difficulty" class="tag"></span>
             <span id="q-topic" class="tag ghost"></span>
+            <button id="btn-en" class="tag en-toggle hidden" type="button" title="Show / hide the English helper text" aria-pressed="true">🌐 EN</button>
           </div>
           <h2 id="q-text"></h2>
+          <p id="q-en" class="q-en hidden"></p>
           <div id="q-options" class="options"></div>
           <div id="q-feedback" class="feedback hidden"></div>
         </div>
@@ -208,6 +224,7 @@
       <div class="quiz-actions">
         <button id="btn-check" class="primary big">✅ Check</button>
         <button id="btn-next" class="primary big hidden">Next →</button>
+        <button id="btn-bet" class="ghost-btn bet-btn" type="button" aria-pressed="false" title="Sure? Right = 2× XP, wrong = lose 5 XP">🤔 Not sure</button>
         <button id="btn-pause" class="ghost-btn hidden" title="Save and continue later">⏸ Pause</button>
         <button id="btn-quit" class="ghost-btn">Quit</button>
       </div>
@@ -222,9 +239,11 @@
         <div id="res-pct" class="pct">0%</div>
         <div id="res-msg" class="res-msg"></div>
         <div id="res-meta" class="chips"></div>
+        <div id="res-extra" class="res-extra"></div>
       </div>
       <div class="results-actions">
         <button class="primary big" id="btn-retry">🔁 Play again</button>
+        <button class="ghost-btn" id="btn-brag">📣 Share my score</button>
         <button class="ghost-btn" data-nav="home">🏠 Library</button>
       </div>
       <h3 class="review-h">🔎 Review your answers</h3>
@@ -243,7 +262,19 @@
       <h3 class="section-h">🎖️ Your stamps</h3>
       <div id="awards-grid" class="badge-grid"></div>
       <div id="sticker-album"></div>
+      <div class="card backup-box" id="backup-box">
+        <h3>💾 Keep my progress safe</h3>
+        <p class="muted small">Your progress lives only in this browser/app. Save a backup before clearing data, changing phone or reinstalling — it holds <strong>everything</strong>: answered questions, scores, trophies, stickers, XP, streak, buddy and your own quizzes.</p>
+        <p class="muted small" id="backup-when"></p>
+        <div class="load-row">
+          <button class="primary" id="bk-save">⬇️ Save backup file</button>
+          <label class="ghost-btn">⬆️ Restore from file<input type="file" id="bk-file" accept=".json,.txt,application/json,text/plain" hidden /></label>
+          <button class="ghost-btn" id="bk-copy">📋 Copy backup code</button>
+          <button class="ghost-btn" id="bk-paste">📥 Paste backup code</button>
+        </div>
+      </div>
       <div class="awards-foot">
+        <button class="ghost-btn" id="btn-certificate">🖨️ Print my certificate</button>
         <button class="ghost-btn" id="btn-reset-progress">↺ Reset my progress</button>
       </div>
     </section>
@@ -269,7 +300,7 @@
       <div class="about-card card pop">
         <img src="logo.png" alt="Raayan Quizz logo" class="about-logo" onerror="this.style.display='none'" />
         <h1>Raayan<span class="brand-z">Quizz</span></h1>
-        <p class="about-ver">Version <span id="about-version">1.3.0</span></p>
+        <p class="about-ver">Version <span id="about-version">1.4.0</span></p>
         <p class="about-lead">A playful, offline-friendly quiz app made for/by Raayan — turn any lesson into a fun, interactive game.</p>
 
         <h3 class="section-h">✨ What this app can do</h3>
@@ -324,6 +355,19 @@
       </section>
 
       <section class="load-sec">
+        <h3>📋 Paste a quiz (JSON or spreadsheet rows)</h3>
+        <p class="muted small">Copy a quiz from ChatGPT/Gemini <strong>or</strong> rows from Google Sheets / Excel / CSV and paste here. Columns:
+          <code>Question, Option A, Option B, Option C, Option D, Answer, Explanation</code> — Answer can be <code>A–D</code>, <code>1–4</code> or the answer text. A header row is fine.</p>
+        <textarea id="paste-box" rows="5" placeholder='{"schemaVersion":1,...}   — or —   Which planet is red?, Venus, Mars, Jupiter, Saturn, B, Mars looks red because of rust.'></textarea>
+        <div class="load-row">
+          <button class="ghost-btn" id="paste-clip" type="button">📋 Paste from clipboard</button>
+          <input type="text" id="paste-title" placeholder="Quiz title (for pasted rows)" maxlength="60" />
+          <button class="primary" id="paste-play" type="button">▶ Play this quiz</button>
+        </div>
+        <a class="link-inline" id="paste-sample-csv" href="#">⬇️ Sample spreadsheet (CSV)</a>
+      </section>
+
+      <section class="load-sec">
         <h3>📕 A book (PDF) for the reader</h3>
         <p class="muted small">Any PDF (school chapter, story book). It is kept in this browser and opened page by page — no server needed.</p>
         <form id="load-pdf-form" class="load-form">
@@ -351,6 +395,7 @@
       <div class="rd-title"><strong id="rd-title">Book</strong><span class="muted" id="rd-sub"></span></div>
       <span class="pill soft" id="rd-page">1 / 1</span>
       <button class="rd-btn" id="rd-speak" title="Read aloud">🔊</button>
+      <button class="rd-btn" id="rd-words" title="Keyword Hunt — tap words on this page">🔤</button>
       <button class="rd-btn" id="rd-mode" title="Switch single page / book view">📄</button>
       <button class="rd-btn" id="rd-full" title="Full screen">⛶</button>
       <button class="rd-btn" id="rd-thumbs" title="Pages">🗂️</button>
@@ -398,15 +443,18 @@
     💜 Made for/by Raayan · Any quiz, anywhere — instant, offline, interactive. 💜
     <br /><button class="link-inline" data-nav="about">About</button> ·
     <button class="link-inline" data-nav="awards">Trophy Room</button> ·
-    <span>v<span id="foot-version">1.3.0</span></span>
+    <span>v<span id="foot-version">1.4.0</span></span>
   </footer>
 
   <script src="js/store.js"></script>
   <script src="vendor/page-flip.browser.js"></script>
   <script src="vendor/pdf.min.js"></script>
+  <script src="vendor/lz-string.min.js"></script>
   <script src="js/app.js"></script>
   <script src="js/reader.js"></script>
   <script src="js/game.js"></script>
   <script src="js/practice.js"></script>
+  <script src="js/fun.js"></script>
+  <script src="js/share.js"></script>
 </body>
 </html>

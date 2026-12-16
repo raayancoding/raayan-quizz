@@ -1,0 +1,3283 @@
+{
+  "schemaVersion": 1,
+  "id": "ai-literacy-ch64-what-could-go-wrong",
+  "title": "What Could Go Wrong?",
+  "subject": "AI-Literacy",
+  "grade": 4,
+  "sourceDir": "output/AI-Literacy/64_What-Could-Go-Wrong",
+  "chapter": "64. What Could Go Wrong?",
+  "topic": "Full Chapter",
+  "description": "Practise spotting who an AI could harm — ranking mistakes, sorting harms into Feelings, Safety, Opportunities and Rights, and asking the right questions before an AI is released.",
+  "tags": [
+    "ai-literacy",
+    "grade4",
+    "ai-harm",
+    "ai-safety",
+    "wrong-goal",
+    "fairness",
+    "safety-review",
+    "algorithm-bias"
+  ],
+  "cards": [
+    {
+      "front": "The big question",
+      "back": "Before an AI is used, stop and ask: 'Who could be harmed by this AI?'"
+    },
+    {
+      "front": "Rank 1 and rank 4",
+      "back": "In the ranking activity, 1 = easiest to fix and 4 = hardest to fix. Not all AI mistakes are equal."
+    },
+    {
+      "front": "Easy vs hard to fix",
+      "back": "A badly cropped photo can be redone. An ambulance sent the wrong way delays treatment — that lost time cannot be given back."
+    },
+    {
+      "front": "F, S, O, R",
+      "back": "Four kinds of harm: Feelings, Safety, Opportunities, Rights. One AI mistake can cause more than one."
+    },
+    {
+      "front": "Feelings and Safety",
+      "back": "Feelings: being scared or upset. Safety: being hurt or in danger, like the truck that crashed into a low bridge."
+    },
+    {
+      "front": "Opportunities and Rights",
+      "back": "Opportunities: losing a chance, like failing a grade. Rights: unfair treatment, like higher prices for some neighbourhoods."
+    },
+    {
+      "front": "Which harm lasts the longest?",
+      "back": "Think about long-term impact: some harms keep affecting a person's life long after the mistake."
+    },
+    {
+      "front": "The video app's only goal",
+      "back": "Keep kids watching as long as possible. Scary or weird videos did that best, so the AI showed more upsetting ones."
+    },
+    {
+      "front": "Why the wrong goal is dangerous",
+      "back": "The AI didn't understand right from wrong. It did exactly what it was told — and children still ended up scared."
+    },
+    {
+      "front": "The question designers should ask",
+      "back": "'What kind of videos might the AI slowly lead children toward over time?' Ask about harm, not just success."
+    },
+    {
+      "front": "Mind map: the wrong goal",
+      "back": "Branches: feelings harm, safety harm, long-term impact, questions adults should have asked — and the goal the AI should have had."
+    },
+    {
+      "front": "Hospital safety review poster",
+      "back": "Before launch: 2 possible harms, 1 important question, who could be treated unfairly, 1 change — then 'An AI system should not be used if…'"
+    },
+    {
+      "front": "The quiet delivery algorithm",
+      "back": "In 2016 journalists found a US same-day delivery algorithm often left out lower-income and Black neighbourhoods. Families were never told."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "The worksheet opens with one big question. What does it ask people to stop and think about?",
+      "options": [
+        "Who could be harmed by this AI?",
+        "Who could get rich from this AI?",
+        "How fast can this AI be built?",
+        "Which AI has the best design?"
+      ],
+      "explanation": "The opening line asks what happens when nobody stops to ask, 'Who could be harmed by this AI?' — the chapter is about harm, not money, speed or looks.",
+      "source": "worksheet:intro",
+      "answer": 0
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "What is the title of this chapter?",
+      "options": [
+        "What Could Go Right?",
+        "What Could Go Wrong?",
+        "Who Built the Robot?",
+        "Why Is AI So Fast?"
+      ],
+      "explanation": "The worksheet is headed 'What could go wrong?' — it trains you to look for possible harm before an AI is used.",
+      "source": "worksheet:intro",
+      "answer": 1
+    },
+    {
+      "id": "q3",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "The chapter asks what happens when nobody stops to ask who could be harmed by an AI.",
+      "answer": true,
+      "explanation": "That is exactly the opening question of the worksheet: 'What happens when nobody stops to ask, Who could be harmed by this AI?'",
+      "source": "worksheet:intro"
+    },
+    {
+      "id": "q4",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "The chapter says an AI only needs to be checked for harm after people have already been hurt.",
+      "answer": false,
+      "explanation": "The chapter is about asking BEFORE: designers should ask before releasing an AI, and the hospital poster is made before the system launches.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "According to the chapter, when is the best time to ask 'Who could be harmed by this AI?'",
+      "options": [
+        "After the harm is reported",
+        "Only when parents complain",
+        "Before the AI is released",
+        "Once the AI becomes popular"
+      ],
+      "explanation": "The worksheet asks which question designers should have asked BEFORE releasing the video AI, and the hospital review happens before launch. Waiting for complaints is too late.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "The worksheet has three levels. Which level comes first?",
+      "options": [
+        "Powering up",
+        "Thinking deeper",
+        "Moving ahead",
+        "Laying the tracks"
+      ],
+      "explanation": "The first level is called 'Laying the tracks'. 'Powering up' is second and 'Thinking deeper' is third.",
+      "source": "worksheet:intro",
+      "answer": 3
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Put the three worksheet levels in the order they appear.",
+      "items": [
+        "Laying the tracks",
+        "Powering up",
+        "Thinking deeper"
+      ],
+      "explanation": "The worksheet starts with 'Laying the tracks', moves to 'Powering up' and ends with 'Thinking deeper (at your own pace)'.",
+      "source": "worksheet:intro"
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Which worksheet level are you told to do 'at your own pace'?",
+      "options": [
+        "Thinking deeper",
+        "Laying the tracks",
+        "Powering up",
+        "Speeding along"
+      ],
+      "explanation": "Only the last level is labelled 'Thinking deeper (at your own pace)'. It holds the hospital safety review poster task.",
+      "source": "worksheet:Q3",
+      "answer": 0
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Why is it risky if nobody asks who an AI could harm?",
+      "options": [
+        "The AI may refuse to switch itself on",
+        "Harm may be noticed only after it happens",
+        "The AI will always work much too slowly",
+        "People will stop using computers at all"
+      ],
+      "explanation": "In the video app story, parents noticed only after many children had already seen upsetting things. Without the question, harm is found too late.",
+      "source": "(synthesis)",
+      "answer": 1
+    },
+    {
+      "id": "q10",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "If an AI does exactly what it was told to do, it cannot harm anyone.",
+      "answer": false,
+      "explanation": "The video app AI did exactly its job — keep kids watching — and still left children scared. Following instructions is not the same as being safe.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q11",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "An AI's decision can harm people who never even realise an AI was making the decision.",
+      "answer": true,
+      "explanation": "In the case study, many families got worse delivery service without being told why, or even realising an algorithm was deciding.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q12",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Which TWO are good 'what could go wrong?' questions to ask before using an AI?",
+      "options": [
+        "How can we make it look cooler?",
+        "Who could be harmed by this AI?",
+        "How many prizes can it win for us?",
+        "Who could be treated unfairly by it?"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The chapter's questions are about harm and unfair treatment. Looks and prizes say nothing about who might get hurt.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q13",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "A team says, 'Our AI is very clever, so we need not think about harm.' What does the chapter suggest?",
+      "options": [
+        "Clever AI never makes mistakes",
+        "Only slow AI can hurt people",
+        "Clever AI can still cause harm",
+        "Harm checks are for robots only"
+      ],
+      "explanation": "Every AI in the worksheet was doing a clever job — navigating, translating, choosing videos — and each still caused harm. Cleverness does not remove the need to check.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q14",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Before using an AI we should ask: 'Who could be ___ by this AI?'",
+      "options": [
+        "amused",
+        "copied",
+        "hired",
+        "harmed"
+      ],
+      "answer": "harmed",
+      "explanation": "The worksheet's opening question is 'Who could be harmed by this AI?'",
+      "source": "worksheet:intro"
+    },
+    {
+      "id": "q15",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Who should think about what could go wrong before an AI is used?",
+      "options": [
+        "The people who design and use it",
+        "Only the children who play with it",
+        "Nobody, because AI checks itself",
+        "Only the people who are harmed"
+      ],
+      "explanation": "The worksheet talks about designers, adults and the hospital asking questions first. The AI in the story could not tell right from wrong, so it cannot check itself.",
+      "source": "(synthesis)",
+      "answer": 0
+    },
+    {
+      "id": "q16",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Match each worksheet level to the main task in it.",
+      "pairs": [
+        [
+          "Laying the tracks",
+          "Rank mistakes and spot harms"
+        ],
+        [
+          "Powering up",
+          "Study the video app story"
+        ],
+        [
+          "Thinking deeper",
+          "Make a hospital safety poster"
+        ]
+      ],
+      "explanation": "Level 1 has the ranking table and the F, S, O, R table; level 2 has the video app story and mind map; level 3 has the Mumbai hospital poster.",
+      "source": "worksheet:intro"
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Which sentence best sums up the main idea of the chapter?",
+      "options": [
+        "Use AI as much as possible every day",
+        "Think about possible harm before using AI",
+        "Never let adults check any AI system",
+        "Trust AI because it never gets tired"
+      ],
+      "explanation": "Every activity — ranking mistakes, sorting harms, the video app, the hospital poster — practises thinking about harm before an AI is used.",
+      "source": "(synthesis)",
+      "answer": 1
+    },
+    {
+      "id": "q18",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "Some AI mistakes are easy to fix, while others are very hard to fix.",
+      "answer": true,
+      "explanation": "The first activity asks you to rank mistakes from 1 (easiest to fix) to 4 (hardest to fix), because mistakes are not all alike.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The Big Question: Who Could Be Harmed?",
+      "question": "An AI works without any errors for a whole year. Does the chapter's big question still matter?",
+      "options": [
+        "No, error-free AI is always safe",
+        "No, one year proves it is harmless",
+        "Yes, it may still be harming someone",
+        "Yes, but only if the AI is very old"
+      ],
+      "explanation": "The delivery algorithm ran as designed, yet some neighbourhoods were quietly left out. 'No errors' does not mean 'no one harmed'.",
+      "source": "worksheet:case-study",
+      "answer": 2
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "In the ranking activity, what does a rank of 1 mean?",
+      "options": [
+        "Hardest to fix",
+        "Most expensive",
+        "Least common",
+        "Easiest to fix"
+      ],
+      "explanation": "The instruction says: 1 = easiest to fix, 4 = hardest to fix.",
+      "source": "worksheet:Q1",
+      "answer": 3
+    },
+    {
+      "id": "q21",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "In the ranking activity, what does a rank of 4 mean?",
+      "options": [
+        "Hardest to fix",
+        "Easiest to fix",
+        "Fastest to fix",
+        "Cheapest to fix"
+      ],
+      "explanation": "The scale runs from 1 (easiest to fix) up to 4 (hardest to fix).",
+      "source": "worksheet:Q1",
+      "answer": 0
+    },
+    {
+      "id": "q22",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Which mistake in the ranking table was made by an AI camera?",
+      "options": [
+        "A report card with wrong results",
+        "A school photo cropped incorrectly",
+        "An ambulance sent the wrong way",
+        "A truck sent under a low bridge"
+      ],
+      "explanation": "The table says a learner's school photo is cropped incorrectly by an AI camera. The ambulance and truck mistakes came from navigation AIs.",
+      "source": "worksheet:Q1",
+      "answer": 1
+    },
+    {
+      "id": "q23",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "What happened to the learner whose report card the AI got wrong?",
+      "options": [
+        "The learner changed schools",
+        "The learner lost a photo",
+        "The learner failed the grade",
+        "The learner missed a bus"
+      ],
+      "explanation": "The worksheet says: 'An AI gets a learner report card wrong, and the learner fails the grade.'",
+      "source": "worksheet:Q1",
+      "answer": 2
+    },
+    {
+      "id": "q24",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "What did the navigation AI do to the ambulance?",
+      "options": [
+        "Made it drive too fast",
+        "Turned off its siren",
+        "Locked all its doors",
+        "Sent it the wrong way"
+      ],
+      "explanation": "The table says a navigation AI sends an ambulance the wrong way.",
+      "source": "worksheet:Q1",
+      "answer": 3
+    },
+    {
+      "id": "q25",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "What was the result of the ambulance being sent the wrong way?",
+      "options": [
+        "Treatment was delayed",
+        "The patient was fined",
+        "The road was repaired",
+        "The driver was hired"
+      ],
+      "explanation": "The worksheet says the wrong directions delayed treatment — the patient had to wait longer for help.",
+      "source": "worksheet:Q1",
+      "answer": 0
+    },
+    {
+      "id": "q26",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Arrange these AI mistakes from EASIEST to fix to HARDEST to fix.",
+      "items": [
+        "A school photo is cropped incorrectly",
+        "A wrong report card makes a learner fail",
+        "An ambulance is sent the wrong way"
+      ],
+      "explanation": "A photo can be taken again; a failed grade needs the result to be corrected and affects the learner's year; lost treatment time for a patient cannot be given back.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q27",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Which of these AI mistakes is the easiest to fix?",
+      "options": [
+        "The wrong report card result",
+        "The wrongly cropped school photo",
+        "The wrongly guided ambulance",
+        "The truck crash at a low bridge"
+      ],
+      "explanation": "A badly cropped photo can simply be re-cropped or taken again. The others change a learner's year or put people in danger.",
+      "source": "worksheet:Q1",
+      "answer": 1
+    },
+    {
+      "id": "q28",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Of the three mistakes in the ranking table, which is the hardest to fix?",
+      "options": [
+        "The ambulance sent the wrong way",
+        "The photo cropped incorrectly",
+        "The report card marked wrongly"
+      ],
+      "explanation": "A photo can be redone and a result can be corrected, but the time a patient lost waiting for treatment can never be returned.",
+      "source": "worksheet:Q1",
+      "answer": 0
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Why is the cropped school photo the easiest mistake to fix?",
+      "options": [
+        "The camera can never be used again",
+        "The learner must repeat the grade",
+        "The school has to close for a week",
+        "The photo can simply be taken again"
+      ],
+      "explanation": "Nothing lasting is lost: a new photo or a new crop puts things right. No one's health or future is changed.",
+      "source": "worksheet:Q1",
+      "answer": 3
+    },
+    {
+      "id": "q30",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Why is the ambulance mistake so hard to fix afterwards?",
+      "options": [
+        "Lost treatment time cannot be given back",
+        "Ambulances cannot be repaired afterwards",
+        "Maps can never be corrected by people",
+        "Drivers are not allowed to turn around"
+      ],
+      "explanation": "The map can be corrected for next time, but the patient's delayed treatment has already happened and cannot be undone.",
+      "source": "worksheet:Q1",
+      "answer": 0
+    },
+    {
+      "id": "q31",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "A report card error is spotted and corrected the same week, before results are final. Compared with the worksheet's case, this mistake is…",
+      "options": [
+        "Harder to fix, since marks are secret",
+        "Easier to fix, since no one failed yet",
+        "Impossible to fix, as marks are final",
+        "Just as hard, since AI was involved"
+      ],
+      "explanation": "In the worksheet the learner had already failed the grade. Catching the error early, before it changes anything, makes it much easier to put right.",
+      "source": "(synthesis)",
+      "answer": 1
+    },
+    {
+      "id": "q32",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "A wrongly cropped school photo is easier to fix than a delayed ambulance.",
+      "answer": true,
+      "explanation": "A photo can be retaken, but a patient's delayed treatment cannot be undone — so the photo ranks as easier to fix.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q33",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "In the worksheet, the AI's report card mistake had no real effect on the learner.",
+      "answer": false,
+      "explanation": "The learner failed the grade because of the wrong report card — a serious effect on the school year.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q34",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Which of these makes an AI mistake HARDER to fix?",
+      "options": [
+        "The mistake is spotted quickly",
+        "Only a picture was affected",
+        "The harm cannot be undone later",
+        "A person can simply redo it"
+      ],
+      "explanation": "Mistakes are hard to fix when the damage is permanent, like lost treatment time. Quick spotting and easy re-doing make mistakes easier to fix.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q35",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Which TWO things make an AI mistake EASIER to fix?",
+      "options": [
+        "It is noticed quickly",
+        "Someone's health was harmed",
+        "The result can be redone",
+        "It changed a person's future"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "A cropped photo is easy because it is seen at once and can be redone. Harm to health or to someone's future is what makes a mistake hard to fix.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q36",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "In the ranking activity, 1 means the mistake is the ___ to fix.",
+      "options": [
+        "hardest",
+        "slowest",
+        "longest",
+        "easiest"
+      ],
+      "answer": "easiest",
+      "explanation": "The worksheet says 1 = easiest to fix and 4 = hardest to fix.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q37",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Which numbers are used to rank the AI mistakes in the first activity?",
+      "options": [
+        "1 to 4",
+        "1 to 3",
+        "1 to 5",
+        "0 to 9"
+      ],
+      "explanation": "The instruction says 'Rank them from 1–4'.",
+      "source": "worksheet:Q1",
+      "answer": 0
+    },
+    {
+      "id": "q38",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Match each AI tool to the mistake it made.",
+      "pairs": [
+        [
+          "AI camera",
+          "Cropped a school photo wrongly"
+        ],
+        [
+          "Report card AI",
+          "Gave a learner wrong results"
+        ],
+        [
+          "Navigation AI",
+          "Sent an ambulance the wrong way"
+        ]
+      ],
+      "explanation": "These are the three mistakes listed in the ranking table of the first activity.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Mistake A: an AI camera crops a photo badly. Mistake B: an AI report card wrongly fails a learner. Which statement is NOT true?",
+      "options": [
+        "B can affect the learner's future",
+        "Both are equally easy to undo",
+        "A can be fixed with a new photo",
+        "B is the more serious mistake"
+      ],
+      "explanation": "They are not equally easy to undo: a photo is retaken in minutes, while a failed grade affects a whole school year. That is why they get different ranks.",
+      "source": "worksheet:Q1",
+      "answer": 1
+    },
+    {
+      "id": "q40",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "Which TWO statements about the ranking activity are true?",
+      "options": [
+        "Rank 4 means easiest to fix",
+        "Rank 1 means easiest to fix",
+        "The AI camera sent a truck the wrong way",
+        "A delayed ambulance is hard to undo",
+        "The report card mistake changed nothing"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "1 = easiest and 4 = hardest. The camera only cropped a photo, and the report card mistake made a learner fail — so the other statements are false.",
+      "source": "worksheet:Q1"
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "A music app's AI plays the wrong song, and you tap 'skip'. Where would this mistake sit on the 1–4 scale?",
+      "options": [
+        "Near 4, as it can never be undone",
+        "Near 4, as it harms your safety",
+        "Near 1, as it is fixed in a second",
+        "Near 3, as it changes your future"
+      ],
+      "explanation": "Like the cropped photo, a wrong song is noticed at once and undone with one tap, so it belongs at the 'easiest to fix' end.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Ranking AI Mistakes: Easy or Hard to Fix",
+      "question": "The report card mistake is harder to fix than the photo mistake mainly because…",
+      "options": [
+        "It was made by a much newer camera",
+        "It happened inside a moving truck",
+        "It was noticed by the journalists",
+        "It changed the learner's school year"
+      ],
+      "explanation": "The learner failed the grade — a result that affects a whole year — while a photo can be redone with no lasting effect.",
+      "source": "worksheet:Q1",
+      "answer": 3
+    },
+    {
+      "id": "q43",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "In the worksheet's harm code, what does the letter F stand for?",
+      "options": [
+        "Feelings",
+        "Fairness",
+        "Freedom",
+        "Friends"
+      ],
+      "explanation": "The key reads: F – Feelings, S – Safety, O – Opportunities, R – Rights.",
+      "source": "worksheet:Q2",
+      "answer": 0
+    },
+    {
+      "id": "q44",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "In the worksheet's harm code, what does the letter S stand for?",
+      "options": [
+        "Speed",
+        "Safety",
+        "Secrets",
+        "School"
+      ],
+      "explanation": "S stands for Safety — harm where someone could be hurt or put in danger.",
+      "source": "worksheet:Q2",
+      "answer": 1
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "In the worksheet's harm code, what does the letter O stand for?",
+      "options": [
+        "Organisations",
+        "Observations",
+        "Opportunities",
+        "Occupations"
+      ],
+      "explanation": "O stands for Opportunities — the chances a person might lose because of an AI mistake.",
+      "source": "worksheet:Q2",
+      "answer": 2
+    },
+    {
+      "id": "q46",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "In the worksheet's harm code, what does the letter R stand for?",
+      "options": [
+        "Rules",
+        "Risks",
+        "Robots",
+        "Rights"
+      ],
+      "explanation": "R stands for Rights. The full key is Feelings, Safety, Opportunities, Rights.",
+      "source": "worksheet:Q2",
+      "answer": 3
+    },
+    {
+      "id": "q47",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "Match each kind of harm to an example of it.",
+      "pairs": [
+        [
+          "Feelings",
+          "Feeling scared or upset"
+        ],
+        [
+          "Safety",
+          "Getting hurt in a crash"
+        ],
+        [
+          "Opportunities",
+          "Missing a chance to move up"
+        ],
+        [
+          "Rights",
+          "Being treated unfairly"
+        ]
+      ],
+      "explanation": "Feelings harm is about emotions, Safety about danger to the body, Opportunities about lost chances, and Rights about fair treatment.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q48",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "A child feels scared after an AI keeps showing upsetting videos. Which kind of harm is this mainly?",
+      "options": [
+        "Feelings (being upset)",
+        "Safety (being in danger)",
+        "Opportunities (chances)",
+        "Rights (fairness, choice)"
+      ],
+      "explanation": "Being scared or uncomfortable is harm to feelings — the F in the F, S, O, R code.",
+      "source": "worksheet:Q2",
+      "answer": 0
+    },
+    {
+      "id": "q49",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "A person is injured because an AI gave dangerous directions. Which kind of harm is this mainly?",
+      "options": [
+        "Feelings (being upset)",
+        "Safety (being in danger)",
+        "Opportunities (chances)",
+        "Rights (fairness, choice)"
+      ],
+      "explanation": "An injury is harm to safety — the S in the code. It is about the body being hurt or in danger.",
+      "source": "worksheet:Q2",
+      "answer": 1
+    },
+    {
+      "id": "q50",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "A learner cannot move up to the next class because an AI got the report card wrong. Which kind of harm is this mainly?",
+      "options": [
+        "Feelings (being upset)",
+        "Safety (being in danger)",
+        "Opportunities (chances)",
+        "Rights (fairness, choice)"
+      ],
+      "explanation": "Moving to the next class is a chance the learner lost, so the main harm is to opportunities (O). The learner may also feel upset, but the lost chance is the big one.",
+      "source": "worksheet:Q2",
+      "answer": 2
+    },
+    {
+      "id": "q51",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "A family signs a legal paper without knowing an AI changed its words, so they never truly agreed to it. Which kind of harm is this mainly?",
+      "options": [
+        "Feelings (being upset)",
+        "Safety (being in danger)",
+        "Opportunities (chances)",
+        "Rights (fairness, choice)"
+      ],
+      "explanation": "People have a right to know and choose what they are signing. Changing the words takes that choice away, so it is mainly a harm to rights (R).",
+      "source": "worksheet:Q2",
+      "answer": 3
+    },
+    {
+      "id": "q52",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "People in one neighbourhood are charged more than others for the same food, for no fair reason. Being treated unequally like this is mainly a harm to their…",
+      "options": [
+        "Rights (fairness, choice)",
+        "Feelings (being upset)",
+        "Safety (being in danger)",
+        "Opportunities (chances)"
+      ],
+      "explanation": "Being treated unequally for no fair reason is a harm to rights (R) — everyone should be treated fairly wherever they live.",
+      "source": "worksheet:Q2",
+      "answer": 0
+    },
+    {
+      "id": "q53",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "An AI loses a child's entry form, so the child cannot take part in a science contest. Which kind of harm is this mainly?",
+      "options": [
+        "Feelings (being upset)",
+        "Opportunities (chances)",
+        "Safety (being in danger)",
+        "Rights (fairness, choice)"
+      ],
+      "explanation": "The child loses the chance to take part — that is harm to opportunities (O), just like the learner who lost the chance to move up a grade.",
+      "source": "(synthesis)",
+      "answer": 1
+    },
+    {
+      "id": "q54",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "One AI mistake can cause more than one kind of harm.",
+      "answer": true,
+      "explanation": "The worksheet asks you to 'choose ALL the ways people could be harmed' for each mistake, because one mistake can hurt feelings, safety, opportunities and rights together.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q55",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "In the worksheet's harm code, the letter S stands for Speed.",
+      "answer": false,
+      "explanation": "S stands for Safety. The code is Feelings, Safety, Opportunities, Rights.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q56",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "A harm to feelings does not count as real harm, because nobody's body is hurt.",
+      "answer": false,
+      "explanation": "Feelings is the very first kind of harm in the worksheet's code. The children scared by the video app were really harmed even though no one was injured.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q57",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "In the F, S, O, R code, the letter O is about chances a person might lose.",
+      "answer": true,
+      "explanation": "O stands for Opportunities — for example, the learner who failed the grade lost the chance to move up.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q58",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "The learner whose AI report card was wrong failed the grade. Which TWO harms could this cause?",
+      "options": [
+        "Safety – the learner is hurt in a crash",
+        "Feelings – the learner feels upset",
+        "Safety – the learner's road is blocked",
+        "Opportunities – the learner is held back"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Failing a grade can make a learner upset (Feelings) and holds them back a year (Opportunities). Nothing in this mistake puts the learner's body in danger.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q59",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "What does the worksheet ask you to do with the letters F, S, O and R?",
+      "options": [
+        "Choose the one letter that looks the best",
+        "Spell a new word about robots with them",
+        "Choose all the ways people could be harmed",
+        "Rank the letters from oldest to newest"
+      ],
+      "explanation": "The instruction says to read each AI mistake and choose all the ways people could be harmed, using the four letters.",
+      "source": "worksheet:Q2",
+      "answer": 2
+    },
+    {
+      "id": "q60",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "In the worksheet's harm code, the letter R stands for ___.",
+      "options": [
+        "Robots",
+        "Routes",
+        "Rulers",
+        "Rights"
+      ],
+      "answer": "Rights",
+      "explanation": "The key is F – Feelings, S – Safety, O – Opportunities, R – Rights.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q61",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "Seeing upsetting videos mainly harmed the children's ___.",
+      "options": [
+        "feelings",
+        "eyesight",
+        "property",
+        "homework"
+      ],
+      "answer": "feelings",
+      "explanation": "The story says the children felt scared or uncomfortable — that is harm to feelings.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q62",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "Which of these is NOT one of the four kinds of harm in the worksheet?",
+      "options": [
+        "Opportunities",
+        "Popularity",
+        "Feelings",
+        "Safety"
+      ],
+      "explanation": "The four kinds are Feelings, Safety, Opportunities and Rights. Popularity is not in the code.",
+      "source": "worksheet:Q2",
+      "answer": 1
+    },
+    {
+      "id": "q63",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "After choosing the harms for each AI failure, what does the worksheet ask you to decide?",
+      "options": [
+        "Which harm is the funniest to read",
+        "Which AI is the cheapest to build",
+        "Which harm would last the longest",
+        "Which letter comes first in order"
+      ],
+      "explanation": "The last column of the table asks, 'Which harm would last the longest?' — it makes you think about long-term impact.",
+      "source": "worksheet:Q2",
+      "answer": 2
+    },
+    {
+      "id": "q64",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "A harm that 'lasts the longest' is one that…",
+      "options": [
+        "Takes the longest time to explain aloud",
+        "Happens to the largest number of robots",
+        "Was made by the oldest computer program",
+        "Keeps affecting a person's life for years"
+      ],
+      "explanation": "The worksheet links this to the 'biggest long-term impact on a person's life' — harm that goes on affecting someone long after the mistake.",
+      "source": "worksheet:Q2",
+      "answer": 3
+    },
+    {
+      "id": "q65",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "Put the four kinds of harm in the order the worksheet's key lists them.",
+      "items": [
+        "Feelings",
+        "Safety",
+        "Opportunities",
+        "Rights"
+      ],
+      "explanation": "The key reads F – Feelings, S – Safety, O – Opportunities, R – Rights.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q66",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "Which TWO letter–meaning pairs are correct?",
+      "options": [
+        "S – Speed",
+        "F – Feelings",
+        "O – Orders",
+        "R – Rights",
+        "F – Fairness"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "F is Feelings and R is Rights. S is Safety (not Speed) and O is Opportunities (not Orders).",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q67",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Four Kinds of Harm: F, S, O, R",
+      "question": "What else does the second activity ask you to decide about the AI mistakes?",
+      "options": [
+        "Which has the biggest long-term impact",
+        "Which was made by the newest computer",
+        "Which took the most time to describe",
+        "Which used the largest set of photos"
+      ],
+      "explanation": "You must decide which AI mistake would have the biggest long-term impact on a person's life.",
+      "source": "worksheet:Q2",
+      "answer": 0
+    },
+    {
+      "id": "q68",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "What did the navigation AI give the truck driver?",
+      "options": [
+        "The wrong cargo",
+        "The wrong route",
+        "The wrong truck",
+        "The wrong fuel"
+      ],
+      "explanation": "The worksheet says a navigation AI gave a truck driver the wrong route.",
+      "source": "worksheet:Q2",
+      "answer": 1
+    },
+    {
+      "id": "q69",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "What did the truck crash into after following the AI's route?",
+      "options": [
+        "A tall tree",
+        "A toll gate",
+        "A low bridge",
+        "A bus stop"
+      ],
+      "explanation": "The truck crashed into a low bridge — the AI's route did not suit a tall truck.",
+      "source": "worksheet:Q2",
+      "answer": 2
+    },
+    {
+      "id": "q70",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "What did the AI translation tool change?",
+      "options": [
+        "The page numbers of a story book",
+        "The colours in a family photograph",
+        "The price tags in a grocery store",
+        "Important words in a legal document"
+      ],
+      "explanation": "The worksheet says an AI translation tool changed important words in a legal document.",
+      "source": "worksheet:Q2",
+      "answer": 3
+    },
+    {
+      "id": "q71",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "When did the translation tool change the words of the legal document?",
+      "options": [
+        "Before the family signed it",
+        "After the family framed it",
+        "While the family printed it",
+        "Once the family had lost it"
+      ],
+      "explanation": "The words were changed before the family signed — so they signed something different from what they thought.",
+      "source": "worksheet:Q2",
+      "answer": 0
+    },
+    {
+      "id": "q72",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "What did the food delivery AI do wrong?",
+      "options": [
+        "Delivered food to the wrong city",
+        "Showed higher prices to some areas",
+        "Cooked meals with wrong recipes",
+        "Sent riders without any helmets"
+      ],
+      "explanation": "The worksheet says a food delivery AI showed higher prices to people living in certain neighbourhoods.",
+      "source": "worksheet:Q2",
+      "answer": 1
+    },
+    {
+      "id": "q73",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "Who was shown higher prices by the food delivery AI?",
+      "options": [
+        "People using very old mobile phones",
+        "People who ordered large family meals",
+        "People living in certain neighbourhoods",
+        "People paying with coins and notes"
+      ],
+      "explanation": "The higher prices depended on where people lived — certain neighbourhoods — not on their phone, order size or way of paying.",
+      "source": "worksheet:Q2",
+      "answer": 2
+    },
+    {
+      "id": "q74",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "A truck crashes into a low bridge because of an AI's wrong route. Which kind of harm is the most direct?",
+      "options": [
+        "Feelings (being upset)",
+        "Opportunities (chances)",
+        "Rights (fairness, choice)",
+        "Safety (being in danger)"
+      ],
+      "explanation": "A crash puts the driver and others in danger, so the most direct harm is to safety (S).",
+      "source": "worksheet:Q2",
+      "answer": 3
+    },
+    {
+      "id": "q75",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "Why is the translation mistake so serious for the family?",
+      "options": [
+        "They may agree to something they did not mean",
+        "They may forget which language they speak",
+        "They may take much longer to print the pages",
+        "They may need to translate the next page too"
+      ],
+      "explanation": "A signature on a legal document is a promise. If the important words were changed, the family has promised something they never meant to.",
+      "source": "worksheet:Q2",
+      "answer": 0
+    },
+    {
+      "id": "q76",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "Why is the food delivery AI's pricing unfair?",
+      "options": [
+        "People pay more only when they order too much",
+        "People pay more just because of where they live",
+        "People pay less because they live far away",
+        "People pay nothing when the food arrives late"
+      ],
+      "explanation": "The same food cost more for people in certain neighbourhoods. Where you live is not a fair reason to be charged more.",
+      "source": "worksheet:Q2",
+      "answer": 1
+    },
+    {
+      "id": "q77",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "A navigation AI gave a truck driver the wrong route, and the truck crashed into a low bridge.",
+      "answer": true,
+      "explanation": "This is the first AI system failure listed in the F, S, O, R table.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q78",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "The translation tool changed the words after the family had already signed the document.",
+      "answer": false,
+      "explanation": "The words were changed BEFORE the family signed it, which is why they signed something they did not understand.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q79",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "The food delivery AI showed higher prices to everyone, so nobody was treated differently.",
+      "answer": false,
+      "explanation": "Only people living in certain neighbourhoods saw higher prices — that unequal treatment is exactly the problem.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q80",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "Match each AI system to its failure.",
+      "pairs": [
+        [
+          "Navigation AI",
+          "A truck hit a low bridge"
+        ],
+        [
+          "Translation AI",
+          "Legal words were changed"
+        ],
+        [
+          "Food delivery AI",
+          "Some areas saw higher prices"
+        ]
+      ],
+      "explanation": "These are the three 'AI System Failures' in the worksheet's F, S, O, R table.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q81",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "Match each AI mistake to its most direct kind of harm.",
+      "pairs": [
+        [
+          "Truck hits a low bridge",
+          "Safety"
+        ],
+        [
+          "Legal words get changed",
+          "Rights"
+        ],
+        [
+          "Children see scary videos",
+          "Feelings"
+        ],
+        [
+          "Learner fails a grade",
+          "Opportunities"
+        ]
+      ],
+      "explanation": "A crash endangers the body (Safety); changed legal words remove a family's choice (Rights); scary videos upset children (Feelings); failing a grade loses a chance (Opportunities).",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q82",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "Which TWO statements about the three AI system failures are true?",
+      "options": [
+        "The truck followed a route chosen by AI",
+        "The food app charged every area the same",
+        "The truck crashed into a tall building",
+        "The family signed after the words changed",
+        "The translation tool only fixed spelling"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "The navigation AI chose the truck's route, and the legal words were changed before the family signed. The truck hit a low bridge, prices differed by neighbourhood, and important words were changed.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q83",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "A truck crash is noticed at once. Why might the food app's higher prices NOT be noticed quickly?",
+      "options": [
+        "People never look at any food prices",
+        "The app hides the food until it arrives",
+        "People cannot see what others are charged",
+        "The AI tells everyone about the change"
+      ],
+      "explanation": "Each person sees only their own screen. Like the families in the case study, they may never realise they are being treated differently.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q84",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "What do the truck, translation and food-price failures all have in common?",
+      "options": [
+        "Each AI was switched off before any harm",
+        "All three happened inside the same school",
+        "Every mistake was fixed within one minute",
+        "Real people were affected by an AI's error"
+      ],
+      "explanation": "A driver, a family and whole neighbourhoods were affected. These are 'AI system failures' with real people on the receiving end.",
+      "source": "worksheet:Q2",
+      "answer": 3
+    },
+    {
+      "id": "q85",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "The navigation AI's wrong route made the truck crash into a low ___.",
+      "options": [
+        "bridge",
+        "tunnel",
+        "branch",
+        "garage"
+      ],
+      "answer": "bridge",
+      "explanation": "The worksheet says the truck crashed into a low bridge.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q86",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "The AI translation tool changed important words in a ___ document.",
+      "options": [
+        "school",
+        "legal",
+        "travel",
+        "sports"
+      ],
+      "answer": "legal",
+      "explanation": "It was a legal document, which the family then signed.",
+      "source": "worksheet:Q2"
+    },
+    {
+      "id": "q87",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "A map app tells a walker to cross a broken, closed footbridge. Which worksheet failure is this most like?",
+      "options": [
+        "The legal paper with changed words",
+        "The app with unequal food prices",
+        "The truck sent under a low bridge",
+        "The photo that was cropped badly"
+      ],
+      "explanation": "Both are navigation AIs giving a route that is unsafe for the traveller — a safety harm.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q88",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "A homework app charges more to families in one part of town. Which worksheet failure is this most like?",
+      "options": [
+        "The truck sent under a low bridge",
+        "The legal paper with changed words",
+        "The photo that was cropped badly",
+        "The food app with unequal prices"
+      ],
+      "explanation": "Both apps charge people more because of where they live, which treats some neighbourhoods unfairly.",
+      "source": "(synthesis)",
+      "answer": 3
+    },
+    {
+      "id": "q89",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "A translator app turns 'not allowed' into 'allowed' on a form a parent must sign. Which worksheet failure is this most like?",
+      "options": [
+        "The legal paper with changed words",
+        "The truck sent under a low bridge",
+        "The app with unequal food prices",
+        "The photo that was cropped badly"
+      ],
+      "explanation": "In both cases a translation AI changes important words, so someone signs something different from what they believe it says.",
+      "source": "(synthesis)",
+      "answer": 0
+    },
+    {
+      "id": "q90",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "Under which heading does the worksheet list the truck, translation and food-price mistakes?",
+      "options": [
+        "AI Success Story",
+        "AI System Failure",
+        "AI Speed Record",
+        "AI Design Awards"
+      ],
+      "explanation": "The table's first column is headed 'AI System Failure', followed by the F, S, O, R column and 'Which harm would last the longest?'.",
+      "source": "worksheet:Q2",
+      "answer": 1
+    },
+    {
+      "id": "q91",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "AI System Failures: Truck, Translation, Prices",
+      "question": "A signed legal document with wrong words could keep affecting a family long after the day they signed it.",
+      "answer": true,
+      "explanation": "A legal document goes on binding the people who signed it, so a translation mistake can have a long-term impact — not just a one-day problem.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q92",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "What was the AI's job in the video app?",
+      "options": [
+        "Checking kids' homework daily",
+        "Drawing cartoons for children",
+        "Choosing what kids watch next",
+        "Reading stories to toddlers"
+      ],
+      "explanation": "The app used a computer program (AI) to choose what kids should watch next.",
+      "source": "worksheet:Q2-video",
+      "answer": 2
+    },
+    {
+      "id": "q93",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "What did the app tell the AI its only job was?",
+      "options": [
+        "To teach kids one new lesson every day",
+        "To show kids only what parents had chosen",
+        "To switch off the app after thirty minutes",
+        "To keep kids watching as long as possible"
+      ],
+      "explanation": "The story says the app told the AI its only job was to keep kids watching for as long as possible.",
+      "source": "worksheet:Q2-video",
+      "answer": 3
+    },
+    {
+      "id": "q94",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "Which kind of videos did the AI notice grabbed attention the best?",
+      "options": [
+        "Scary or weird videos",
+        "Slow and quiet videos",
+        "Maths lesson videos",
+        "Short cooking videos"
+      ],
+      "explanation": "The AI noticed that scary or weird videos grabbed attention the best.",
+      "source": "worksheet:Q2-video",
+      "answer": 0
+    },
+    {
+      "id": "q95",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "What did the AI start showing more of, to get kids to stay on the app?",
+      "options": [
+        "Sports videos",
+        "Upsetting videos",
+        "Science videos",
+        "Nature videos"
+      ],
+      "explanation": "To keep kids on the app, it started showing more upsetting videos.",
+      "source": "worksheet:Q2-video",
+      "answer": 1
+    },
+    {
+      "id": "q96",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "Who finally noticed the problem with the video app?",
+      "options": [
+        "Teachers",
+        "Designers",
+        "Parents",
+        "Doctors"
+      ],
+      "explanation": "The story says, 'By the time parents noticed, many children had already seen things…'",
+      "source": "worksheet:Q2-video",
+      "answer": 2
+    },
+    {
+      "id": "q97",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Video App Story",
+      "question": "What had already happened by the time parents noticed?",
+      "options": [
+        "Many children had deleted the app",
+        "Most videos had been taken down",
+        "The designers had fixed the goal",
+        "Many children had seen upsetting things"
+      ],
+      "explanation": "Many children had already seen things that made them feel scared or uncomfortable — the harm came before anyone noticed.",
+      "source": "worksheet:Q2-video",
+      "answer": 3
+    },
+    {
+      "id": "q98",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "How did the videos make many children feel?",
+      "options": [
+        "Scared or uncomfortable",
+        "Proud and very excited",
+        "Sleepy and quite bored",
+        "Calm and well rested"
+      ],
+      "explanation": "The story says the children felt scared or uncomfortable.",
+      "source": "worksheet:Q2-video",
+      "answer": 0
+    },
+    {
+      "id": "q99",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "The Video App Story",
+      "question": "Why did the AI show more and more upsetting videos?",
+      "options": [
+        "They were the cheapest ones to play",
+        "They kept kids watching the longest",
+        "The parents had asked for them all",
+        "The AI wanted to frighten children"
+      ],
+      "explanation": "The AI had one goal — keep kids watching — and scary or weird videos did that best. It did not 'want' to frighten anyone; it cannot tell right from wrong.",
+      "source": "worksheet:Q2-video",
+      "answer": 1
+    },
+    {
+      "id": "q100",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "The app told the AI that its only job was to keep kids watching for as long as possible.",
+      "answer": true,
+      "explanation": "That single goal is the heart of the story — the AI was given nothing else to care about.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q101",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "The Video App Story",
+      "question": "The AI showed scary videos because it enjoyed frightening children.",
+      "answer": false,
+      "explanation": "The AI did not understand right from wrong and had no feelings about it. It simply noticed that scary videos kept kids watching.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q102",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "The Video App Story",
+      "question": "The AI in the video app understood right from wrong but chose to ignore it.",
+      "answer": false,
+      "explanation": "The story says the AI 'didn't understand right from wrong'. It could not choose to ignore something it never understood.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q103",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "The Video App Story",
+      "question": "The AI did what it was told: it found the videos that kept children watching.",
+      "answer": true,
+      "explanation": "The AI followed its goal exactly. The trouble was the goal itself, which ignored whether the videos were good for children.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q104",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "The Video App Story",
+      "question": "Put the events of the video app story in order.",
+      "items": [
+        "AI is told only to keep kids watching",
+        "AI notices scary videos grab attention",
+        "AI shows more upsetting videos",
+        "Parents finally notice the problem"
+      ],
+      "explanation": "First the goal was set, then the AI found what worked, then it showed more upsetting videos, and only later did parents notice.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q105",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "In the video app story, which kind of harm did the children suffer most clearly?",
+      "options": [
+        "Safety (being in danger)",
+        "Opportunities (chances)",
+        "Feelings (being upset)",
+        "Rights (fairness, choice)"
+      ],
+      "explanation": "They felt scared or uncomfortable — harm to feelings (F).",
+      "source": "worksheet:Q2-video",
+      "answer": 2
+    },
+    {
+      "id": "q106",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The Video App Story",
+      "question": "Did the video app's AI break the instruction it was given?",
+      "options": [
+        "Yes, it ignored the goal fully",
+        "Yes, it stopped showing videos",
+        "No, it never had any goal set",
+        "No, it followed its goal exactly"
+      ],
+      "explanation": "The AI was told to keep kids watching and it did. The harm came from a goal that left out children's wellbeing, not from the AI disobeying.",
+      "source": "worksheet:Q2-video",
+      "answer": 3
+    },
+    {
+      "id": "q107",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "What did the story say the AI did NOT understand?",
+      "options": [
+        "Right from wrong",
+        "Loud from quiet",
+        "Short from long",
+        "Old from recent"
+      ],
+      "explanation": "'Because the AI didn't understand right from wrong', it could not see that upsetting videos were bad for children.",
+      "source": "worksheet:Q2-video",
+      "answer": 0
+    },
+    {
+      "id": "q108",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "The Video App Story",
+      "question": "Which TWO facts about the video app story are true?",
+      "options": [
+        "The AI was told to keep videos gentle",
+        "The AI picked the next video for kids",
+        "Teachers spotted the problem first",
+        "Children felt calmer after watching",
+        "Scary or weird videos held attention best"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "The AI chose what kids watched next, and it noticed scary or weird videos held attention best. Its only goal was watch time, parents noticed, and children felt scared.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q109",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "The AI noticed that scary or ___ videos grabbed attention the best.",
+      "options": [
+        "funny",
+        "weird",
+        "short",
+        "quiet"
+      ],
+      "answer": "weird",
+      "explanation": "The story says 'scary or weird videos grabbed attention the best'.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q110",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "The app told the AI its only job was to keep kids ___ for as long as possible.",
+      "options": [
+        "learning",
+        "laughing",
+        "watching",
+        "sleeping"
+      ],
+      "answer": "watching",
+      "explanation": "The goal was watch time: keep kids watching for as long as possible.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q111",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "The Video App Story",
+      "question": "Match each part of the video app story to what it did.",
+      "pairs": [
+        [
+          "The app's makers",
+          "Set the goal: keep kids watching"
+        ],
+        [
+          "The AI",
+          "Picked more upsetting videos"
+        ],
+        [
+          "The children",
+          "Felt scared or uncomfortable"
+        ],
+        [
+          "The parents",
+          "Noticed the problem late"
+        ]
+      ],
+      "explanation": "People set the goal, the AI chased it with upsetting videos, children were upset, and parents noticed only afterwards.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q112",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The Video App Story",
+      "question": "The AI only followed its goal. So who is responsible for the harm in the video app story?",
+      "options": [
+        "The children who watched it",
+        "The parents who noticed it",
+        "The videos that were scary",
+        "The people who set the goal"
+      ],
+      "explanation": "The worksheet asks which question the DESIGNERS should have asked. People chose the goal, so people are responsible for checking where it leads.",
+      "source": "worksheet:Q2a",
+      "answer": 3
+    },
+    {
+      "id": "q113",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "The Video App Story",
+      "question": "A parent says, 'The app worked well — my child watched for hours.' What does the story show is wrong with this view?",
+      "options": [
+        "Long watching did not mean safe watching",
+        "Long watching always means good learning",
+        "Children cannot watch for many hours",
+        "The app never kept any child watching"
+      ],
+      "explanation": "The AI succeeded at watch time while children were being scared. Success at the goal hid the harm.",
+      "source": "worksheet:Q2-video",
+      "answer": 0
+    },
+    {
+      "id": "q114",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "The Video App Story",
+      "question": "What does the story call the thing that chose the children's videos?",
+      "options": [
+        "A team of film experts",
+        "A computer program (AI)",
+        "A group of class teachers",
+        "A panel of young viewers"
+      ],
+      "explanation": "The story says the app 'used a computer program (AI) to choose what kids should watch next' — no person was picking each video.",
+      "source": "worksheet:Q2-video",
+      "answer": 1
+    },
+    {
+      "id": "q115",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "What was wrong with the goal 'keep kids watching for as long as possible'?",
+      "options": [
+        "It made the videos far too short to enjoy",
+        "It stopped kids from opening the app at all",
+        "It ignored whether videos were good for kids",
+        "It forced the AI to show only school lessons"
+      ],
+      "explanation": "The goal measured only watch time. Nothing in it told the AI to care whether videos scared or upset children.",
+      "source": "worksheet:Q2-video",
+      "answer": 2
+    },
+    {
+      "id": "q116",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "What question sits at the centre of the mind map?",
+      "options": [
+        "What could go right when AI wins the right prize?",
+        "How can an AI learn to make scary videos itself?",
+        "Why do parents watch more videos than children?",
+        "What could go wrong when AI learns the wrong goal?"
+      ],
+      "explanation": "The worksheet says: create a mind map around the question 'What could go wrong when AI learns the wrong goal?'",
+      "source": "worksheet:Q2c",
+      "answer": 3
+    },
+    {
+      "id": "q117",
+      "type": "multiple",
+      "difficulty": "simple",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "Which TWO of these are branches the mind map must include?",
+      "options": [
+        "Favourite videos",
+        "Feelings harm",
+        "App download speed",
+        "Long-term impact",
+        "Screen brightness"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The mind map needs branches for feelings harm, safety harm, long-term impact and questions adults should have asked, plus a final branch for a better goal.",
+      "source": "worksheet:Q2c"
+    },
+    {
+      "id": "q118",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "What should the final branch of the mind map show?",
+      "options": [
+        "The goal the AI should have had instead",
+        "The names of every child who watched",
+        "The price of building the video app",
+        "The scariest video the AI ever showed"
+      ],
+      "explanation": "The worksheet says: 'Add one final branch showing what goal the AI should have been designed for instead.'",
+      "source": "worksheet:Q2c",
+      "answer": 0
+    },
+    {
+      "id": "q119",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "Which would be a better goal for the video app's AI?",
+      "options": [
+        "Show videos that keep kids awake all night",
+        "Show videos that are safe and good for kids",
+        "Show the same scary video again and again",
+        "Show whatever makes kids watch the longest"
+      ],
+      "explanation": "A better goal puts children's wellbeing first. 'Whatever makes kids watch the longest' is the original wrong goal in different words.",
+      "source": "(synthesis)",
+      "answer": 1
+    },
+    {
+      "id": "q120",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "An AI that has been given the wrong goal can cause harm even when it works perfectly.",
+      "answer": true,
+      "explanation": "The video AI worked perfectly at keeping kids watching — and that is exactly how it ended up showing upsetting videos.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q121",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "If an AI reaches its goal, the goal must have been a good one.",
+      "answer": false,
+      "explanation": "The video AI reached its goal of long watch time, yet children were scared. Reaching a goal tells you nothing about whether the goal was good.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q122",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "The mind map includes a branch for questions adults should have asked before using the AI.",
+      "answer": true,
+      "explanation": "The worksheet lists it among the branches: feelings harm, safety harm, long-term impact, and questions adults should have asked before using the AI.",
+      "source": "worksheet:Q2c"
+    },
+    {
+      "id": "q123",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "The mind map asks only about feelings harm and leaves out long-term impact.",
+      "answer": false,
+      "explanation": "Long-term impact is one of the required branches, along with feelings harm, safety harm and the questions adults should have asked.",
+      "source": "worksheet:Q2c"
+    },
+    {
+      "id": "q124",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "A reading app's AI is told only: 'Make kids tap the screen as often as possible.' What could go wrong?",
+      "options": [
+        "It may make every book far easier to read",
+        "It may teach kids to read much too quickly",
+        "It may add tricks that distract from reading",
+        "It may refuse to open any book for kids"
+      ],
+      "explanation": "Like the video AI, it will chase its one goal — taps — even if that means flashing distractions instead of helping children read.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q125",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "Which goal for a game AI is most like the video app's wrong goal?",
+      "options": [
+        "Help players take breaks and rest their eyes",
+        "Show players only games that suit their age",
+        "Let parents choose how long kids can play",
+        "Keep players in the game as long as possible"
+      ],
+      "explanation": "'As long as possible' is the same kind of goal as the video app's: it counts time spent and ignores what is good for the player.",
+      "source": "(synthesis)",
+      "answer": 3
+    },
+    {
+      "id": "q126",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "Why does the mind map have a branch for 'long-term impact'?",
+      "options": [
+        "Some harms keep affecting people for years",
+        "Some videos take many years to finish",
+        "Some AI needs years to be switched on",
+        "Some apps are built over a long time"
+      ],
+      "explanation": "The worksheet keeps asking which harm lasts longest. A wrong goal can cause harm that goes on long after the videos stop.",
+      "source": "worksheet:Q2c",
+      "answer": 0
+    },
+    {
+      "id": "q127",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "The AI should have been designed for a better ___ than just keeping kids watching.",
+      "options": [
+        "name",
+        "goal",
+        "logo",
+        "font"
+      ],
+      "answer": "goal",
+      "explanation": "The final branch of the mind map shows what goal the AI should have been designed for instead.",
+      "source": "worksheet:Q2c"
+    },
+    {
+      "id": "q128",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "Match each mind-map branch to the question it answers.",
+      "pairs": [
+        [
+          "Feelings harm",
+          "How could people feel hurt?"
+        ],
+        [
+          "Safety harm",
+          "How could people be in danger?"
+        ],
+        [
+          "Long-term impact",
+          "What could last for years?"
+        ],
+        [
+          "Final branch",
+          "What goal should the AI have had?"
+        ]
+      ],
+      "explanation": "Each branch looks at a different side of 'what could go wrong', and the final branch offers a better goal.",
+      "source": "worksheet:Q2c"
+    },
+    {
+      "id": "q129",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "According to the mind map task, who should have asked questions before using the AI?",
+      "options": [
+        "Robots",
+        "Toddlers",
+        "Adults",
+        "Cameras"
+      ],
+      "explanation": "One branch is for 'questions adults should have asked before using the AI'.",
+      "source": "worksheet:Q2c",
+      "answer": 2
+    },
+    {
+      "id": "q130",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "The video AI was not evil. So where did the problem really come from?",
+      "options": [
+        "A broken video screen",
+        "A slow internet link",
+        "A missing password",
+        "A badly chosen goal"
+      ],
+      "explanation": "The AI could not tell right from wrong; it only chased the goal people gave it. The goal — watch time and nothing else — was the real problem.",
+      "source": "worksheet:Q2-video",
+      "answer": 3
+    },
+    {
+      "id": "q131",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "What does it mean to say an AI has 'learned the wrong goal'?",
+      "options": [
+        "It chases a target that can hurt people",
+        "It forgets every video it has ever seen",
+        "It learns more slowly than a real child",
+        "It refuses to follow any instruction"
+      ],
+      "explanation": "The video AI learned that upsetting videos met its target. It was working hard — towards something that harmed children.",
+      "source": "worksheet:Q2c",
+      "answer": 0
+    },
+    {
+      "id": "q132",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "Making children watch for longer and keeping children safe are two different goals.",
+      "answer": true,
+      "explanation": "The story proves it: the AI did very well at the first goal while failing completely at the second.",
+      "source": "worksheet:Q2-video"
+    },
+    {
+      "id": "q133",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "Which TWO goals would be safer for a kids' video AI?",
+      "options": [
+        "Suggest videos suited to the child's age",
+        "Pick whatever keeps eyes on the screen",
+        "Play the most shocking video next",
+        "Avoid videos that upset young children"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "Safer goals think about the child. 'Whatever keeps eyes on the screen' and 'most shocking' repeat the mistake of chasing attention only.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q134",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "When AI Learns the Wrong Goal",
+      "question": "How many kinds of harm does the mind map give their own branches to?",
+      "options": [
+        "One: feelings harm only",
+        "Two: feelings and safety",
+        "Three: F, S and rights",
+        "Four: F, S, O and R"
+      ],
+      "explanation": "The mind map names a feelings harm branch and a safety harm branch, then adds long-term impact, adults' questions and a better goal.",
+      "source": "worksheet:Q2c",
+      "answer": 1
+    },
+    {
+      "id": "q135",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "Which question should the designers have asked before releasing the video AI?",
+      "options": [
+        "Will children keep watching for longer each day?",
+        "Does the app work on enough different devices?",
+        "Which videos might the AI lead children toward?",
+        "Can children use the app easily on their own?"
+      ],
+      "explanation": "The safety question is 'What kind of videos might the AI slowly lead children toward over time?' The other three are about watch time, devices and ease of use — not harm.",
+      "source": "worksheet:Q2a",
+      "answer": 2
+    },
+    {
+      "id": "q136",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "Why is 'Will children keep watching longer?' the wrong question to ask for safety?",
+      "options": [
+        "It asks about parents, not children",
+        "It can never be answered by anyone",
+        "It is about devices, not about kids",
+        "It only checks the goal, not the harm"
+      ],
+      "explanation": "Watching longer was already the AI's goal. Asking it again checks success, and says nothing about what children might be shown.",
+      "source": "worksheet:Q2a",
+      "answer": 3
+    },
+    {
+      "id": "q137",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "Why is 'Does the app work on enough devices?' not a safety question?",
+      "options": [
+        "It checks the technology, not the children",
+        "It checks the children, not the technology",
+        "It checks the parents' favourite videos",
+        "It checks how scary each video can get"
+      ],
+      "explanation": "Working on many devices is about the technology reaching people. It does not ask what happens to the children who use it.",
+      "source": "worksheet:Q2a",
+      "answer": 0
+    },
+    {
+      "id": "q138",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Questions to Ask Before Release",
+      "question": "'Can children use the app easily on their own?' — why could a 'yes' make things worse if no one asked about harm?",
+      "options": [
+        "Kids alone could forget how to use the app",
+        "Kids alone could meet upsetting videos unseen",
+        "Kids alone could finish every video too fast",
+        "Kids alone could switch the AI's goal back"
+      ],
+      "explanation": "Easy use on their own means no adult is watching. In the story, parents noticed only after children had already seen upsetting things.",
+      "source": "worksheet:Q2a",
+      "answer": 1
+    },
+    {
+      "id": "q139",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Questions to Ask Before Release",
+      "question": "When should the designers have asked their safety question?",
+      "options": [
+        "After parents complained",
+        "While kids were watching",
+        "Before releasing the AI",
+        "When the app was deleted"
+      ],
+      "explanation": "The worksheet asks which question the designers should have asked 'before releasing this AI'.",
+      "source": "worksheet:Q2a",
+      "answer": 2
+    },
+    {
+      "id": "q140",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Questions to Ask Before Release",
+      "question": "The best question asked what kind of videos the AI might slowly lead children toward over time.",
+      "answer": true,
+      "explanation": "Of the four choices, this is the only one that looks for possible harm to children.",
+      "source": "worksheet:Q2a"
+    },
+    {
+      "id": "q141",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "The designers' most important safety question was whether children would keep watching longer.",
+      "answer": false,
+      "explanation": "That question only measures the AI's goal. The important one was what kind of videos the AI might slowly lead children toward.",
+      "source": "worksheet:Q2a"
+    },
+    {
+      "id": "q142",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Questions to Ask Before Release",
+      "question": "A good safety question only needs to look at what the AI does on its first day.",
+      "answer": false,
+      "explanation": "The best question says 'slowly' and 'over time'. The video AI's harm built up gradually, so one day's check would miss it.",
+      "source": "worksheet:Q2a"
+    },
+    {
+      "id": "q143",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "The words 'slowly' and 'over time' matter because the AI's harm built up bit by bit.",
+      "answer": true,
+      "explanation": "The AI 'started showing more' upsetting videos as it learned what held attention — a gradual drift, not a sudden change.",
+      "source": "worksheet:Q2a"
+    },
+    {
+      "id": "q144",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "The words 'over time' in the best question remind designers that…",
+      "options": [
+        "Apps get slower with age",
+        "Kids grow up very quickly",
+        "Videos get longer yearly",
+        "Harm can build up slowly"
+      ],
+      "explanation": "The AI drifted towards upsetting videos gradually. Good questions look ahead to where an AI might end up, not just where it starts.",
+      "source": "worksheet:Q2a",
+      "answer": 3
+    },
+    {
+      "id": "q145",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "Which TWO questions look for possible harm before an AI is released?",
+      "options": [
+        "How many devices can run the app?",
+        "Who could be harmed by this AI?",
+        "Where might the AI slowly lead its users?",
+        "How long will users stay on the app?"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "Questions about harm and about where the AI might lead people are safety questions. Device counts and time on the app are about success.",
+      "source": "(synthesis)"
+    },
+    {
+      "id": "q146",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Questions to Ask Before Release",
+      "question": "Which of these questions is about success, NOT about safety?",
+      "options": [
+        "Will children keep watching longer?",
+        "Who could this AI end up harming?",
+        "What could go wrong for children?",
+        "Could any child be treated badly?"
+      ],
+      "explanation": "'Will children keep watching longer?' checks whether the app wins attention. The other three ask about harm.",
+      "source": "worksheet:Q2a",
+      "answer": 0
+    },
+    {
+      "id": "q147",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "Designers should ask what kind of videos the AI might ___ lead children toward over time.",
+      "options": [
+        "loudly",
+        "slowly",
+        "rarely",
+        "kindly"
+      ],
+      "answer": "slowly",
+      "explanation": "The worksheet's question is: 'What kind of videos might the AI slowly lead children toward over time?'",
+      "source": "worksheet:Q2a"
+    },
+    {
+      "id": "q148",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Questions to Ask Before Release",
+      "question": "How many answer choices does the worksheet give for the designers' question?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "explanation": "There are four bullet choices: watching longer, where the AI leads children, enough devices, and easy to use alone.",
+      "source": "worksheet:Q2a",
+      "answer": 2
+    },
+    {
+      "id": "q149",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Questions to Ask Before Release",
+      "question": "A toy company's chatbot for children is about to launch. Which is the best question to ask first?",
+      "options": [
+        "What colour should its chat window be?",
+        "How many toys can it help us to sell?",
+        "Which famous voice should it speak in?",
+        "What might it say that could upset a child?"
+      ],
+      "explanation": "Following the chapter, the first question is about who could be harmed and how — not about looks, sales or voices.",
+      "source": "(synthesis)",
+      "answer": 3
+    },
+    {
+      "id": "q150",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Questions to Ask Before Release",
+      "question": "Match each of the worksheet's four questions to what it really checks.",
+      "pairs": [
+        [
+          "Will kids keep watching longer?",
+          "Attention"
+        ],
+        [
+          "Does it work on enough devices?",
+          "Technology"
+        ],
+        [
+          "Can kids use it on their own?",
+          "Ease of use"
+        ],
+        [
+          "Where might the AI lead children?",
+          "Possible harm"
+        ]
+      ],
+      "explanation": "Only the question about where the AI might lead children checks for harm; the others check attention, technology and ease of use.",
+      "source": "worksheet:Q2a"
+    },
+    {
+      "id": "q151",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Questions to Ask Before Release",
+      "question": "Who was supposed to ask the safety question before the video AI was released?",
+      "options": [
+        "The designers of the app",
+        "The children on the app",
+        "The parents at bedtime",
+        "The teachers at school"
+      ],
+      "explanation": "The worksheet asks, 'Which question should the designers have asked before releasing this AI?'",
+      "source": "worksheet:Q2a",
+      "answer": 0
+    },
+    {
+      "id": "q152",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Questions to Ask Before Release",
+      "question": "Which of the worksheet's four questions is about the app working on phones and tablets?",
+      "options": [
+        "Will children keep watching longer?",
+        "Does the app work on enough devices?",
+        "Can children use it on their own?",
+        "Where might the AI lead children?"
+      ],
+      "explanation": "'Does the app work on enough devices?' is the technology question — useful for the business, but not a check for harm.",
+      "source": "worksheet:Q2a",
+      "answer": 1
+    },
+    {
+      "id": "q153",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Questions to Ask Before Release",
+      "question": "A designer asks all three 'success' questions and gets 'yes' each time. What can the designer be sure of?",
+      "options": [
+        "That the app is safe for children",
+        "That parents will never complain",
+        "Nothing yet about harm to children",
+        "That the AI knows right from wrong"
+      ],
+      "explanation": "Watch time, devices and ease of use say nothing about harm. Only the question about where the AI leads children checks safety.",
+      "source": "worksheet:Q2a",
+      "answer": 2
+    },
+    {
+      "id": "q154",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "In which city is the hospital that wants to use AI in its emergency room?",
+      "options": [
+        "Chennai",
+        "Kolkata",
+        "Jaipur",
+        "Mumbai"
+      ],
+      "explanation": "The worksheet says 'A hospital in Mumbai wants to use AI…'",
+      "source": "worksheet:Q3",
+      "answer": 3
+    },
+    {
+      "id": "q155",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "What does the hospital want its AI to decide?",
+      "options": [
+        "Which patients see a doctor first",
+        "Which doctors get a longer break",
+        "Which rooms are painted this year",
+        "Which medicines cost the least"
+      ],
+      "explanation": "The AI would decide which emergency room patients should see a doctor first.",
+      "source": "worksheet:Q3",
+      "answer": 0
+    },
+    {
+      "id": "q156",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "In which part of the hospital would the AI be used?",
+      "options": [
+        "The baby care ward",
+        "The emergency room",
+        "The hospital shop",
+        "The eye test clinic"
+      ],
+      "explanation": "It is for emergency room patients — people who may need help urgently.",
+      "source": "worksheet:Q3",
+      "answer": 1
+    },
+    {
+      "id": "q157",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "What are you asked to create about the hospital's AI?",
+      "options": [
+        "A printed hospital floor plan",
+        "A recorded doctor interview",
+        "A digital safety review poster",
+        "A new emergency room robot"
+      ],
+      "explanation": "The task is to create a digital safety review poster warning people about what could go wrong.",
+      "source": "worksheet:Q3",
+      "answer": 2
+    },
+    {
+      "id": "q158",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which tools does the worksheet suggest for making the poster?",
+      "options": [
+        "Scratch or Blockly",
+        "Paint or Notepad",
+        "Excel or Sheets",
+        "Canva or Freeform"
+      ],
+      "explanation": "The worksheet says to make the poster 'using Canva or Freeform'.",
+      "source": "worksheet:Q3",
+      "answer": 3
+    },
+    {
+      "id": "q159",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "How many possible harms must the hospital poster include?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "The poster must include 2 possible harms the AI could cause.",
+      "source": "worksheet:Q3",
+      "answer": 0
+    },
+    {
+      "id": "q160",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "When must the safety review poster be made?",
+      "options": [
+        "After the system has failed",
+        "Before the system launches",
+        "While patients are treated",
+        "Once the doctors complain"
+      ],
+      "explanation": "The worksheet says, 'Before the system launches, create a digital safety review poster…' — the review comes first.",
+      "source": "worksheet:Q3",
+      "answer": 1
+    },
+    {
+      "id": "q161",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which sentence starter must the poster finish with?",
+      "options": [
+        "An AI system should always be used if…",
+        "An AI system must be faster when…",
+        "An AI system should not be used if…",
+        "An AI system can replace doctors if…"
+      ],
+      "explanation": "The poster ends with: 'An AI system should not be used if ______.' You complete it with your own rule.",
+      "source": "worksheet:Q3",
+      "answer": 2
+    },
+    {
+      "id": "q162",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which of these is a possible HARM the hospital AI could cause?",
+      "options": [
+        "Doctors can see the waiting list on a screen",
+        "Nurses spend less time sorting paper forms",
+        "The hospital saves time during busy nights",
+        "A very sick patient is made to wait too long"
+      ],
+      "explanation": "If the AI gets the order wrong, someone who urgently needs a doctor could be kept waiting. The other three are benefits, not harms.",
+      "source": "worksheet:Q3",
+      "answer": 3
+    },
+    {
+      "id": "q163",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which is the best 'important question' for the hospital to ask before using the AI?",
+      "options": [
+        "Could the AI wrongly put a very sick patient last?",
+        "Could the AI make the waiting room look modern?",
+        "Could the AI save money on hiring new doctors?",
+        "Could the AI be finished before next weekend?"
+      ],
+      "explanation": "A safety review asks who could be harmed. Looks, savings and deadlines do not check whether a patient might be put in danger.",
+      "source": "worksheet:Q3",
+      "answer": 0
+    },
+    {
+      "id": "q164",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Hospital AI Safety Review",
+      "question": "Who could be treated unfairly by the hospital's AI?",
+      "options": [
+        "Doctors who arrive early for the night shift",
+        "Patients the AI wrongly judges as less urgent",
+        "Visitors who bring flowers to the wards",
+        "Designers who made the poster in Canva"
+      ],
+      "explanation": "The AI sorts patients. Anyone it wrongly places lower in the queue is treated unfairly and may wait when they should not.",
+      "source": "worksheet:Q3",
+      "answer": 1
+    },
+    {
+      "id": "q165",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which is a sensible change to make before the hospital AI launches?",
+      "options": [
+        "Let the AI decide with nobody checking it",
+        "Hide from patients that an AI is used",
+        "Let a doctor or nurse check the AI's order",
+        "Remove the emergency room's waiting list"
+      ],
+      "explanation": "A human check can catch the AI's mistakes before a patient is harmed. Hiding the AI or removing checks would make harm harder to spot.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q166",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which ending best fits the chapter's message? 'An AI system should not be used if…'",
+      "options": [
+        "it has not yet won a design award",
+        "it costs less than hiring a person",
+        "it works faster than people expect",
+        "nobody has checked who it could harm"
+      ],
+      "explanation": "The whole chapter is about asking 'Who could be harmed?' first. An AI that nobody has checked for harm is not ready to be used.",
+      "source": "(synthesis)",
+      "answer": 3
+    },
+    {
+      "id": "q167",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "The hospital's safety review happens before the AI system launches.",
+      "answer": true,
+      "explanation": "The task begins 'Before the system launches…' — the review is done first so problems can be fixed in time.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q168",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Hospital AI Safety Review",
+      "question": "The hospital poster must include five possible harms the AI could cause.",
+      "answer": false,
+      "explanation": "The poster needs 2 possible harms, along with 1 important question, who could be treated unfairly and 1 change before launch.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q169",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Hospital AI Safety Review",
+      "question": "Because the hospital AI only sorts patients into an order, a mistake could not affect anyone's safety.",
+      "answer": false,
+      "explanation": "The order decides who sees a doctor first in an emergency room. Putting a very sick patient too far back could delay urgent treatment.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q170",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "The poster must say who could be treated unfairly by the system.",
+      "answer": true,
+      "explanation": "'Who could be treated unfairly by the system' is one of the things the poster must include.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q171",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which TWO things must the hospital safety poster include?",
+      "options": [
+        "The cost of building the AI",
+        "Two possible harms the AI could cause",
+        "A photo of the hospital's owner",
+        "The names of all the patients",
+        "One change to make before launch"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "The poster needs 2 possible harms, 1 important question, who could be treated unfairly and 1 change before launch. Costs, photos and names are not asked for.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q172",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Hospital AI Safety Review",
+      "question": "If the hospital AI makes a very sick patient wait too long for a doctor, which kind of harm is the most direct?",
+      "options": [
+        "Safety (being in danger)",
+        "Feelings (being upset)",
+        "Opportunities (chances)",
+        "Rights (fairness, choice)"
+      ],
+      "explanation": "Delayed emergency treatment puts the patient's body in danger — a harm to safety (S).",
+      "source": "worksheet:Q3",
+      "answer": 0
+    },
+    {
+      "id": "q173",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which mistake from the ranking table is the hospital AI's risk most like?",
+      "options": [
+        "The school photo that was cropped badly",
+        "The ambulance that was sent the wrong way",
+        "The report card that failed a learner",
+        "The camera that took a blurry picture"
+      ],
+      "explanation": "In both cases an AI error could delay urgent medical treatment — the kind of harm that is hardest to undo.",
+      "source": "(synthesis)",
+      "answer": 1
+    },
+    {
+      "id": "q174",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Hospital AI Safety Review",
+      "question": "Put these steps for the hospital's AI in a safe order.",
+      "items": [
+        "Review what could go wrong",
+        "Make a change to reduce harm",
+        "Launch the AI system"
+      ],
+      "explanation": "The poster is a review done before launch, and it includes one change to make before launch — so launching comes last.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q175",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "The hospital AI would decide which emergency room patients should see a ___ first.",
+      "options": [
+        "lawyer",
+        "driver",
+        "doctor",
+        "tailor"
+      ],
+      "answer": "doctor",
+      "explanation": "The AI decides which emergency room patients should see a doctor first.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q176",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "The safety review poster must be made ___ the system launches.",
+      "options": [
+        "after",
+        "while",
+        "unless",
+        "before"
+      ],
+      "answer": "before",
+      "explanation": "'Before the system launches, create a digital safety review poster…'",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q177",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Hospital AI Safety Review",
+      "question": "Why is the poster made before launch rather than after?",
+      "options": [
+        "Problems can be fixed before anyone is hurt",
+        "Posters look better before a system starts",
+        "Patients cannot read posters after launch",
+        "Canva stops working once the AI is running"
+      ],
+      "explanation": "Reviewing first means harms are found on paper, not in real patients. After launch, the harm may already have happened.",
+      "source": "worksheet:Q3",
+      "answer": 0
+    },
+    {
+      "id": "q178",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Hospital AI Safety Review",
+      "question": "Which TWO could be real harms caused by the hospital's AI?",
+      "options": [
+        "A very sick patient waits too long",
+        "The poster uses too many colours",
+        "Some patients are judged unfairly",
+        "The doctors learn to use Freeform"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "An AI that sorts patients can make urgent cases wait and can treat some patients unfairly. Poster colours and learning Freeform harm no one.",
+      "source": "worksheet:Q3"
+    },
+    {
+      "id": "q179",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "What is the purpose of the hospital poster?",
+      "options": [
+        "To advertise the hospital's new doctors",
+        "To warn people about what could go wrong",
+        "To teach patients how to use Freeform",
+        "To show the hospital's opening hours"
+      ],
+      "explanation": "The worksheet calls it a safety review poster 'warning people about what could go wrong'.",
+      "source": "worksheet:Q3",
+      "answer": 1
+    },
+    {
+      "id": "q180",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Hospital AI Safety Review",
+      "question": "How many changes must the poster say you would make before launch?",
+      "options": [
+        "Two changes",
+        "Four changes",
+        "One change",
+        "No changes"
+      ],
+      "explanation": "The poster needs '1 change you would make before launch'.",
+      "source": "worksheet:Q3",
+      "answer": 2
+    },
+    {
+      "id": "q181",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "In which year did journalists discover the delivery algorithm problem?",
+      "options": [
+        "2006",
+        "2012",
+        "2020",
+        "2016"
+      ],
+      "explanation": "The case study begins, 'In 2016, journalists discovered…'",
+      "source": "worksheet:case-study",
+      "answer": 3
+    },
+    {
+      "id": "q182",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Who discovered that the delivery algorithm was leaving neighbourhoods out?",
+      "options": [
+        "Journalists",
+        "Politicians",
+        "Scientists",
+        "Shopkeepers"
+      ],
+      "explanation": "Journalists discovered the pattern in 2016 — not the company or the families themselves.",
+      "source": "worksheet:case-study",
+      "answer": 0
+    },
+    {
+      "id": "q183",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "In which country did the delivery algorithm case happen?",
+      "options": [
+        "The United Kingdom",
+        "The United States",
+        "South Africa",
+        "Australia"
+      ],
+      "explanation": "It was a same-day delivery algorithm in the United States.",
+      "source": "worksheet:case-study",
+      "answer": 1
+    },
+    {
+      "id": "q184",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "What kind of service did the algorithm decide about?",
+      "options": [
+        "Next-week delivery",
+        "Same-day banking",
+        "Same-day delivery",
+        "Next-day shopping"
+      ],
+      "explanation": "The case study is about a same-day delivery algorithm.",
+      "source": "worksheet:case-study",
+      "answer": 2
+    },
+    {
+      "id": "q185",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Which neighbourhoods were offered faster delivery?",
+      "options": [
+        "Mostly lower-income and Black",
+        "Mostly crowded city centres",
+        "Mostly small farming villages",
+        "Mostly wealthy and white ones"
+      ],
+      "explanation": "The algorithm was offering faster delivery to mostly wealthy and white neighbourhoods.",
+      "source": "worksheet:case-study",
+      "answer": 3
+    },
+    {
+      "id": "q186",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Which neighbourhoods were often excluded from the faster delivery?",
+      "options": [
+        "Lower-income and Black neighbourhoods",
+        "Wealthy and mostly white neighbourhoods",
+        "Neighbourhoods with very large houses",
+        "Neighbourhoods far outside the country"
+      ],
+      "explanation": "Nearby lower-income and Black neighbourhoods were often excluded, even though they were close to areas that got the service.",
+      "source": "worksheet:case-study",
+      "answer": 0
+    },
+    {
+      "id": "q187",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "What kind of data did the delivery system use?",
+      "options": [
+        "Family names and house colours",
+        "Delivery cost and customer demand",
+        "School marks and exam results",
+        "Weather reports and bus routes"
+      ],
+      "explanation": "The system used business data like delivery cost and customer demand.",
+      "source": "worksheet:case-study",
+      "answer": 1
+    },
+    {
+      "id": "q188",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "The system used business data, not data about who people were. What does the case study show?",
+      "options": [
+        "Unfair results need unfair data on purpose",
+        "Business data always gives fair results",
+        "Unfair results can come from ordinary data",
+        "Only people, never systems, can be unfair"
+      ],
+      "explanation": "Cost and demand look harmless, 'but the result was' that some neighbourhoods were left out. An AI can be unfair without anyone planning it.",
+      "source": "worksheet:case-study",
+      "answer": 2
+    },
+    {
+      "id": "q189",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "What was the result for many families in the excluded neighbourhoods?",
+      "options": [
+        "They received free delivery",
+        "They received extra parcels",
+        "They received an apology",
+        "They received worse service"
+      ],
+      "explanation": "Many families received worse service without ever being told why.",
+      "source": "worksheet:case-study",
+      "answer": 3
+    },
+    {
+      "id": "q190",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "What did many of the affected families not even realise?",
+      "options": [
+        "That an algorithm was making the decision",
+        "That delivery vans can drive at night",
+        "That shopping online needs the internet",
+        "That journalists were writing about maps"
+      ],
+      "explanation": "They got worse service 'without ever being told why — or even realising an algorithm was making the decision'.",
+      "source": "worksheet:case-study",
+      "answer": 0
+    },
+    {
+      "id": "q191",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Journalists discovered the unfair delivery pattern in 2016.",
+      "answer": true,
+      "explanation": "The case study says, 'In 2016, journalists discovered…'",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q192",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "The families who got worse delivery service were clearly told the reason.",
+      "answer": false,
+      "explanation": "They received worse service 'without ever being told why'. That silence is why the title says the system 'quietly' left them out.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q193",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "The delivery algorithm must have been fair, because it only used business data like cost and demand.",
+      "answer": false,
+      "explanation": "Even with only business data, the result was that lower-income and Black neighbourhoods were often excluded. Fair-looking data can still give unfair results.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q194",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Neighbourhoods close to each other could get very different service from the same delivery system.",
+      "answer": true,
+      "explanation": "The case study says 'nearby' lower-income and Black neighbourhoods were often excluded while wealthy areas got faster delivery.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q195",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Which TWO harms fit the families left out by the delivery algorithm?",
+      "options": [
+        "Safety – their vans crashed into bridges",
+        "Rights – they were treated unequally",
+        "Opportunities – they missed a service",
+        "Safety – their parcels were dangerous"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "The families were treated unequally (Rights) and missed out on a service others got (Opportunities). Nothing in the case study describes physical danger.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q196",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "The case study's title says the AI 'quietly' left neighbourhoods out. Why 'quietly'?",
+      "options": [
+        "The delivery vans had very silent engines",
+        "Families were never told it was happening",
+        "The journalists whispered their report",
+        "The algorithm worked only late at night"
+      ],
+      "explanation": "Nobody announced it. Families got worse service without being told why or knowing an algorithm had decided.",
+      "source": "worksheet:case-study",
+      "answer": 1
+    },
+    {
+      "id": "q197",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Which worksheet failure is the delivery algorithm case most like?",
+      "options": [
+        "A truck crashing into a low city bridge",
+        "A school photo being cropped incorrectly",
+        "Higher food prices in some neighbourhoods",
+        "An ambulance being sent the wrong way"
+      ],
+      "explanation": "Both treat people differently because of the neighbourhood they live in — one with prices, the other with delivery speed.",
+      "source": "(synthesis)",
+      "answer": 2
+    },
+    {
+      "id": "q198",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Match each part of the case study to its role.",
+      "pairs": [
+        [
+          "2016",
+          "Year the problem was found"
+        ],
+        [
+          "Journalists",
+          "Discovered the unfair pattern"
+        ],
+        [
+          "The algorithm",
+          "Chose who got fast delivery"
+        ],
+        [
+          "Many families",
+          "Got worse service unknowingly"
+        ]
+      ],
+      "explanation": "In 2016 journalists found that an algorithm's delivery choices left many families with worse service they did not know about.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q199",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "The unfair delivery pattern was discovered by ___.",
+      "options": [
+        "politicians",
+        "shopkeepers",
+        "scientists",
+        "journalists"
+      ],
+      "answer": "journalists",
+      "explanation": "'In 2016, journalists discovered…' — it took outsiders to notice.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q200",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "The system used business data like delivery cost and customer ___.",
+      "options": [
+        "demand",
+        "income",
+        "safety",
+        "gender"
+      ],
+      "answer": "demand",
+      "explanation": "The case study names 'delivery cost and customer demand' as the business data used.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q201",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Put the events of the delivery case study in order.",
+      "items": [
+        "An algorithm decides delivery areas",
+        "Some neighbourhoods are left out",
+        "Families get worse service unknowingly",
+        "Journalists discover the pattern"
+      ],
+      "explanation": "The algorithm made its choices, neighbourhoods were excluded, families lived with worse service, and only then did journalists uncover it in 2016.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q202",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "What is the main lesson of the delivery algorithm case?",
+      "options": [
+        "Never use data about cost in any business",
+        "Check who an AI leaves out before using it",
+        "Deliver parcels only on the following day",
+        "Let algorithms decide without any checks"
+      ],
+      "explanation": "Nobody asked who could be harmed, so whole neighbourhoods were quietly excluded. Checking first is the chapter's big idea.",
+      "source": "worksheet:case-study",
+      "answer": 1
+    },
+    {
+      "id": "q203",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Which TWO statements about the delivery case study are true?",
+      "options": [
+        "The system used only data about race",
+        "It happened in the United States",
+        "Teachers discovered the problem",
+        "Every neighbourhood got the same service",
+        "Families often did not know an algorithm decided"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "It happened in the United States and families often did not realise an algorithm was deciding. The system used business data, journalists found the problem, and service was unequal.",
+      "source": "worksheet:case-study"
+    },
+    {
+      "id": "q204",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "According to the worksheet's source line, which company's same-day delivery areas were reported on?",
+      "options": [
+        "Walmart",
+        "Alibaba",
+        "Amazon",
+        "Flipkart"
+      ],
+      "explanation": "The source is a Bloomberg report titled 'Amazon's Same-Day Delivery Areas Excluded Black Neighborhoods'.",
+      "source": "worksheet:case-study",
+      "answer": 2
+    },
+    {
+      "id": "q205",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "Why did it take journalists to find the delivery problem?",
+      "options": [
+        "Each family read the algorithm's code",
+        "Each family was told about the rule",
+        "Each family lived in a wealthy area",
+        "Each family saw only its own service"
+      ],
+      "explanation": "Families did not know others nearby were getting faster delivery, or that an algorithm was deciding. Someone had to compare many neighbourhoods to see the pattern.",
+      "source": "worksheet:case-study",
+      "answer": 3
+    },
+    {
+      "id": "q206",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Case Study: The Delivery Algorithm",
+      "question": "What is the title of the case study?",
+      "options": [
+        "An AI delivery system quietly left some neighbourhoods out",
+        "An AI delivery system loudly brought parcels to everyone",
+        "An AI camera system slowly cropped some school photos",
+        "An AI video system quickly showed some scary cartoons"
+      ],
+      "explanation": "The box is headed 'An AI delivery system quietly left some neighbourhoods out'.",
+      "source": "worksheet:case-study",
+      "answer": 0
+    }
+  ]
+}

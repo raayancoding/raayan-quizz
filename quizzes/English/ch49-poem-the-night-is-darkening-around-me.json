@@ -1,0 +1,5623 @@
+{
+ "schemaVersion": 1,
+ "id": "english-ch49-poem-the-night-is-darkening-around-me",
+ "title": "Poem: The Night is Darkening Around Me",
+ "subject": "English",
+ "grade": 4,
+ "sourceDir": "output/English/49_Poem-The-Night-is-Darkening-Around-Me",
+ "chapter": "49. Poem: The Night is Darkening Around Me",
+ "topic": "Full Chapter",
+ "description": "Emily Brontë's poem 'The Night is Darkening Round Me' with its figures of speech (repetition, personification, alliteration, imagery), simple and continuous tenses, and autobiography writing.",
+ "tags": [
+  "english",
+  "grade4",
+  "poem",
+  "emily-bronte",
+  "tenses",
+  "simple-tenses",
+  "continuous-tenses",
+  "figures-of-speech",
+  "autobiography"
+ ],
+ "cards": [
+  {
+   "front": "What is the poem about?",
+   "back": "On a dark, cold, stormy night the speaker is held by a 'tyrant spell' and refuses to leave: 'I will not, cannot go.'"
+  },
+  {
+   "front": "The poem's message",
+   "back": "Be determined. Even when things are dark, cold and scary, stay strong and do not give up."
+  },
+  {
+   "front": "Who was Emily Brontë?",
+   "back": "Born 30 July 1818 in Yorkshire; loved the wild moors; wrote poems and the novel Wuthering Heights; died in 1848."
+  },
+  {
+   "front": "Glossary words",
+   "back": "bare boughs = leafless branches · drear = gloomy and sad · tyrant = cruel person with complete power · wastes = large empty lands"
+  },
+  {
+   "front": "Repetition",
+   "back": "Repeating a word or phrase for effect: 'I cannot, cannot go', 'Clouds beyond clouds'."
+  },
+  {
+   "front": "Personification",
+   "back": "Giving human actions or feelings to non-human things: 'The sun smiled', 'a tyrant spell has bound me'."
+  },
+  {
+   "front": "Alliteration",
+   "back": "Same consonant sound at the start of nearby words: 'wild winds', 'bare boughs', 'Peter Piper picked'."
+  },
+  {
+   "front": "Imagery",
+   "back": "Words that help us see, hear, feel, smell or taste: 'giant trees bending, bare boughs weighed with snow'."
+  },
+  {
+   "front": "Simple tenses — rules",
+   "back": "Present: subject + verb (+s/es). Past: subject + past form. Future: subject + will + verb."
+  },
+  {
+   "front": "Continuous tenses — rules",
+   "back": "Present: am/is/are + verb-ing. Past: was/were + verb-ing. Future: will be + verb-ing. They show actions in progress."
+  },
+  {
+   "front": "Time clues for tenses",
+   "back": "every day → simple present · last year → simple past · next year → simple future · now → present continuous"
+  },
+  {
+   "front": "What is an autobiography?",
+   "back": "The story of a person's life written by that person, in the first person (I, me, my, we) and in time order."
+  },
+  {
+   "front": "Parts of an autobiography",
+   "back": "Introduction → early life → challenges → present life → reflection (feelings, lessons, hopes)."
+  },
+  {
+   "front": "Formal or informal?",
+   "back": "Interview: 'Could you please explain why…?' (formal). Chat with a partner: 'What do you feel about…?' (informal)."
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenses: The Basics",
+   "question": "What do tenses help us show in a sentence?",
+   "options": [
+    "when an action happens",
+    "where an action happens",
+    "who does the action",
+    "why an action happens"
+   ],
+   "answer": 0,
+   "explanation": "Tenses show the TIME of an action — now, before or later. They do not tell us the place, the doer or the reason.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenses: The Basics",
+   "question": "How many simple tenses does the chapter teach?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "There are three simple tenses: simple present, simple past and simple future. Six is the total only when the three continuous tenses are added.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q3",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Tenses: The Basics",
+   "question": "Tenses make our sentences clearer by showing when an action happens.",
+   "answer": true,
+   "explanation": "Every action happens at a particular time. Tenses show whether it happens now, happened before or will happen later.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q4",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Tenses: The Basics",
+   "question": "Tenses mainly tell us WHERE an action takes place.",
+   "answer": false,
+   "explanation": "Tenses are about time, not place. They show when an action happens — in the present, the past or the future.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenses: The Basics",
+   "question": "What do continuous tenses show?",
+   "options": [
+    "an action finished a long time ago",
+    "an action that never takes place",
+    "an action in progress at a particular time",
+    "an action done by many people at once"
+   ],
+   "answer": 2,
+   "explanation": "Continuous tenses focus on what is happening, was happening or will be happening — the action is still going on at that time.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q6",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Tenses: The Basics",
+   "question": "Match each simple tense to its rule.",
+   "pairs": [
+    [
+     "Simple present",
+     "Subject + verb (+ -s / -es)"
+    ],
+    [
+     "Simple past",
+     "Subject + past form of the verb"
+    ],
+    [
+     "Simple future",
+     "Subject + will + verb"
+    ]
+   ],
+   "explanation": "Simple present uses the plain verb (with -s/-es for he, she, it), simple past uses the past form, and simple future uses will + verb.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q7",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Tenses: The Basics",
+   "question": "Match each continuous tense to its rule.",
+   "pairs": [
+    [
+     "Present continuous",
+     "Subject + am/is/are + verb-ing"
+    ],
+    [
+     "Past continuous",
+     "Subject + was/were + verb-ing"
+    ],
+    [
+     "Future continuous",
+     "Subject + will be + verb-ing"
+    ]
+   ],
+   "explanation": "All three continuous tenses use verb + -ing. Only the helping verb changes: am/is/are (present), was/were (past), will be (future).",
+   "source": "book:page9"
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Tenses: The Basics",
+   "question": "Which helping verbs are used to form the present continuous tense?",
+   "options": [
+    "was, were",
+    "will, will be",
+    "do, does, did",
+    "am, is, are"
+   ],
+   "answer": 3,
+   "explanation": "Present continuous = subject + am/is/are + verb-ing. 'Was/were' make the past continuous and 'will be' makes the future continuous.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q9",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Tenses: The Basics",
+   "question": "Which of these verbs are in a continuous tense? (Select all that apply.)",
+   "options": [
+    "is falling",
+    "will rise",
+    "was howling",
+    "blows",
+    "will be reading"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "Continuous verbs have a helping verb + an -ing word: is falling, was howling, will be reading. 'Will rise' and 'blows' are simple tenses.",
+   "source": "worksheet-1 B"
+  },
+  {
+   "id": "q10",
+   "type": "order",
+   "difficulty": "simple",
+   "topic": "Tenses: The Basics",
+   "question": "Arrange these time words from the earliest to the latest.",
+   "items": [
+    "Yesterday",
+    "Today",
+    "Tomorrow"
+   ],
+   "explanation": "The book's time line goes Past (yesterday) → Present (today) → Future (tomorrow).",
+   "source": "book:page8"
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Tenses: The Basics",
+   "question": "Which ending is added to the main verb in ALL three continuous tenses?",
+   "options": [
+    "-ing",
+    "-ed",
+    "-est",
+    "-ful"
+   ],
+   "answer": 0,
+   "explanation": "Present, past and future continuous all use verb + -ing (is reading, was reading, will be reading). '-ed' belongs to many simple past verbs.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenses: The Basics",
+   "question": "On the book's time line, which word stands for the FUTURE?",
+   "options": [
+    "Yesterday",
+    "Tomorrow",
+    "Today",
+    "Last year"
+   ],
+   "answer": 1,
+   "explanation": "The time line shows Past = Yesterday, Present = Today and Future = Tomorrow.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q13",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Tenses: The Basics",
+   "question": "How many tenses does the chapter teach altogether (simple and continuous)?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Three simple tenses (present, past, future) + three continuous tenses (present, past, future) = six tenses.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q14",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Tenses: The Basics",
+   "question": "A continuous tense always needs a helping verb such as 'is', 'was' or 'will be' before the -ing verb.",
+   "answer": true,
+   "explanation": "The rules are am/is/are + verb-ing, was/were + verb-ing and will be + verb-ing. An -ing word alone ('Rain falling') is not a complete tense.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q15",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Tenses: The Basics",
+   "question": "The three simple tenses are present, past and continuous.",
+   "answer": false,
+   "explanation": "The three simple tenses are present, past and FUTURE. 'Continuous' is a different family of tenses that show actions in progress.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q16",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "The simple present tense is used for actions that happen ___.",
+   "options": [
+    "only yesterday",
+    "later tomorrow",
+    "once long ago",
+    "now or regularly"
+   ],
+   "answer": 3,
+   "explanation": "The book says the simple present shows actions that happen now or regularly, such as habits and facts.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q17",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Simple Present Tense",
+   "question": "The simple present tense is used for which of these? (Select all that apply.)",
+   "options": [
+    "Daily habits and routines",
+    "Historical events",
+    "Facts and general truths",
+    "Predictions about later",
+    "Things that happen regularly"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "Simple present is for habits, facts and regular actions. Historical events need the simple past and predictions need the simple future.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q18",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "What is the rule for making the simple present tense?",
+   "options": [
+    "Subject + verb",
+    "Subject + will + verb",
+    "Subject + was + verb-ing",
+    "Subject + past form of verb"
+   ],
+   "answer": 0,
+   "explanation": "Simple present = subject + verb (Children love the snow). With he, she and it the verb usually takes -s or -es.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q19",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "With which subjects does the simple present verb usually take -s or -es?",
+   "options": [
+    "I, you and we",
+    "he, she and it",
+    "we and they",
+    "you and they"
+   ],
+   "answer": 1,
+   "explanation": "We say 'I play' and 'they play' but 'he plays', 'she studies' and 'it blows'. The -s/-es goes with he, she and it.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q20",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "Virat Kohli ___ cricket for India and inspires young players.",
+   "options": [
+    "play",
+    "played",
+    "plays",
+    "playing"
+   ],
+   "answer": "plays",
+   "explanation": "'Virat Kohli' is one person (he), so the simple present verb takes -s: plays. It matches the other verb, 'inspires'.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q21",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Simple Present Tense",
+   "question": "Many dolphins ___ in groups called pods. (a fact that is always true)",
+   "options": [
+    "lives",
+    "lived",
+    "will live",
+    "live"
+   ],
+   "answer": "live",
+   "explanation": "A general fact uses the simple present. 'Dolphins' is plural, so the verb has no -s: dolphins live.",
+   "source": "book:page10 B1"
+  },
+  {
+   "id": "q22",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Present Tense",
+   "question": "'Many people use public transport to make travelling convenient.' Why is the simple present used here?",
+   "options": [
+    "It states something that happens regularly",
+    "It describes an event that is finished",
+    "It predicts what may happen later",
+    "It shows an action in progress now"
+   ],
+   "answer": 0,
+   "explanation": "People use public transport again and again, so it is a regular action — exactly what the simple present is for.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q23",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "Which sentence is in the simple present tense?",
+   "options": [
+    "The wind blew across the hills.",
+    "The wind blows across the hills.",
+    "The wind will blow across the hills.",
+    "The wind is blowing across the hills."
+   ],
+   "answer": 1,
+   "explanation": "'Blows' is the plain verb with -s for 'the wind' (it). 'Blew' is past, 'will blow' is future and 'is blowing' is present continuous.",
+   "source": "worksheet-1 B1"
+  },
+  {
+   "id": "q24",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Present Tense",
+   "question": "Which verb form completes this general truth? 'The sun ___ in the east.'",
+   "options": [
+    "rise",
+    "rose",
+    "rises",
+    "rising"
+   ],
+   "answer": 2,
+   "explanation": "General truths use the simple present. 'The sun' is 'it', so the verb takes -s: rises.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q25",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "'Children love the snow' is in the simple present tense.",
+   "answer": true,
+   "explanation": "'Love' is the plain verb with the plural subject 'children'. It tells a general fact, so it is simple present.",
+   "source": "worksheet-1 B2"
+  },
+  {
+   "id": "q26",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Simple Present Tense",
+   "question": "In the simple present, we add -s or -es to the verb when the subject is 'they'.",
+   "answer": false,
+   "explanation": "The -s/-es is added only with he, she and it (she plays). With 'they' the verb stays plain: they play.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q27",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Simple Present Tense",
+   "question": "Which sentence uses the simple present correctly?",
+   "options": [
+    "She watch the stars every night.",
+    "They watches the stars every night.",
+    "He watch the stars every night.",
+    "She watches the stars every night."
+   ],
+   "answer": 3,
+   "explanation": "With he/she/it the verb takes -es (watches). With 'they' the verb must be plain (watch), so the other three are wrong.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q28",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "In 'The wind blows across the hills', which word is the verb?",
+   "options": [
+    "blows",
+    "wind",
+    "across",
+    "hills"
+   ],
+   "answer": 0,
+   "explanation": "The verb is the action word. The wind BLOWS — that is what the wind does.",
+   "source": "worksheet-1 B1"
+  },
+  {
+   "id": "q29",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "In 'Children love the snow', which word is the verb?",
+   "options": [
+    "Children",
+    "love",
+    "the",
+    "snow"
+   ],
+   "answer": 1,
+   "explanation": "'Love' tells what the children do or feel, so it is the verb. 'Children' and 'snow' are nouns.",
+   "source": "worksheet-1 B2"
+  },
+  {
+   "id": "q30",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Present Tense",
+   "question": "Blue says: 'Many sea animals live in coral reefs. Human activities pollute the water.' Name the tense.",
+   "options": [
+    "Simple past",
+    "Simple future",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 2,
+   "explanation": "'Live' and 'pollute' are plain verbs telling facts about the ocean today, so the tense is simple present.",
+   "source": "book:page10 A1"
+  },
+  {
+   "id": "q31",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Simple Present Tense",
+   "question": "Which words are the verbs in 'Many sea animals live in coral reefs. Human activities pollute the water.'?",
+   "options": [
+    "reefs",
+    "live",
+    "activities",
+    "pollute"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "'Live' and 'pollute' are the action words. 'Reefs' and 'activities' are nouns, even though 'activities' sounds like action.",
+   "source": "book:page10 A1"
+  },
+  {
+   "id": "q32",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Simple Present Tense",
+   "question": "Name the tense of the verb: 'Robots teach some lessons in 2050.'",
+   "options": [
+    "Simple past",
+    "Simple future",
+    "Present continuous",
+    "Simple present"
+   ],
+   "answer": 3,
+   "explanation": "Look at the verb, not the year. 'Teach' is the plain verb (subject + base verb), so it is simple present — the reporter states it as a fact.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q33",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Present Tense",
+   "question": "'Maya studies hard every day because she wants to achieve her dreams.' Which words are the simple present verbs?",
+   "options": [
+    "studies and wants",
+    "hard and every",
+    "Maya and she",
+    "dreams and day"
+   ],
+   "answer": 0,
+   "explanation": "'Studies' and 'wants' are verbs with -s/-es because the subjects are 'Maya' and 'she'.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q34",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Simple Present Tense",
+   "question": "'Virat Kohli play cricket for India' is correct because the simple present never changes the verb.",
+   "answer": false,
+   "explanation": "With he, she or it the verb takes -s or -es. The correct sentence is 'Virat Kohli plays cricket for India'.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q35",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Present Tense",
+   "question": "Which words in 'Maya studies hard every day' are the clue that the action is a habit?",
+   "options": [
+    "studies hard",
+    "every day",
+    "Maya studies",
+    "hard every"
+   ],
+   "answer": 1,
+   "explanation": "'Every day' shows the action is repeated regularly — a daily habit, which takes the simple present.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q36",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "The simple past tense is used for actions that ___.",
+   "options": [
+    "are happening now",
+    "will happen later",
+    "happened in the past",
+    "happen every day"
+   ],
+   "answer": 2,
+   "explanation": "Simple past shows actions that are already over, such as completed or historical events.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q37",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "The simple past tense is used for which of these? (Select all that apply.)",
+   "options": [
+    "Historical events",
+    "Daily habits and routines",
+    "Completed events",
+    "Predictions"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Simple past is for completed events, historical events and past experiences. Habits use simple present; predictions use simple future.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q38",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "What is the rule for making the simple past tense?",
+   "options": [
+    "Subject + will + base verb",
+    "Subject + am/is/are + verb-ing",
+    "Subject + verb with -s or -es",
+    "Subject + past form of the verb"
+   ],
+   "answer": 3,
+   "explanation": "Simple past = subject + past form of the verb, e.g. 'Maya studied hard last year.'",
+   "source": "book:page8"
+  },
+  {
+   "id": "q39",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "Nelson Mandela ___ the President of South Africa in 1994.",
+   "options": [
+    "became",
+    "become",
+    "becomes",
+    "will become"
+   ],
+   "answer": "became",
+   "explanation": "1994 is in the past, so we need the past form. The past form of 'become' is 'became'.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q40",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "Choose the correct verb: 'Maya ___ hard last year and won a prize in the school science competition.'",
+   "options": [
+    "studies",
+    "studied",
+    "will study",
+    "is studying"
+   ],
+   "answer": 1,
+   "explanation": "'Last year' is past time and the second verb 'won' is past, so the first verb must also be past: studied.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q41",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Past Tense",
+   "question": "'Queen Elizabeth I ruled England for many years.' Why is the simple past used?",
+   "options": [
+    "It tells about a daily routine",
+    "It tells about a future plan",
+    "It tells about a historical event",
+    "It tells about a general truth"
+   ],
+   "answer": 2,
+   "explanation": "Queen Elizabeth I ruled long ago. The simple past is used for historical events that are finished.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q42",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "Which sentence is in the simple past tense?",
+   "options": [
+    "Students carry heavy backpacks to school.",
+    "Students will carry heavy backpacks.",
+    "Students are carrying heavy backpacks.",
+    "In 2024, students carried heavy backpacks."
+   ],
+   "answer": 3,
+   "explanation": "'Carried' is the past form of 'carry'. The others are simple present, simple future and present continuous.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q43",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Simple Past Tense",
+   "question": "Which of these is an irregular past form (it does NOT end in -ed)?",
+   "options": [
+    "took",
+    "freed",
+    "trapped",
+    "carried"
+   ],
+   "answer": 0,
+   "explanation": "Regular verbs add -ed (freed, trapped, carried). 'Take' is irregular: its past form is 'took'.",
+   "source": "book:page10 A2"
+  },
+  {
+   "id": "q44",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Simple Past Tense",
+   "question": "Match each verb to its simple past form.",
+   "pairs": [
+    [
+     "become",
+     "became"
+    ],
+    [
+     "take",
+     "took"
+    ],
+    [
+     "win",
+     "won"
+    ],
+    [
+     "study",
+     "studied"
+    ],
+    [
+     "carry",
+     "carried"
+    ]
+   ],
+   "explanation": "Became, took and won are irregular past forms. Study and carry change y to i and add -ed: studied, carried.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q45",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "Blue says: 'Last year, a fishing net trapped my friend. A team of rescuers freed it and took it back to the sea.' Name the tense.",
+   "options": [
+    "Past continuous",
+    "Simple past",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 1,
+   "explanation": "'Trapped', 'freed' and 'took' are all past forms and 'last year' is past time, so the tense is simple past.",
+   "source": "book:page10 A2"
+  },
+  {
+   "id": "q46",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Simple Past Tense",
+   "question": "Which words are verbs in 'A fishing net trapped my friend. A team of rescuers freed it and took it back to the sea.'?",
+   "options": [
+    "trapped",
+    "rescuers",
+    "took",
+    "friend"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "'Trapped' and 'took' are action words in the past form. 'Rescuers' and 'friend' are nouns.",
+   "source": "book:page10 A2"
+  },
+  {
+   "id": "q47",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "In 2011, volunteers ___ over 5 tonnes of plastic from a local beach.",
+   "options": [
+    "collect",
+    "will collect",
+    "collected",
+    "are collecting"
+   ],
+   "answer": "collected",
+   "explanation": "2011 is past time, so the verb takes its past form: collect → collected.",
+   "source": "book:page10 B2"
+  },
+  {
+   "id": "q48",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Simple Past Tense",
+   "question": "The simple past tense is formed with 'will' + the base verb.",
+   "answer": false,
+   "explanation": "'Will' + base verb makes the simple FUTURE. The simple past uses the past form of the verb (ruled, became, studied).",
+   "source": "book:page8"
+  },
+  {
+   "id": "q49",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "Which time expression usually signals the simple past?",
+   "options": [
+    "every day",
+    "next week",
+    "right now",
+    "last year"
+   ],
+   "answer": 3,
+   "explanation": "'Last year' points to finished time. 'Every day' suits simple present, 'next week' the future and 'right now' the present continuous.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q50",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Simple Past Tense",
+   "question": "Name the tense: 'It was a difficult time for many marine animals.'",
+   "options": [
+    "Simple past",
+    "Past continuous",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 0,
+   "explanation": "'Was' stands alone here — there is no -ing verb after it — so it is simple past, not past continuous.",
+   "source": "book:page10 A2"
+  },
+  {
+   "id": "q51",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Simple Past Tense",
+   "question": "'Nelson Mandela became the President of South Africa in 1994' tells about a historical event in the simple past.",
+   "answer": true,
+   "explanation": "'Became' is the past form of 'become' and 1994 is in the past, so this historical event is in the simple past.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q52",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Past Tense",
+   "question": "Which sentence about Maya tells about a past experience?",
+   "options": [
+    "Maya studies hard every day.",
+    "Maya studied hard last year.",
+    "Maya will study medicine.",
+    "Maya is studying science now."
+   ],
+   "answer": 1,
+   "explanation": "'Studied' with 'last year' shows something already over. The others are a habit, a plan and an action in progress.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q53",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Simple Past Tense",
+   "question": "All simple past verbs end in -ed.",
+   "answer": false,
+   "explanation": "Many do (ruled, studied), but irregular verbs change differently: become → became, take → took, win → won.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q54",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "The simple future tense is used for actions that ___.",
+   "options": [
+    "happened before",
+    "are happening now",
+    "will happen later",
+    "happen every day"
+   ],
+   "answer": 2,
+   "explanation": "Simple future shows actions that have not happened yet — they will happen later.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q55",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "The simple future tense is used for which of these? (Select all that apply.)",
+   "options": [
+    "Completed events",
+    "Plans",
+    "General truths",
+    "Predictions"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Simple future is for plans, predictions and events that may happen later. Completed events are past; general truths are simple present.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q56",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "What is the rule for making the simple future tense?",
+   "options": [
+    "Subject + was + verb-ing",
+    "Subject + verb + -ed",
+    "Subject + is + verb-ing",
+    "Subject + will + verb"
+   ],
+   "answer": 3,
+   "explanation": "Simple future = subject + will + verb, e.g. 'The sun will rise tomorrow.'",
+   "source": "book:page8"
+  },
+  {
+   "id": "q57",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "Maya ___ medicine in the future so that she can help people.",
+   "options": [
+    "will study",
+    "studied",
+    "studies",
+    "was studying"
+   ],
+   "answer": "will study",
+   "explanation": "'In the future' tells us the action comes later, so we use will + verb: will study.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q58",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "Choose the correct verb: 'Schools ___ flying desks by 2050.'",
+   "options": [
+    "used",
+    "will use",
+    "were using",
+    "was using"
+   ],
+   "answer": 1,
+   "explanation": "2050 is in the future, so the reporter predicts with will + base verb: will use.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q59",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "Name the tense: 'The sun will rise tomorrow.'",
+   "options": [
+    "Future continuous",
+    "Simple present",
+    "Simple future",
+    "Present continuous"
+   ],
+   "answer": 2,
+   "explanation": "'Will rise' is will + base verb, and 'tomorrow' is future time. This is the simple future.",
+   "source": "worksheet-1 B3"
+  },
+  {
+   "id": "q60",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "In 'The sun will rise tomorrow', which words make up the verb?",
+   "options": [
+    "The sun",
+    "rise tomorrow",
+    "sun will",
+    "will rise"
+   ],
+   "answer": 3,
+   "explanation": "The complete verb is 'will rise' — the helping verb 'will' plus the main verb 'rise'.",
+   "source": "worksheet-1 B3"
+  },
+  {
+   "id": "q61",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "Blue says: 'More people will choose reusable products. Governments will take stronger action.' Name the tense.",
+   "options": [
+    "Simple future",
+    "Future continuous",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 0,
+   "explanation": "'Will choose' and 'will take' are will + base verb. Blue is predicting what will happen later.",
+   "source": "book:page10 A3"
+  },
+  {
+   "id": "q62",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Simple Future Tense",
+   "question": "Next year our city ___ new rules to reduce plastic waste.",
+   "options": [
+    "introduced",
+    "will introduce",
+    "introducing",
+    "was introducing"
+   ],
+   "answer": "will introduce",
+   "explanation": "'Next year' is future time, so we need will + verb: will introduce.",
+   "source": "book:page10 B3"
+  },
+  {
+   "id": "q63",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Future Tense",
+   "question": "'Catherine, The Princess of Wales, will become the next Queen of England.' What is this simple future sentence doing?",
+   "options": [
+    "describing a completed event",
+    "stating a daily routine",
+    "making a prediction about later",
+    "showing an action in progress"
+   ],
+   "answer": 2,
+   "explanation": "The event has not happened yet. 'Will become' predicts something expected in the future.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q64",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "'Greta Thunberg will continue to speak up for a cleaner and healthier planet' is in the simple future tense.",
+   "answer": true,
+   "explanation": "'Will continue' is will + base verb, the rule for the simple future.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q65",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Simple Future Tense",
+   "question": "In the simple future, the verb after 'will' takes -s when the subject is 'she' (She will reads).",
+   "answer": false,
+   "explanation": "After 'will' the verb is always in its base form for every subject: she will read, they will read.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q66",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Simple Future Tense",
+   "question": "Which sentence is in the simple future tense?",
+   "options": [
+    "The ocean will be getting cleaner.",
+    "The ocean was cleaner and safer.",
+    "The ocean is getting cleaner now.",
+    "The ocean will be cleaner and safer."
+   ],
+   "answer": 3,
+   "explanation": "'Will be' followed by describing words (cleaner, safer) is simple future. 'Will be getting' has an -ing verb, so it is future continuous.",
+   "source": "book:page10 A3"
+  },
+  {
+   "id": "q67",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Simple Future Tense",
+   "question": "Which time expression usually signals the simple future?",
+   "options": [
+    "next year",
+    "last night",
+    "every day",
+    "in 1994"
+   ],
+   "answer": 0,
+   "explanation": "'Next year' has not come yet, so it goes with the future. 'Last night' and 'in 1994' are past; 'every day' is a habit.",
+   "source": "book:page10 B3"
+  },
+  {
+   "id": "q68",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Simple Future Tense",
+   "question": "Which sentence is a PLAN in the simple future?",
+   "options": [
+    "Maya studied hard for a prize last year.",
+    "Maya will study medicine in the future.",
+    "Maya studies hard every single day.",
+    "Maya is studying for her test today."
+   ],
+   "answer": 1,
+   "explanation": "'Will study' shows what Maya plans to do later. The other sentences are past, a present habit and an action happening now.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q69",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Simple Future Tense",
+   "question": "'The ocean will be cleaner and safer for future generations' is future continuous because it has 'will be'.",
+   "answer": false,
+   "explanation": "Future continuous needs will be + a verb ending in -ing. Here 'will be' is followed by adjectives, so it is simple future.",
+   "source": "book:page10 A3"
+  },
+  {
+   "id": "q70",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Present Continuous Tense",
+   "question": "The present continuous tense shows actions that are ___.",
+   "options": [
+    "finished yesterday",
+    "planned for later",
+    "happening now",
+    "repeated daily"
+   ],
+   "answer": 2,
+   "explanation": "Present continuous is for actions going on now or around the present time, e.g. 'Rain is falling on the roof now.'",
+   "source": "book:page9"
+  },
+  {
+   "id": "q71",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Present Continuous Tense",
+   "question": "What is the rule for the present continuous tense?",
+   "options": [
+    "Subject + was/were + verb + -ing",
+    "Subject + will be + verb + -ing",
+    "Subject + will + base verb",
+    "Subject + am/is/are + verb + -ing"
+   ],
+   "answer": 3,
+   "explanation": "Present continuous uses the present helping verbs am, is or are, followed by the -ing form of the verb.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q72",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Present Continuous Tense",
+   "question": "The present continuous tense is used for which of these? (Select all that apply.)",
+   "options": [
+    "Historical events",
+    "Actions happening around the present time",
+    "Facts and general truths",
+    "Temporary situations"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "The book lists two uses: actions happening around the present time and temporary situations. History is simple past; facts are simple present.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q73",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Present Continuous Tense",
+   "question": "The chefs ___ preparing a special menu for the food festival.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "was"
+   ],
+   "answer": "are",
+   "explanation": "'The chefs' is plural, so the present continuous helping verb is 'are': The chefs are preparing.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q74",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Present Continuous Tense",
+   "question": "Choose the correct helping verb: 'I ___ reading a mystery novel at the moment.'",
+   "options": [
+    "is",
+    "am",
+    "are",
+    "be"
+   ],
+   "answer": 1,
+   "explanation": "With 'I' the present continuous uses 'am': I am reading.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q75",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Present Continuous Tense",
+   "question": "Choose the correct helping verb: 'My sister ___ attending an online course this month.'",
+   "options": [
+    "am",
+    "are",
+    "is",
+    "were"
+   ],
+   "answer": 2,
+   "explanation": "'My sister' is one person (she), so we use 'is': My sister is attending.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q76",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Present Continuous Tense",
+   "question": "Name the tense: 'Rain is falling on the roof now.'",
+   "options": [
+    "Simple present",
+    "Past continuous",
+    "Future continuous",
+    "Present continuous"
+   ],
+   "answer": 3,
+   "explanation": "'Is falling' = is + verb-ing, and 'now' shows the action is in progress at present. This is the present continuous.",
+   "source": "worksheet-1 B4"
+  },
+  {
+   "id": "q77",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Present Continuous Tense",
+   "question": "In 'Rain is falling on the roof now', which words form the verb?",
+   "options": [
+    "is falling",
+    "Rain is",
+    "falling on",
+    "roof now"
+   ],
+   "answer": 0,
+   "explanation": "The full verb is the helping verb 'is' plus the -ing verb 'falling'.",
+   "source": "worksheet-1 B4"
+  },
+  {
+   "id": "q78",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Present Continuous Tense",
+   "question": "Which word in 'Rain is falling on the roof now' is a time clue for the present continuous?",
+   "options": [
+    "roof",
+    "now",
+    "Rain",
+    "on"
+   ],
+   "answer": 1,
+   "explanation": "'Now' tells us the action is happening at this very moment, which matches the present continuous.",
+   "source": "worksheet-1 B4"
+  },
+  {
+   "id": "q79",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Present Continuous Tense",
+   "question": "Name the tense: 'The teacher is explaining today's lesson using a hologram.'",
+   "options": [
+    "Simple present",
+    "Past continuous",
+    "Present continuous",
+    "Future continuous"
+   ],
+   "answer": 2,
+   "explanation": "'Is explaining' = is + verb-ing. The action is going on right now, so it is present continuous.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q80",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Present Continuous Tense",
+   "question": "Name the tense of the poem's first line: 'The night is darkening round me.'",
+   "options": [
+    "Simple present",
+    "Past continuous",
+    "Future continuous",
+    "Present continuous"
+   ],
+   "answer": 3,
+   "explanation": "'Is darkening' = is + verb-ing. The night is getting darker as the speaker watches — an action in progress now.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q81",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Present Continuous Tense",
+   "question": "Which line from the poem is in the present continuous tense?",
+   "options": [
+    "The giant trees are bending",
+    "The wild winds coldly blow",
+    "I will not, cannot go",
+    "But nothing drear can move me"
+   ],
+   "answer": 0,
+   "explanation": "'Are bending' = are + verb-ing. 'Blow' is simple present, and the other lines have no -ing verb.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q82",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Present Continuous Tense",
+   "question": "Name the tense of the underlined verb: 'Even after the Games have ended, people ARE SHARING stories and photographs.'",
+   "options": [
+    "Simple present",
+    "Present continuous",
+    "Past continuous",
+    "Future continuous"
+   ],
+   "answer": 1,
+   "explanation": "'Are sharing' = are + verb-ing. People are doing it around the present time, so it is present continuous.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q83",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Present Continuous Tense",
+   "question": "'My sister is attending an online course this month' describes a temporary situation, so it uses the present continuous.",
+   "answer": true,
+   "explanation": "The course is going on only 'this month'. Temporary situations around the present time take the present continuous.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q84",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Present Continuous Tense",
+   "question": "'The storm is fast descending' is in the simple present tense.",
+   "answer": false,
+   "explanation": "The verb is 'is descending' (is + verb-ing) with the word 'fast' in between, so the line is present continuous.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q85",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Present Continuous Tense",
+   "question": "In 'The storm is fast descending', which words make the present continuous verb?",
+   "options": [
+    "fast descending",
+    "storm is",
+    "is descending",
+    "is fast"
+   ],
+   "answer": 2,
+   "explanation": "'Is' is the helping verb and 'descending' is the -ing verb. 'Fast' only tells how quickly the storm comes down.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q86",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Present Continuous Tense",
+   "question": "'The chefs is preparing a special menu' is correct because the chefs work as one group.",
+   "answer": false,
+   "explanation": "'Chefs' is a plural subject, so the helping verb must be 'are': The chefs are preparing a special menu.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q87",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Past Continuous Tense",
+   "question": "What does the past continuous tense show?",
+   "options": [
+    "an action that happens every day",
+    "an action that will begin later",
+    "an action completed in a moment",
+    "an action in progress at a past time"
+   ],
+   "answer": 3,
+   "explanation": "Past continuous shows an action that was going on at a particular time in the past, e.g. 'The wind was howling all night.'",
+   "source": "book:page9"
+  },
+  {
+   "id": "q88",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Past Continuous Tense",
+   "question": "What is the rule for the past continuous tense?",
+   "options": [
+    "Subject + was/were + verb + -ing",
+    "Subject + am/is/are + verb + -ing",
+    "Subject + will be + verb + -ing",
+    "Subject + past form of the verb"
+   ],
+   "answer": 0,
+   "explanation": "Past continuous uses the past helping verbs was or were, followed by the -ing form of the verb.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q89",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Past Continuous Tense",
+   "question": "The wind ___ howling all night.",
+   "options": [
+    "were",
+    "was",
+    "am",
+    "are"
+   ],
+   "answer": "was",
+   "explanation": "'The wind' is singular, and the action went on in the past (all night), so we use 'was': The wind was howling.",
+   "source": "worksheet-1 B5"
+  },
+  {
+   "id": "q90",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Past Continuous Tense",
+   "question": "Choose the correct helping verb: 'Visitors ___ learning about nomadic traditions while cultural events were taking place.'",
+   "options": [
+    "was",
+    "been",
+    "were",
+    "is"
+   ],
+   "answer": 2,
+   "explanation": "'Visitors' is plural and the sentence is about the past, so the helping verb is 'were': Visitors were learning.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q91",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Past Continuous Tense",
+   "question": "Name the tense: 'The wind was howling all night.'",
+   "options": [
+    "Simple past",
+    "Present continuous",
+    "Future continuous",
+    "Past continuous"
+   ],
+   "answer": 3,
+   "explanation": "'Was howling' = was + verb-ing. The howling went on for a period of time in the past.",
+   "source": "worksheet-1 B5"
+  },
+  {
+   "id": "q92",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Past Continuous Tense",
+   "question": "Name the tense: 'I was solving problems on a pencil and paper.'",
+   "options": [
+    "Past continuous",
+    "Simple past",
+    "Present continuous",
+    "Future continuous"
+   ],
+   "answer": 0,
+   "explanation": "'Was solving' = was + verb-ing, an action in progress in the past.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q93",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Past Continuous Tense",
+   "question": "'I was reading a mystery novel last night when the lights went out.' Which action was already in progress?",
+   "options": [
+    "the lights going out",
+    "reading the novel",
+    "switching on a lamp",
+    "buying the novel"
+   ],
+   "answer": 1,
+   "explanation": "'Was reading' is past continuous — the reading was going on. 'Went out' (simple past) is the event that interrupted it.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q94",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Past Continuous Tense",
+   "question": "'She was practising the piano when her friend visited.' Which part is in the past continuous?",
+   "options": [
+    "her friend visited",
+    "the piano when",
+    "was practising",
+    "friend visited"
+   ],
+   "answer": 2,
+   "explanation": "'Was practising' = was + verb-ing. 'Visited' is simple past — the shorter event that happened during the practice.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q95",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Past Continuous Tense",
+   "question": "In 'It was raining in London when the coronation ceremony happened in 1953', which tense is the verb 'happened'?",
+   "options": [
+    "Past continuous",
+    "Simple present",
+    "Present continuous",
+    "Simple past"
+   ],
+   "answer": 3,
+   "explanation": "'Happened' is a past form with no helping verb or -ing, so it is simple past. Only 'was raining' is past continuous.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q96",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Past Continuous Tense",
+   "question": "In 'It was raining in London when the coronation ceremony happened in 1953', which tense is 'was raining'?",
+   "options": [
+    "Past continuous",
+    "Simple past",
+    "Present continuous",
+    "Future continuous"
+   ],
+   "answer": 0,
+   "explanation": "'Was raining' = was + verb-ing. The rain was already falling when the ceremony took place.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q97",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Past Continuous Tense",
+   "question": "The past continuous can show an action that was in progress when another event happened.",
+   "answer": true,
+   "explanation": "Example: 'She was practising the piano when her friend visited.' The practice was in progress when the visit happened.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q98",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Past Continuous Tense",
+   "question": "'They was playing in the snow' is a correct past continuous sentence.",
+   "answer": false,
+   "explanation": "With plural subjects (we, you, they) the helping verb is 'were': They were playing in the snow.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q99",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Past Continuous Tense",
+   "question": "Which sentences are in the past continuous? (Select all that apply.)",
+   "options": [
+    "The wind was howling all night.",
+    "It was a difficult time.",
+    "Visitors were learning about traditions.",
+    "A fishing net trapped my friend."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Past continuous needs was/were + verb-ing: was howling, were learning. 'Was' alone and 'trapped' are simple past.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q100",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Past Continuous Tense",
+   "question": "Which helping verbs are used to form the past continuous tense?",
+   "options": [
+    "am, is, are",
+    "was, were",
+    "will be",
+    "do, did"
+   ],
+   "answer": 1,
+   "explanation": "Past continuous = was/were + verb-ing. Use 'was' with I/he/she/it and 'were' with we/you/they.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q101",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Past Continuous Tense",
+   "question": "Which sentence shows one action in progress when another event happened?",
+   "options": [
+    "I read a book and then went to bed.",
+    "I will read after the lights go out.",
+    "I was reading when the lights went out.",
+    "I am reading because the lights are on."
+   ],
+   "answer": 2,
+   "explanation": "'Was reading' (past continuous) was going on when 'went out' (simple past) happened.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q102",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Future Continuous Tense",
+   "question": "What does the future continuous tense show?",
+   "options": [
+    "an action completed in the past",
+    "an action repeated every day",
+    "an action happening right now",
+    "an action in progress at a future time"
+   ],
+   "answer": 3,
+   "explanation": "Future continuous shows an action that will be going on at a particular time in the future.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q103",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Future Continuous Tense",
+   "question": "What is the rule for the future continuous tense?",
+   "options": [
+    "Subject + will be + verb + -ing",
+    "Subject + will + base verb",
+    "Subject + was/were + verb + -ing",
+    "Subject + am/is/are + verb + -ing"
+   ],
+   "answer": 0,
+   "explanation": "Future continuous = will be + verb-ing, e.g. 'She will be reading a book tomorrow evening.'",
+   "source": "book:page9"
+  },
+  {
+   "id": "q104",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Future Continuous Tense",
+   "question": "At this time next year, I ___ be travelling to Japan with my family.",
+   "options": [
+    "was",
+    "will",
+    "am",
+    "were"
+   ],
+   "answer": "will",
+   "explanation": "'Next year' is future time. Future continuous = will be + verb-ing, so the missing word is 'will'.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q105",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Future Continuous Tense",
+   "question": "Choose the correct words: 'This time next week, we ___ watching the cricket match at the stadium.'",
+   "options": [
+    "has been",
+    "was",
+    "will be",
+    "were"
+   ],
+   "answer": 2,
+   "explanation": "'This time next week' is in the future, so we need will be + verb-ing: we will be watching.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q106",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Future Continuous Tense",
+   "question": "Name the tense: 'She will be reading a book tomorrow evening.'",
+   "options": [
+    "Simple future",
+    "Present continuous",
+    "Past continuous",
+    "Future continuous"
+   ],
+   "answer": 3,
+   "explanation": "'Will be reading' = will be + verb-ing. The reading will be in progress at a future time (tomorrow evening).",
+   "source": "worksheet-1 B6"
+  },
+  {
+   "id": "q107",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Future Continuous Tense",
+   "question": "In 'She will be reading a book tomorrow evening', which words form the verb?",
+   "options": [
+    "will be reading",
+    "She will be",
+    "reading a book",
+    "tomorrow evening"
+   ],
+   "answer": 0,
+   "explanation": "The full verb has three words: the helping verbs 'will be' and the -ing verb 'reading'.",
+   "source": "worksheet-1 B6"
+  },
+  {
+   "id": "q108",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Future Continuous Tense",
+   "question": "Name the tense: 'Robots will be serving meals to students.'",
+   "options": [
+    "Simple future",
+    "Future continuous",
+    "Present continuous",
+    "Past continuous"
+   ],
+   "answer": 1,
+   "explanation": "'Will be serving' = will be + verb-ing, an action that will be in progress in the future.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q109",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Future Continuous Tense",
+   "question": "Name the tense: 'At a future edition of the Games, athletes will be competing in traditional sports.'",
+   "options": [
+    "Simple future",
+    "Present continuous",
+    "Future continuous",
+    "Past continuous"
+   ],
+   "answer": 2,
+   "explanation": "'Will be competing' = will be + verb-ing. The competing will be going on at that future time.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q110",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Future Continuous Tense",
+   "question": "Which sentence is in the future continuous tense?",
+   "options": [
+    "Visitors will discover new cultures.",
+    "Visitors were discovering new cultures.",
+    "Visitors are discovering new cultures.",
+    "Visitors will be discovering new cultures."
+   ],
+   "answer": 3,
+   "explanation": "Future continuous needs BOTH 'will be' and an -ing verb. 'Will discover' is simple future.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q111",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Future Continuous Tense",
+   "question": "The future continuous uses 'will be' followed by a verb ending in -ing.",
+   "answer": true,
+   "explanation": "The rule is subject + will be + verb-ing, as in 'Robots will be serving meals.'",
+   "source": "book:page9"
+  },
+  {
+   "id": "q112",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Future Continuous Tense",
+   "question": "'I will be reading a mystery novel during the holiday next week' is in the simple future tense.",
+   "answer": false,
+   "explanation": "It has will be + reading (verb-ing), so it is future continuous. Simple future would be 'I will read'.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q113",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Future Continuous Tense",
+   "question": "'I will be reading a mystery novel during the holiday next week.' What does the future continuous show here?",
+   "options": [
+    "an action in progress during a future period",
+    "an action completed before the holiday began",
+    "an action that is a habit every single day",
+    "an action going on at the moment of speaking"
+   ],
+   "answer": 0,
+   "explanation": "The reading will be going on during a future period — the holiday next week.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q114",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Future Continuous Tense",
+   "question": "Which sentences are in the future continuous? (Select all that apply.)",
+   "options": [
+    "We will be watching the match.",
+    "Schools will use flying desks.",
+    "Robots will be serving meals.",
+    "The sun will rise tomorrow."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "'Will be watching' and 'will be serving' have will be + verb-ing. 'Will use' and 'will rise' are simple future.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q115",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Future Continuous Tense",
+   "question": "Which time phrase best completes this future continuous sentence? '___, I will be travelling to Japan.'",
+   "options": [
+    "At this time last year",
+    "At this time next year",
+    "Every single year",
+    "A long time ago"
+   ],
+   "answer": 1,
+   "explanation": "Future continuous needs a future time. 'At this time next year' names the future moment when the travelling will be in progress.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q116",
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Match each worksheet sentence to its tense.",
+   "pairs": [
+    [
+     "The wind blows across the hills.",
+     "Simple present"
+    ],
+    [
+     "The sun will rise tomorrow.",
+     "Simple future"
+    ],
+    [
+     "Rain is falling on the roof now.",
+     "Present continuous"
+    ],
+    [
+     "The wind was howling all night.",
+     "Past continuous"
+    ],
+    [
+     "She will be reading a book.",
+     "Future continuous"
+    ]
+   ],
+   "explanation": "Blows = plain verb; will rise = will + verb; is falling = is + -ing; was howling = was + -ing; will be reading = will be + -ing.",
+   "source": "worksheet-1 B"
+  },
+  {
+   "id": "q117",
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Match each short form from the article's key to the tense it stands for.",
+   "pairs": [
+    [
+     "SP",
+     "Simple Present"
+    ],
+    [
+     "SPa.",
+     "Simple Past"
+    ],
+    [
+     "SF",
+     "Simple Future"
+    ],
+    [
+     "PC",
+     "Present Continuous"
+    ],
+    [
+     "Pa.C",
+     "Past Continuous"
+    ]
+   ],
+   "explanation": "The key uses S for Simple, C for Continuous, P for Present, Pa. for Past and F for Future (FC = Future Continuous).",
+   "source": "book:page11"
+  },
+  {
+   "id": "q118",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "Match each verb from the World Nomad Games article to its tense.",
+   "pairs": [
+    [
+     "took place",
+     "Simple past"
+    ],
+    [
+     "were competing",
+     "Past continuous"
+    ],
+    [
+     "are sharing",
+     "Present continuous"
+    ],
+    [
+     "will be discovering",
+     "Future continuous"
+    ],
+    [
+     "will continue",
+     "Simple future"
+    ]
+   ],
+   "explanation": "Took = past form; were + -ing = past continuous; are + -ing = present continuous; will be + -ing = future continuous; will + verb = simple future.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q119",
+   "type": "order",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Arrange these sentences from PAST to PRESENT to FUTURE.",
+   "items": [
+    "Maya studied hard last year.",
+    "Maya studies hard every day.",
+    "Maya will study medicine in the future."
+   ],
+   "explanation": "Studied (simple past) → studies (simple present) → will study (simple future).",
+   "source": "book:page8"
+  },
+  {
+   "id": "q120",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "Arrange these continuous-tense sentences from PAST to PRESENT to FUTURE.",
+   "items": [
+    "I was reading a novel last night.",
+    "I am reading a novel at the moment.",
+    "I will be reading a novel next week."
+   ],
+   "explanation": "Was reading (past continuous) → am reading (present continuous) → will be reading (future continuous).",
+   "source": "book:page9"
+  },
+  {
+   "id": "q121",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "Name the tense: 'The Games bring people together through traditional sports.'",
+   "options": [
+    "Simple past",
+    "Simple future",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 2,
+   "explanation": "'Bring' is the plain verb. The sentence states what the Games generally do, so it is simple present.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q122",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Name the tense: 'Cultural events were taking place across the region.'",
+   "options": [
+    "Simple past",
+    "Present continuous",
+    "Future continuous",
+    "Past continuous"
+   ],
+   "answer": 3,
+   "explanation": "'Were taking' = were + verb-ing, an action in progress in the past.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q123",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Name the tense: 'The Games will continue to provide opportunities for people to learn.'",
+   "options": [
+    "Simple future",
+    "Future continuous",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 0,
+   "explanation": "'Will continue' = will + base verb, so it is simple future.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q124",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Name the tense: 'The programme also included traditional intellectual games.'",
+   "options": [
+    "Past continuous",
+    "Simple past",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 1,
+   "explanation": "'Included' is the past form of 'include' (verb + -ed) with no helping verb, so it is simple past.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q125",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "Name the tense: 'The World Nomad Games took place in Kyrgyzstan from 31 August to 6 September 2026.'",
+   "options": [
+    "Past continuous",
+    "Simple present",
+    "Simple past",
+    "Present continuous"
+   ],
+   "answer": 2,
+   "explanation": "'Took' is the irregular past form of 'take'. The event is finished, so it is simple past.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q126",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "How many of the six tenses does the World Nomad Games article contain?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "The book says the article contains all the simple tenses and all the continuous tenses — three + three = six.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q127",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Identifying Tenses",
+   "question": "Which sentence shows an action in progress, not a finished one?",
+   "options": [
+    "Athletes were competing in horse racing.",
+    "Athletes competed in horse racing.",
+    "The Games took place in Kyrgyzstan.",
+    "The ceremony started in Bishkek city."
+   ],
+   "answer": 0,
+   "explanation": "'Were competing' (past continuous) shows the action going on. 'Competed', 'took' and 'started' are simple past — finished actions.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q128",
+   "type": "multiple",
+   "difficulty": "tricky",
+   "topic": "Identifying Tenses",
+   "question": "Which sentences are in a SIMPLE tense, not a continuous one? (Select all that apply.)",
+   "options": [
+    "Children love the snow.",
+    "Rain is falling on the roof now.",
+    "The wind was howling all night.",
+    "The sun will rise tomorrow.",
+    "She will be reading a book."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "'Love' (simple present) and 'will rise' (simple future) have no -ing verb. The other three use a helping verb + verb-ing.",
+   "source": "worksheet-1 B"
+  },
+  {
+   "id": "q129",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "Which verbs from the Nomad Games article are in the PAST continuous? (Select all that apply.)",
+   "options": [
+    "were competing",
+    "are sharing",
+    "were learning",
+    "will be competing"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Past continuous = was/were + verb-ing. 'Are sharing' is present continuous and 'will be competing' is future continuous.",
+   "source": "book:page11"
+  },
+  {
+   "id": "q130",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "'The wind blows across the hills.' Which sentence changes it to the past continuous?",
+   "options": [
+    "The wind blew across the hills.",
+    "The wind was blowing across the hills.",
+    "The wind is blowing across the hills.",
+    "The wind will be blowing across the hills."
+   ],
+   "answer": 1,
+   "explanation": "Past continuous = was + verb-ing: was blowing. 'Blew' is simple past.",
+   "source": "worksheet-1 B1"
+  },
+  {
+   "id": "q131",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "'The wind blows across the hills.' Which sentence changes it to the simple future?",
+   "options": [
+    "The wind will be blowing across the hills.",
+    "The wind blew across the hills.",
+    "The wind will blow across the hills.",
+    "The wind is blowing across the hills."
+   ],
+   "answer": 2,
+   "explanation": "Simple future = will + base verb: will blow. 'Will be blowing' is future continuous.",
+   "source": "worksheet-1 B1"
+  },
+  {
+   "id": "q132",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Identifying Tenses",
+   "question": "'Rain is falling on the roof now.' Which sentence is the future continuous form of this idea?",
+   "options": [
+    "Rain will fall heavily tomorrow night.",
+    "Rain was falling on the roof last night.",
+    "Rain falls on the roof every night.",
+    "Rain will be falling tomorrow night."
+   ],
+   "answer": 3,
+   "explanation": "Future continuous = will be + verb-ing: will be falling. 'Will fall' is only simple future.",
+   "source": "worksheet-1 B4"
+  },
+  {
+   "id": "q133",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Which tense is formed with 'was' or 'were' + a verb ending in -ing?",
+   "options": [
+    "Past continuous",
+    "Simple past",
+    "Present continuous",
+    "Future continuous"
+   ],
+   "answer": 0,
+   "explanation": "Was/were are past helping verbs; with verb-ing they make the past continuous (was howling, were competing).",
+   "source": "book:page9"
+  },
+  {
+   "id": "q134",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Which tense is formed with 'will' + the base verb?",
+   "options": [
+    "Future continuous",
+    "Simple future",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 1,
+   "explanation": "Will + base verb (will rise, will use) is the simple future.",
+   "source": "book:page8"
+  },
+  {
+   "id": "q135",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Identifying Tenses",
+   "question": "Which tense is formed with 'am', 'is' or 'are' + a verb ending in -ing?",
+   "options": [
+    "Simple present",
+    "Past continuous",
+    "Present continuous",
+    "Future continuous"
+   ],
+   "answer": 2,
+   "explanation": "Am/is/are are present helping verbs; with verb-ing they make the present continuous (is falling, are sharing).",
+   "source": "book:page9"
+  },
+  {
+   "id": "q136",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "Kamala Devi writes: 'I wake up early every morning and buy vegetables from the wholesale market.' Name the tense.",
+   "options": [
+    "Simple past",
+    "Simple future",
+    "Present continuous",
+    "Simple present"
+   ],
+   "answer": 3,
+   "explanation": "'Wake' and 'buy' are plain verbs and 'every morning' shows a daily routine, so it is simple present.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q137",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Identifying Tenses",
+   "question": "Kamala Devi writes: 'I grew up in a loving family with my parents and two brothers.' Name the tense.",
+   "options": [
+    "Simple past",
+    "Past continuous",
+    "Simple present",
+    "Present continuous"
+   ],
+   "answer": 0,
+   "explanation": "'Grew' is the irregular past form of 'grow'. She is telling about her childhood, a past experience.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q138",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Identifying Tenses",
+   "question": "Name the tense of this line from the poem: 'The wild winds coldly blow.'",
+   "options": [
+    "Simple past",
+    "Simple present",
+    "Simple future",
+    "Present continuous"
+   ],
+   "answer": 1,
+   "explanation": "'Blow' is the plain verb with the plural subject 'winds' — simple present. There is no helping verb or -ing.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q139",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Identifying Tenses",
+   "question": "In the poem's last line, 'I will not, cannot go', the words 'will not go' point to which time?",
+   "options": [
+    "the past",
+    "long ago",
+    "the future",
+    "yesterday"
+   ],
+   "answer": 2,
+   "explanation": "'Will' + verb is the simple future. 'Will not go' means she refuses to leave now or later.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q140",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "From a young age, David Attenborough ___ a deep interest in animals and the natural world.",
+   "options": [
+    "develop",
+    "will develop",
+    "is developing",
+    "developed"
+   ],
+   "answer": "developed",
+   "explanation": "'From a young age' refers to his childhood, which is past time. The book's sentence wrongly has 'develop'; it should be 'developed'.",
+   "source": "book:page10 C1"
+  },
+  {
+   "id": "q141",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "Why must 'develop' change to 'developed' in 'From a young age, David Attenborough develop a deep interest in animals'?",
+   "options": [
+    "'From a young age' points to past time",
+    "'From a young age' points to future time",
+    "The subject is plural, so add -ed",
+    "The sentence states a daily routine"
+   ],
+   "answer": 0,
+   "explanation": "His interest began in childhood — a past experience — so the simple past 'developed' is needed.",
+   "source": "book:page10 C1"
+  },
+  {
+   "id": "q142",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Correcting Tense Errors",
+   "question": "'Scientists study the melting of glaciers to understand how a warming climate affects our planet.' What should be done with this sentence?",
+   "options": [
+    "Change 'study' to 'studied' for the past",
+    "Keep it; a general fact uses simple present",
+    "Change 'study' to 'will study' for later",
+    "Change 'affects' to 'was affecting' here"
+   ],
+   "answer": 1,
+   "explanation": "Not every sentence in the exercise is wrong. This one states what scientists regularly do, so the simple present is already correct.",
+   "source": "book:page10 C2"
+  },
+  {
+   "id": "q143",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Correcting Tense Errors",
+   "question": "'The island banned single-use plastics next year to reduce waste entering the ocean.' Which verb form is correct?",
+   "options": [
+    "was banning",
+    "banned",
+    "will ban",
+    "were banning"
+   ],
+   "answer": 2,
+   "explanation": "'Next year' is future time, so the verb must be simple future: The island will ban single-use plastics next year.",
+   "source": "book:page10 C3"
+  },
+  {
+   "id": "q144",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "Which words prove that 'banned' is the wrong tense in 'The island banned single-use plastics next year'?",
+   "options": [
+    "The island",
+    "single-use",
+    "plastics",
+    "next year"
+   ],
+   "answer": 3,
+   "explanation": "A past verb cannot go with a future time. 'Next year' tells us the action has not happened yet.",
+   "source": "book:page10 C3"
+  },
+  {
+   "id": "q145",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "The World Nomad Games are over. Correct the verb: 'During the Games, athletes are competing in traditional sports.'",
+   "options": [
+    "were competing",
+    "will be competing",
+    "are competing",
+    "will compete"
+   ],
+   "answer": 0,
+   "explanation": "The Games took place in the past, so the action in progress then needs the past continuous: athletes were competing.",
+   "source": "book:page11 C1"
+  },
+  {
+   "id": "q146",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "Correct the verb: 'At this time during the next edition of the Games, athletes were competing in traditional sports.'",
+   "options": [
+    "had been competing",
+    "will be competing",
+    "were competing",
+    "was competing"
+   ],
+   "answer": 1,
+   "explanation": "'The next edition' is in the future, so the action in progress needs the future continuous: will be competing.",
+   "source": "book:page11 C2"
+  },
+  {
+   "id": "q147",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Correcting Tense Errors",
+   "question": "Correct the verb: 'Today, people were sharing stories and photographs from the Games.'",
+   "options": [
+    "was sharing",
+    "will be sharing",
+    "are sharing",
+    "shared"
+   ],
+   "answer": 2,
+   "explanation": "'Today' is present time, so the action in progress takes the present continuous: people are sharing.",
+   "source": "book:page11 C3"
+  },
+  {
+   "id": "q148",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "The event is over. Correct the verb: 'The VI World Nomad Games take place in Kyrgyzstan from 31 August to 6 September 2026.'",
+   "options": [
+    "will take place",
+    "are taking place",
+    "takes place",
+    "took place"
+   ],
+   "answer": 3,
+   "explanation": "A completed event needs the simple past. The past form of 'take' is 'took': The Games took place.",
+   "source": "book:page11 C4"
+  },
+  {
+   "id": "q149",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "Correct the verb: 'The next World Nomad Games continue to celebrate traditional sports and cultures.'",
+   "options": [
+    "will continue",
+    "continued",
+    "were continuing",
+    "was continuing"
+   ],
+   "answer": 0,
+   "explanation": "'The next' Games have not happened yet, so the simple future is needed: will continue.",
+   "source": "book:page11 C5"
+  },
+  {
+   "id": "q150",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "Match each sentence to the verb form that fits its time clue.",
+   "pairs": [
+    [
+     "Today, people ___ stories.",
+     "are sharing"
+    ],
+    [
+     "Last night the wind ___.",
+     "was howling"
+    ],
+    [
+     "Next year our city ___ new rules.",
+     "will introduce"
+    ],
+    [
+     "In 2011, volunteers ___ plastic.",
+     "collected"
+    ],
+    [
+     "Every day Maya ___ hard.",
+     "studies"
+    ]
+   ],
+   "explanation": "Today → present continuous; last night → past continuous; next year → simple future; in 2011 → simple past; every day → simple present.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q151",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Correcting Tense Errors",
+   "question": "'The island will ban single-use plastics next year' is the correct form of the book's sentence.",
+   "answer": true,
+   "explanation": "'Next year' is future time, so 'banned' must change to the simple future 'will ban'.",
+   "source": "book:page10 C3"
+  },
+  {
+   "id": "q152",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Correcting Tense Errors",
+   "question": "'Today, people were sharing stories from the Games' is correct because 'today' is a past time word.",
+   "answer": false,
+   "explanation": "'Today' is present time. The correct verb is the present continuous 'are sharing'.",
+   "source": "book:page11 C3"
+  },
+  {
+   "id": "q153",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "The sentence 'Scientists study the melting of glaciers…' needs no correction because it states a general fact.",
+   "answer": true,
+   "explanation": "General facts and regular actions take the simple present, so 'study' and 'affects' are already right.",
+   "source": "book:page10 C2"
+  },
+  {
+   "id": "q154",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Correcting Tense Errors",
+   "question": "'At this time next year, athletes were competing' is correct because 'were' can point to the future.",
+   "answer": false,
+   "explanation": "'Were' is a past helping verb. A future time needs 'will be competing' (future continuous).",
+   "source": "book:page11 C2"
+  },
+  {
+   "id": "q155",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Correcting Tense Errors",
+   "question": "Which sentence has a tense error?",
+   "options": [
+    "Yesterday, the storm descended on the hills.",
+    "Tomorrow, the storm descended on the hills.",
+    "Tomorrow, the storm will descend on the hills.",
+    "Right now, the storm is descending on the hills."
+   ],
+   "answer": 1,
+   "explanation": "'Tomorrow' is future but 'descended' is past — they do not match. The other three time words fit their verbs.",
+   "source": "book:page10"
+  },
+  {
+   "id": "q156",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Correcting Tense Errors",
+   "question": "Which sentence is correct?",
+   "options": [
+    "Last night, the winds are blowing coldly.",
+    "Last night, the winds will blow coldly.",
+    "Last night, the winds were blowing coldly.",
+    "Last night, the winds was blowing coldly."
+   ],
+   "answer": 2,
+   "explanation": "'Last night' needs a past tense, and the plural 'winds' needs 'were': the winds were blowing.",
+   "source": "book:page9"
+  },
+  {
+   "id": "q157",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Correcting Tense Errors",
+   "question": "Which sentences use the tense correctly? (Select all that apply.)",
+   "options": [
+    "Next year our city will introduce new rules.",
+    "In 2011, volunteers collect plastic.",
+    "Many dolphins live in pods.",
+    "Yesterday the sun will rise."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "'Next year … will introduce' and the fact 'dolphins live' are right. 'In 2011' needs 'collected' and 'yesterday' cannot take 'will rise'.",
+   "source": "book:page10 B"
+  },
+  {
+   "id": "q158",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Correcting Tense Errors",
+   "question": "Which time word fits this sentence? '___, the island will ban single-use plastics.'",
+   "options": [
+    "Last year",
+    "Yesterday",
+    "Long ago",
+    "Next year"
+   ],
+   "answer": 3,
+   "explanation": "'Will ban' is simple future, so it needs a future time expression such as 'next year'.",
+   "source": "book:page10 C3"
+  },
+  {
+   "id": "q159",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Correcting Tense Errors",
+   "question": "A student writes: 'Right now, the trees were bending in the wind.' Which correction keeps the time clue 'Right now'?",
+   "options": [
+    "the trees are bending",
+    "the trees was bending",
+    "the trees will bend",
+    "the trees bended"
+   ],
+   "answer": 0,
+   "explanation": "'Right now' is present time, so the action in progress takes the present continuous: are bending — just like the poem's line.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q160",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "What is repetition?",
+   "options": [
+    "Giving human feelings to a non-human thing",
+    "Repeating the same word or phrase for effect",
+    "Using the same starting sound in nearby words",
+    "Describing things so we can sense them"
+   ],
+   "answer": 1,
+   "explanation": "Repetition means saying the same word or phrase again to make a strong effect, e.g. 'Never give up, Never give up!'",
+   "source": "book:page7"
+  },
+  {
+   "id": "q161",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "What is personification?",
+   "options": [
+    "Repeating the same word or phrase for effect",
+    "Repeating a consonant sound at the start of words",
+    "Giving human actions or feelings to non-human things",
+    "Using words that help us see, hear or feel"
+   ],
+   "answer": 2,
+   "explanation": "Personification makes a non-human thing act like a person, e.g. 'The sun smiled down on the fields.'",
+   "source": "book:page7"
+  },
+  {
+   "id": "q162",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "What is alliteration?",
+   "options": [
+    "Repeating a whole line at the end of every stanza",
+    "Giving human actions to animals, objects or nature",
+    "Using words that paint pictures for our five senses",
+    "Repeating a consonant sound at the start of nearby words"
+   ],
+   "answer": 3,
+   "explanation": "Alliteration repeats the same beginning consonant sound in nearby words, e.g. 'Peter Piper picked a peck of pickled peppers.'",
+   "source": "book:page7"
+  },
+  {
+   "id": "q163",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "What is imagery?",
+   "options": [
+    "Words that help us see, hear, feel, smell or taste",
+    "Words that repeat the same sound at the start",
+    "Words that give human feelings to lifeless objects",
+    "Words that are said again and again for effect"
+   ],
+   "answer": 0,
+   "explanation": "Imagery uses descriptive words that speak to our senses, so we can picture the scene in our mind.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q164",
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "Match each figure of speech to the example given in the book.",
+   "pairs": [
+    [
+     "Repetition",
+     "Never give up, Never give up!"
+    ],
+    [
+     "Personification",
+     "The sun smiled down on the fields."
+    ],
+    [
+     "Alliteration",
+     "Peter Piper picked a peck of peppers."
+    ],
+    [
+     "Imagery",
+     "Crisp autumn leaves crunched underfoot."
+    ]
+   ],
+   "explanation": "A phrase said twice = repetition; a smiling sun = personification; many 'p' sounds = alliteration; crunching leaves we can hear = imagery.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q165",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "'The sun smiled down on the fields.' Which figure of speech is this?",
+   "options": [
+    "Repetition",
+    "Personification",
+    "Alliteration",
+    "Imagery"
+   ],
+   "answer": 1,
+   "explanation": "Only people can smile. Giving the sun a human action is personification.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q166",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "'Peter Piper picked a peck of pickled peppers.' Which figure of speech is this?",
+   "options": [
+    "Repetition",
+    "Personification",
+    "Alliteration",
+    "Imagery"
+   ],
+   "answer": 2,
+   "explanation": "Nearly every word begins with the same 'p' sound. Repeating a beginning consonant sound is alliteration.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q167",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "'Never give up, Never give up!' Which figure of speech is this?",
+   "options": [
+    "Personification",
+    "Alliteration",
+    "Imagery",
+    "Repetition"
+   ],
+   "answer": 3,
+   "explanation": "The same phrase is said twice to make the message stronger. That is repetition.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q168",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "The book uses 'The crisp autumn leaves crunched underfoot as the cold wind nipped at her cheeks' as its example of which device?",
+   "options": [
+    "Imagery",
+    "Repetition",
+    "Personification",
+    "Alliteration"
+   ],
+   "answer": 0,
+   "explanation": "The sentence lets us hear the crunch and feel the cold wind. Descriptive words for the senses are imagery.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q169",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "In 'Peter Piper picked a peck of pickled peppers', which sound is repeated at the start of the words?",
+   "options": [
+    "k",
+    "p",
+    "d",
+    "r"
+   ],
+   "answer": 1,
+   "explanation": "Peter, Piper, picked, peck, pickled and peppers all begin with the 'p' sound.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q170",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "Which phrase from the poem is an example of alliteration?",
+   "options": [
+    "tyrant spell",
+    "giant trees",
+    "wild winds",
+    "fast descending"
+   ],
+   "answer": 2,
+   "explanation": "'Wild' and 'winds' both begin with the 'w' sound. The other phrases start with different sounds.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q171",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Which phrase from the poem repeats the 'b' sound at the start of both words?",
+   "options": [
+    "wild winds",
+    "giant trees",
+    "clouds above",
+    "bare boughs"
+   ],
+   "answer": 3,
+   "explanation": "'Bare' and 'boughs' both begin with 'b'. 'Wild winds' is also alliteration, but with the 'w' sound.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q172",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Which phrases from the poem show alliteration? (Select all that apply.)",
+   "options": [
+    "wild winds",
+    "tyrant spell",
+    "bare boughs",
+    "nothing drear"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "'Wild winds' repeats 'w' and 'bare boughs' repeats 'b'. 'Tyrant spell' and 'nothing drear' begin with different sounds.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q173",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "Which line from the poem shows repetition?",
+   "options": [
+    "And I cannot, cannot go",
+    "The wild winds coldly blow",
+    "The storm is fast descending",
+    "But a tyrant spell has bound me"
+   ],
+   "answer": 0,
+   "explanation": "The word 'cannot' is said twice in a row. Repeating a word for effect is repetition.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q174",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Which line uses repetition to show a sky that seems to have no end?",
+   "options": [
+    "The giant trees are bending",
+    "Clouds beyond clouds above me",
+    "The night is darkening round me",
+    "But nothing drear can move me"
+   ],
+   "answer": 1,
+   "explanation": "The word 'clouds' is repeated — clouds, then more clouds — so the sky seems to go on forever.",
+   "source": "worksheet-1 A4"
+  },
+  {
+   "id": "q175",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Which lines from the poem contain a repeated word? (Select all that apply.)",
+   "options": [
+    "The giant trees are bending",
+    "Clouds beyond clouds above me",
+    "The wild winds coldly blow",
+    "Wastes beyond wastes below"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "'Clouds … clouds' and 'wastes … wastes' repeat a word within the line. The other two lines do not repeat any word.",
+   "source": "worksheet-1 A4"
+  },
+  {
+   "id": "q176",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "The words 'cannot go' return at the end of every stanza. Which device is the poet using?",
+   "options": [
+    "Personification",
+    "Alliteration",
+    "Repetition",
+    "Imagery"
+   ],
+   "answer": 2,
+   "explanation": "The same words come back again and again (stanzas 1, 2 and 3). That is repetition, used to show the speaker's firm decision.",
+   "source": "worksheet-1 A3"
+  },
+  {
+   "id": "q177",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "'But a tyrant spell has bound me.' The spell acts like a tyrant — a cruel person with complete power. Which device is this?",
+   "options": [
+    "Repetition",
+    "Alliteration",
+    "Imagery",
+    "Personification"
+   ],
+   "answer": 3,
+   "explanation": "A spell is not a person, but the poet lets it behave like a cruel ruler who ties the speaker down. That is personification.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q178",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "Why can 'a tyrant spell has bound me' be called personification?",
+   "options": [
+    "A spell is given the power of a cruel ruler",
+    "A word is repeated twice for strong effect",
+    "Two nearby words begin with the same sound",
+    "The line describes the colour of the snow"
+   ],
+   "answer": 0,
+   "explanation": "A tyrant is a cruel person. Describing a spell as a tyrant that binds someone gives a non-human thing human power.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q179",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "'The giant trees are bending / Their bare boughs weighed with snow.' These lines help us SEE the winter scene. Which device is this?",
+   "options": [
+    "Repetition",
+    "Imagery",
+    "Personification",
+    "Alliteration"
+   ],
+   "answer": 1,
+   "explanation": "The words paint a picture of huge trees and snowy branches in our mind. Descriptive, sense-based words are imagery.",
+   "source": "worksheet-2 A2"
+  },
+  {
+   "id": "q180",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "'The wild winds coldly blow' helps the reader mostly to ___.",
+   "options": [
+    "smell the flowers in the wind",
+    "taste the snow on the trees",
+    "feel the cold and hear the wind",
+    "see the colours of the sunset"
+   ],
+   "answer": 2,
+   "explanation": "'Coldly' lets us feel the chill and 'wild winds … blow' lets us hear the storm — imagery for touch and hearing.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q181",
+   "type": "multiple",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "'The wild winds coldly blow.' Which devices can you find in this line? (Select all that apply.)",
+   "options": [
+    "Alliteration",
+    "Repetition",
+    "Imagery"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "'Wild winds' repeats the 'w' sound (alliteration) and 'coldly blow' lets us feel the chill (imagery). No word is said twice, so there is no repetition.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q182",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "'Wild winds' is alliteration because both words begin with the same 'w' sound.",
+   "answer": true,
+   "explanation": "Alliteration is the repetition of the same consonant sound at the beginning of nearby words: w-ild w-inds.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q183",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "'Giant trees' is an example of alliteration.",
+   "answer": false,
+   "explanation": "'Giant' begins with a 'j' sound and 'trees' with a 't' sound. The beginning sounds are different, so it is not alliteration.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q184",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "Imagery only helps us SEE things; it cannot describe sounds or feelings.",
+   "answer": false,
+   "explanation": "Imagery helps us see, hear, feel, smell or taste. 'Leaves crunched underfoot' is imagery for hearing.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q185",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "Personification gives human actions or feelings to something that is not human.",
+   "answer": true,
+   "explanation": "That is the book's definition. Example: 'The sun smiled down on the fields.'",
+   "source": "book:page7"
+  },
+  {
+   "id": "q186",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "In alliteration, the same sound is repeated at the END of nearby words.",
+   "answer": false,
+   "explanation": "Alliteration repeats the sound at the BEGINNING of nearby words (Peter Piper picked).",
+   "source": "book:page7"
+  },
+  {
+   "id": "q187",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "The poet repeats 'cannot' in 'I cannot, cannot go' to show how firmly the speaker is held in place.",
+   "answer": true,
+   "explanation": "The answer key says the repetition shows how strong her feeling is — she is firmly held and will not change her mind.",
+   "source": "worksheet-1 A3"
+  },
+  {
+   "id": "q188",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Why does the poet repeat the words 'cannot go'?",
+   "options": [
+    "To show that the speaker has lost her way",
+    "To make the poem longer by one more line",
+    "To show that the storm is slowly ending",
+    "To show how strong the speaker's feeling is"
+   ],
+   "answer": 3,
+   "explanation": "Repetition adds force. It makes us feel that the speaker is firmly held in place and will not change her mind.",
+   "source": "worksheet-1 A3"
+  },
+  {
+   "id": "q189",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "'Clouds beyond clouds' and 'wastes beyond wastes' — what does this repetition make us imagine?",
+   "options": [
+    "A place that goes on and on with no end",
+    "A small garden that is full of flowers",
+    "A busy town with many crowded streets",
+    "A warm room with a bright fireplace"
+   ],
+   "answer": 0,
+   "explanation": "Repeating the words makes the sky and the land seem endless — a huge, empty world.",
+   "source": "worksheet-1 A4"
+  },
+  {
+   "id": "q190",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "How does the speaker seem in the endless world of 'clouds beyond clouds' and 'wastes beyond wastes'?",
+   "options": [
+    "very proud and loud",
+    "very small and alone",
+    "very warm and sleepy",
+    "very busy and cheerful"
+   ],
+   "answer": 1,
+   "explanation": "The answer key says the speaker feels very small and alone in a huge, empty world.",
+   "source": "worksheet-1 A4"
+  },
+  {
+   "id": "q191",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "Repeating the same consonant sound at the beginning of nearby words is called ___.",
+   "options": [
+    "personification",
+    "repetition",
+    "alliteration",
+    "imagery"
+   ],
+   "answer": "alliteration",
+   "explanation": "Alliteration = same beginning consonant sound in nearby words, as in 'wild winds' and 'bare boughs'.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q192",
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "In 'The sun smiled down on the fields', the sun is given the human action of ___.",
+   "options": [
+    "shining",
+    "setting",
+    "burning",
+    "smiling"
+   ],
+   "answer": "smiling",
+   "explanation": "Shining, setting and burning are things the sun really does. Smiling is a human action, so the line is personification.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q193",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "Complete the saying from the 'Poet's Toolbox' page: 'Words paint ___ in the heart.'",
+   "options": [
+    "pictures",
+    "patterns",
+    "presents",
+    "promises"
+   ],
+   "answer": 0,
+   "explanation": "The page says, 'Words paint pictures in the heart' — figures of speech help readers imagine and feel.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q194",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "Which new sentence shows personification?",
+   "options": [
+    "The snow fell on the bare boughs.",
+    "The snow whispered as it fell.",
+    "Snow, snow, snow covered the hill.",
+    "Soft snow settled on silent stones."
+   ],
+   "answer": 1,
+   "explanation": "Whispering is a human action given to snow. 'Snow, snow, snow' is repetition, 'Soft snow settled on silent stones' is alliteration, and the remaining sentence is plain description.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q195",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "Which new sentence shows alliteration?",
+   "options": [
+    "The storm shouted at the trees.",
+    "Go on, go on, go on!",
+    "Silent snow settled softly.",
+    "The icy air stung my cheeks."
+   ],
+   "answer": 2,
+   "explanation": "Silent, snow, settled and softly all begin with the 's' sound. The others show personification, repetition and imagery.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q196",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Figures of Speech",
+   "question": "Which new sentence shows repetition?",
+   "options": [
+    "The wind waved its wild arms.",
+    "Wet winter winds whistled.",
+    "The frosty air smelt of pine.",
+    "I will wait, and wait, and wait."
+   ],
+   "answer": 3,
+   "explanation": "The word 'wait' is said three times for effect. The others show personification, alliteration and imagery.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q197",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Which sentence is the best example of imagery?",
+   "options": [
+    "Icy wind stung my cheeks and nose.",
+    "The storm was very bad that night.",
+    "I did not like the weather at all.",
+    "It was a night that I remember."
+   ],
+   "answer": 0,
+   "explanation": "Only this sentence uses sense words — we can FEEL the icy sting. The others tell us about the night without describing it.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q198",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "In stanza 1 of the poem, which word rhymes with 'blow'?",
+   "options": [
+    "me",
+    "go",
+    "round",
+    "spell"
+   ],
+   "answer": 1,
+   "explanation": "Lines 2 and 4 end with 'blow' and 'go', which share the same ending sound.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q199",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Which pair of line-ending words from the poem rhymes?",
+   "options": [
+    "trees / boughs",
+    "clouds / wastes",
+    "snow / go",
+    "night / storm"
+   ],
+   "answer": 2,
+   "explanation": "'Snow' and 'go' end with the same sound. The other pairs are words from the poem that do not rhyme.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q200",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "Match the rhyming line endings from the poem.",
+   "pairs": [
+    [
+     "round me",
+     "bound me"
+    ],
+    [
+     "bending",
+     "descending"
+    ],
+    [
+     "above me",
+     "move me"
+    ],
+    [
+     "below",
+     "go"
+    ]
+   ],
+   "explanation": "In each stanza line 1 rhymes with line 3 and line 2 rhymes with line 4: round me/bound me, bending/descending, above me/move me, below/go.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q201",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Figures of Speech",
+   "question": "In every stanza of the poem, the second and fourth lines end with rhyming words (blow/go, snow/go, below/go).",
+   "answer": true,
+   "explanation": "Blow, snow and below all rhyme with 'go', the word that ends every stanza.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q202",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Figures of Speech",
+   "question": "How many figures of speech does the 'Quick Recap' table on the Poet's Toolbox page explain?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "The table explains four devices: repetition, personification, alliteration and imagery.",
+   "source": "book:page7"
+  },
+  {
+   "id": "q203",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "What is an autobiography?",
+   "options": [
+    "The story of a person's life written by that person",
+    "The story of a person's life written by a friend",
+    "A made-up story about animals that can talk",
+    "A news report about an event in the future"
+   ],
+   "answer": 0,
+   "explanation": "An autobiography means writing about one's OWN life — the writer and the person in the story are the same.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q204",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "An autobiography is usually written in which person?",
+   "options": [
+    "Second person (you, your)",
+    "First person (I, me, my)",
+    "Third person (he, she, they)",
+    "Third person (it, its)"
+   ],
+   "answer": 1,
+   "explanation": "The writer tells their own story, so they use first-person words such as I, me, my and we.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q205",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Which of these words show first-person writing? (Select all that apply.)",
+   "options": [
+    "I",
+    "she",
+    "my",
+    "their"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "'I' and 'my' are first-person words. 'She' and 'their' are third-person words used to talk about someone else.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q206",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Which of these are first-person words that an autobiography may use? (Select all that apply.)",
+   "options": [
+    "him",
+    "me",
+    "them",
+    "we"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "The book lists I, me, my and we as first-person words. 'Him' and 'them' refer to other people.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q207",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Why is an autobiography written in the first person?",
+   "options": [
+    "The writer is telling a friend's story",
+    "The writer wants to hide who they are",
+    "The writer is telling their own story",
+    "The writer is reporting today's news"
+   ],
+   "answer": 2,
+   "explanation": "Because the writer and the subject are the same person, the story is told with I, me and my.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q208",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "What may a good autobiography include? (Select all that apply.)",
+   "options": [
+    "Early life",
+    "A weather forecast",
+    "Challenges and achievements",
+    "A list of spelling rules",
+    "Lessons and dreams"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "The book lists early life, family and surroundings, important events, challenges and achievements, thoughts and feelings, and lessons and dreams.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q209",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Match each part of an autobiography to the question it answers.",
+   "pairs": [
+    [
+     "Early life",
+     "Where and when was I born?"
+    ],
+    [
+     "Family and surroundings",
+     "Who were the important people?"
+    ],
+    [
+     "Important events",
+     "What memorable things happened?"
+    ],
+    [
+     "Challenges and achievements",
+     "What difficulties did I face?"
+    ],
+    [
+     "Lessons and dreams",
+     "What do I hope to do in future?"
+    ]
+   ],
+   "explanation": "Each part answers its own guiding question, from birth and family to events, difficulties and hopes for the future.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q210",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Which part of an autobiography answers 'How did these experiences make me feel?'",
+   "options": [
+    "Family and surroundings",
+    "Early life and birth",
+    "Important events",
+    "Thoughts and feelings"
+   ],
+   "answer": 3,
+   "explanation": "The 'Thoughts and feelings' part tells how the writer felt about what happened.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q211",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "The book says an autobiography is 'more than a list of events'. What does it tell instead?",
+   "options": [
+    "the story of a life",
+    "the news of a day",
+    "the rules of a game",
+    "the plan of a trip"
+   ],
+   "answer": 0,
+   "explanation": "A good autobiography joins events with feelings, challenges and lessons — it tells the story of a life.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q212",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Why do people write autobiographies? (Select all that apply.)",
+   "options": [
+    "To share important events from their lives",
+    "To report tomorrow's weather",
+    "To advertise a new product",
+    "To describe challenges they overcame"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "People write autobiographies to share experiences, childhood, dreams, achievements, challenges, memories and lessons.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q213",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Which of these are on the Autobiography Checklist? (Select all that apply.)",
+   "options": [
+    "Written in the third person",
+    "Used time words",
+    "Left out any difficult times",
+    "Written in the first person"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "The checklist asks for time words and first-person writing. It also asks you to INCLUDE a challenge, not leave it out.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q214",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Which of these are 'time words' that the checklist asks you to use?",
+   "options": [
+    "I, me, my, mine, we",
+    "later, now, today",
+    "big, kind, proud",
+    "and, but, because"
+   ],
+   "answer": 1,
+   "explanation": "Time words such as 'when I was…', 'later…', 'now…' and 'today…' show the order of events.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q215",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "According to the checklist, what should you check before finishing your autobiography?",
+   "options": [
+    "rhyme, rhythm and repetition",
+    "headline, byline and dateline",
+    "spelling, punctuation and grammar",
+    "characters, setting and plot"
+   ],
+   "answer": 2,
+   "explanation": "The last checklist item is: 'checked my spelling, punctuation and grammar'.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q216",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "In the sample autobiography, who is Kamala Devi?",
+   "options": [
+    "a 68-year-old village teacher",
+    "a 20-year-old market trader",
+    "a 60-year-old rickshaw driver",
+    "a 68-year-old vegetable seller"
+   ],
+   "answer": 3,
+   "explanation": "She introduces herself: 'I am 68 years old, and I am a vegetable seller.'",
+   "source": "book:page15"
+  },
+  {
+   "id": "q217",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Where was Kamala Devi born?",
+   "options": [
+    "a small village near Varanasi",
+    "a small village near Mumbai",
+    "a large town near Varanasi",
+    "a small village near Delhi"
+   ],
+   "answer": 0,
+   "explanation": "Her introduction says she was born in a small village near Varanasi, India.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q218",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "What was Kamala Devi's childhood dream?",
+   "options": [
+    "to become a doctor",
+    "to become a teacher",
+    "to sell vegetables",
+    "to move to a city"
+   ],
+   "answer": 1,
+   "explanation": "She went to the village school and her dream was to become a teacher.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q219",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "At what age did Kamala Devi get married and move to the city?",
+   "options": [
+    "18",
+    "25",
+    "20",
+    "68"
+   ],
+   "answer": 2,
+   "explanation": "She writes, 'Life changed when I got married at the age of 20.' 68 is her age now.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q220",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Why could Kamala Devi not continue her studies?",
+   "options": [
+    "Her village school closed down when she was a child",
+    "Her parents wanted her to sell vegetables instead",
+    "Her brothers needed the money for their own school",
+    "Her husband fell ill and she had to care for the family"
+   ],
+   "answer": 3,
+   "explanation": "After moving to the city her husband fell ill, so she had to take care of the family and started selling vegetables.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q221",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "'Today, I sell fresh vegetables at the local market.' Which part of Kamala Devi's autobiography begins with this sentence?",
+   "options": [
+    "Present life",
+    "Early life",
+    "Challenges",
+    "Introduction"
+   ],
+   "answer": 0,
+   "explanation": "'Today' and the present-tense verb 'sell' show she is describing what she does now — her present life.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q222",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "'Looking back, I feel proud of my journey.' Which part of the autobiography begins with this sentence?",
+   "options": [
+    "Introduction",
+    "Reflection",
+    "Early life",
+    "Challenges"
+   ],
+   "answer": 1,
+   "explanation": "'Looking back' shows she is thinking about her whole life — her thoughts, feelings and message for the future.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q223",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Put the parts of Kamala Devi's autobiography in the order they appear.",
+   "items": [
+    "Introduction: who I am",
+    "Early life: childhood and family",
+    "Challenges: difficult times",
+    "Present life: what I do now",
+    "Reflection: feelings and message"
+   ],
+   "explanation": "The sample goes: introduction → early life → challenges → present life → reflection (conclusion).",
+   "source": "book:page15"
+  },
+  {
+   "id": "q224",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Put the events of Kamala Devi's life in time order.",
+   "items": [
+    "Born in a small village near Varanasi",
+    "Went to the village school",
+    "Got married at 20 and moved to the city",
+    "Started selling vegetables",
+    "Feels proud of her journey at 68"
+   ],
+   "explanation": "An autobiography follows time order: birth → school → marriage and the move → selling vegetables → looking back with pride today.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q225",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Match each sentence from Kamala Devi's autobiography to the part it opens.",
+   "pairs": [
+    [
+     "My name is Kamala Devi.",
+     "Introduction"
+    ],
+    [
+     "I had a happy childhood.",
+     "Early life"
+    ],
+    [
+     "Life changed when I got married.",
+     "Challenges"
+    ],
+    [
+     "Today, I sell fresh vegetables.",
+     "Present life"
+    ],
+    [
+     "Looking back, I feel proud.",
+     "Reflection"
+    ]
+   ],
+   "explanation": "Name = introduction; childhood = early life; 'life changed' = challenges; 'today' = present life; 'looking back' = reflection.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q226",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "Which words does Kamala Devi use to describe how life has changed her?",
+   "options": [
+    "richer, older and far more famous",
+    "braver, taller and more educated",
+    "stronger, kinder and more hardworking",
+    "sadder, weaker and much more tired"
+   ],
+   "answer": 2,
+   "explanation": "In her reflection she writes, 'I am stronger, kinder and more hardworking.'",
+   "source": "book:page15"
+  },
+  {
+   "id": "q227",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Whom does Kamala Devi especially want to inspire?",
+   "options": [
+    "children",
+    "farmers",
+    "teachers",
+    "women"
+   ],
+   "answer": 3,
+   "explanation": "She wants to inspire others, especially women, to be brave and never give up.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q228",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Kamala Devi became a teacher, just as she had dreamed.",
+   "answer": false,
+   "explanation": "She writes, 'I may not have become a teacher, but I have learned many lessons in life.' She became a vegetable seller.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q229",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Kamala Devi grew up with her parents and two brothers.",
+   "answer": true,
+   "explanation": "Her early-life paragraph says she grew up in a loving family with her parents and two brothers.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q230",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "Kamala Devi's autobiography is written in the third person, using 'she' and 'her'.",
+   "answer": false,
+   "explanation": "It is written in the first person: 'My name is Kamala Devi. I am 68 years old…'",
+   "source": "book:page15"
+  },
+  {
+   "id": "q231",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "In 'Autobiography Analysis', who tells its own life story in both samples?",
+   "options": [
+    "a Golden Retriever named Bruno",
+    "a Labrador puppy named Blue",
+    "a vegetable seller named Kamala",
+    "a village barber named Bruno"
+   ],
+   "answer": 0,
+   "explanation": "Both samples begin, 'My name is Bruno, and I am a Golden Retriever.'",
+   "source": "book:page16"
+  },
+  {
+   "id": "q232",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "How old was Bruno when a kind family adopted him?",
+   "options": [
+    "three years",
+    "three months",
+    "four months",
+    "four weeks"
+   ],
+   "answer": 1,
+   "explanation": "He writes, 'When I was three months old, a kind family adopted me.'",
+   "source": "book:page16"
+  },
+  {
+   "id": "q233",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "With how many brothers and sisters was Bruno born in the kennel?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Bruno was born in a small kennel with his four brothers and sisters.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q234",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Why did Bruno's family leave him at an animal care centre?",
+   "options": [
+    "They had bought a younger puppy",
+    "He had bitten one of the guests",
+    "Their children had all grown up",
+    "They had to move to another country"
+   ],
+   "answer": 3,
+   "explanation": "The family had to move to another country and could not take him, so they left him at an animal care centre.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q235",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "Which message ends the more detailed Bruno autobiography?",
+   "options": [
+    "Every life deserves kindness and love",
+    "Every dog deserves a garden to play",
+    "Every family must move away one day",
+    "Every shelter needs many more visitors"
+   ],
+   "answer": 0,
+   "explanation": "It ends with a meaningful message: he hopes every animal finds a caring home 'because every life deserves kindness and love'.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q236",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "One Bruno sample simply ends, 'There are good people here who take care of me.' What does this sample lack?",
+   "options": [
+    "a clear introduction of the writer",
+    "a meaningful conclusion or message",
+    "a description of his present life",
+    "the use of first-person words"
+   ],
+   "answer": 1,
+   "explanation": "It introduces Bruno, uses 'I' and describes his present life, but it stops without a closing thought or message for the reader.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q237",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Which features does the 'Which Story Tells It Better?' checklist look for? (Select all that apply.)",
+   "options": [
+    "Events in chronological order",
+    "Rhyming words at line ends",
+    "A meaningful conclusion or message",
+    "A headline and a dateline"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "The checklist asks for a clear introduction, early life, chronological order, challenges, feelings, present life, a meaningful conclusion and details.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q238",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "What does 'chronological order' mean?",
+   "options": [
+    "the order of letters in the alphabet",
+    "the order from most to least fun",
+    "the order in which events happened",
+    "the order from longest to shortest"
+   ],
+   "answer": 2,
+   "explanation": "Chronological order is time order — events are told from the earliest to the latest.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q239",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "Put the events of Bruno's life in time order.",
+   "items": [
+    "Born in a small kennel",
+    "Adopted by a kind family",
+    "The family moved to another country",
+    "Lives peacefully at the care centre"
+   ],
+   "explanation": "Bruno was born in a kennel, adopted at three months, left behind when the family moved abroad, and now lives at the centre.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q240",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "In the worksheet, whose autobiography are you asked to imagine and write?",
+   "options": [
+    "a vegetable seller",
+    "a village barber",
+    "a golden retriever",
+    "a rickshaw driver"
+   ],
+   "answer": 3,
+   "explanation": "Worksheet L2 says, 'Imagine you are a rickshaw driver. Write your autobiography…'",
+   "source": "worksheet-2 B"
+  },
+  {
+   "id": "q241",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "How long should the rickshaw driver's autobiography be?",
+   "options": [
+    "100–120 words",
+    "50–60 words",
+    "120–150 words",
+    "200–250 words"
+   ],
+   "answer": 0,
+   "explanation": "The worksheet asks for about 100–120 words. (The barber task in the book asks for 120–150 words.)",
+   "source": "worksheet-2 B"
+  },
+  {
+   "id": "q242",
+   "type": "order",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Put the worksheet's guiding points for the rickshaw driver's autobiography in order.",
+   "items": [
+    "Introduction",
+    "Early life",
+    "Your journey",
+    "Challenges",
+    "Present life",
+    "Reflection"
+   ],
+   "explanation": "The guiding points follow time order: who you are → childhood → becoming a driver → difficulties → life now → feelings and hopes.",
+   "source": "worksheet-2 B"
+  },
+  {
+   "id": "q243",
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Match each guiding point to what you should write under it.",
+   "pairs": [
+    [
+     "Introduction",
+     "Your name, age and where you live"
+    ],
+    [
+     "Early life",
+     "Your childhood, family and dreams"
+    ],
+    [
+     "Your journey",
+     "How you became a rickshaw driver"
+    ],
+    [
+     "Challenges",
+     "Difficulties and how you overcame them"
+    ],
+    [
+     "Reflection",
+     "Lessons learnt and hopes for the future"
+    ]
+   ],
+   "explanation": "Each guiding point has its own job, from introducing yourself to sharing lessons and hopes at the end.",
+   "source": "worksheet-2 B"
+  },
+  {
+   "id": "q244",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "Which two things does the worksheet remind you to do while writing the autobiography?",
+   "options": [
+    "Write in third person and in rhyme",
+    "Write in first person and in time order",
+    "Write in capital letters and in pencil",
+    "Write in short lines and in stanzas"
+   ],
+   "answer": 1,
+   "explanation": "The worksheet says: 'Remember to write in the first person (I, me, my) and arrange the events in time order.'",
+   "source": "worksheet-2 B"
+  },
+  {
+   "id": "q245",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "In the book's task, about how many words should the barber's autobiography have?",
+   "options": [
+    "100–120 words",
+    "150–200 words",
+    "120–150 words",
+    "80–100 words"
+   ],
+   "answer": 2,
+   "explanation": "The book says: 'Write an autobiography of a barber in about 120–150 words in your notebook.'",
+   "source": "book:page18"
+  },
+  {
+   "id": "q246",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "The barber's story begins, 'I still remember the first time I held a pair of ___ in my hands.' Which word is missing?",
+   "options": [
+    "clippers",
+    "brushes",
+    "razors",
+    "scissors"
+   ],
+   "answer": 3,
+   "explanation": "The opening line is about holding a pair of scissors — the barber's first tool.",
+   "source": "book:page18"
+  },
+  {
+   "id": "q247",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "Which sentence would fit best in the 'My Reflection' part of the barber's autobiography?",
+   "options": [
+    "My shop taught me patience and kindness.",
+    "I was born in a small, quiet village.",
+    "My uncle let me watch him at work.",
+    "Few customers came in the first year."
+   ],
+   "answer": 0,
+   "explanation": "Reflection shares feelings and lessons (patience, kindness, grateful). The others belong to early life, learning the skill and challenges.",
+   "source": "book:page18"
+  },
+  {
+   "id": "q248",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "Which sentence is written correctly for an autobiography?",
+   "options": [
+    "He opened his little shop twenty years ago.",
+    "I opened my little shop twenty years ago.",
+    "The barber opened his shop twenty years ago.",
+    "They opened their shop twenty years ago."
+   ],
+   "answer": 1,
+   "explanation": "An autobiography uses the first person. Only this sentence uses 'I' and 'my'.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q249",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "The barber's help words 'few customers • long hours • competition' belong to which part of the story?",
+   "options": [
+    "My Early Life",
+    "My Memories",
+    "Challenges",
+    "My Reflection"
+   ],
+   "answer": 2,
+   "explanation": "These words describe difficulties the barber faced, so they belong under 'Challenges'.",
+   "source": "book:page18"
+  },
+  {
+   "id": "q250",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "In an autobiography, events should be arranged in time order.",
+   "answer": true,
+   "explanation": "The worksheet and the checklist both ask you to arrange events in time (chronological) order and to use time words.",
+   "source": "worksheet-2 B"
+  },
+  {
+   "id": "q251",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "An autobiography is the story of a person's life written by someone else.",
+   "answer": false,
+   "explanation": "An autobiography is written by the person themself. That is why it uses I, me and my.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q252",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "The 'My Autobiography G.O.' is a graphic organiser used to plan your life story before writing.",
+   "answer": true,
+   "explanation": "The page says: 'Plan your life story before you begin writing' — collect details, memories and ideas before the first draft.",
+   "source": "book:page17"
+  },
+  {
+   "id": "q253",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Autobiography Writing",
+   "question": "A good autobiography should leave out all difficult times and challenges.",
+   "answer": false,
+   "explanation": "The checklist asks you to include a challenge or difficult time, and how you overcame it.",
+   "source": "book:page15"
+  },
+  {
+   "id": "q254",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Autobiography Writing",
+   "question": "An autobiography is usually written in the ___ person.",
+   "options": [
+    "second",
+    "first",
+    "third"
+   ],
+   "answer": "first",
+   "explanation": "The writer tells their own story with I, me and my — the first person.",
+   "source": "book:page14"
+  },
+  {
+   "id": "q255",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Autobiography Writing",
+   "question": "Both Bruno samples are written in the first person, so both are autobiographies.",
+   "answer": true,
+   "explanation": "Both use 'I' and 'my' and are told by Bruno himself. One is simply more detailed and better organised than the other.",
+   "source": "book:page16"
+  },
+  {
+   "id": "q256",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "News Report and Interview Skills",
+   "question": "How long should the 'Breaking News from 2050' report be?",
+   "options": [
+    "100–150 words",
+    "50–100 words",
+    "150–200 words",
+    "200–250 words"
+   ],
+   "answer": 0,
+   "explanation": "The assignment says: 'Create a news report of 100–150 words.'",
+   "source": "book:page12"
+  },
+  {
+   "id": "q257",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "News Report and Interview Skills",
+   "question": "What is the name of the newspaper in the 2050 news report activity?",
+   "options": [
+    "The Future Times",
+    "The Daily Chronicle",
+    "The Evening Herald",
+    "The Morning Mirror"
+   ],
+   "answer": 1,
+   "explanation": "The page is headed 'THE DAILY CHRONICLE — FUTURE NEWS'.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q258",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "News Report and Interview Skills",
+   "question": "Match each part of the 2050 news report to the tense it should use.",
+   "pairs": [
+    [
+     "Introduction",
+     "Simple present"
+    ],
+    [
+     "Looking Back",
+     "Simple past / past continuous"
+    ],
+    [
+     "Right Now",
+     "Present continuous"
+    ],
+    [
+     "Looking Ahead",
+     "Simple future"
+    ],
+    [
+     "A Scene in Action",
+     "Future continuous"
+    ]
+   ],
+   "explanation": "A general fact → simple present; how things used to be → past tenses; something live → present continuous; a prediction → simple future; an ongoing future action → future continuous.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q259",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "News Report and Interview Skills",
+   "question": "Put the parts of the 2050 news report outline in order.",
+   "items": [
+    "Introduction",
+    "Looking Back",
+    "Right Now",
+    "Looking Ahead",
+    "A Scene in Action"
+   ],
+   "explanation": "The outline starts with a welcome, compares with the past, reports live, makes a prediction and ends with an ongoing future scene.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q260",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "News Report and Interview Skills",
+   "question": "In the news report plan, why is the present continuous used for 'Right Now'?",
+   "options": [
+    "It describes how things used to be",
+    "It makes a prediction about robots",
+    "It describes something happening live",
+    "It states a general fact about 2050"
+   ],
+   "answer": 2,
+   "explanation": "'Right Now' reports an action in progress as the reporter speaks, so it needs am/is/are + verb-ing.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q261",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "News Report and Interview Skills",
+   "question": "Which sentence fits the 'Looking Ahead' part of the report?",
+   "options": [
+    "In 2024, students carried heavy backpacks.",
+    "The teacher is explaining today's lesson.",
+    "I was solving problems on paper.",
+    "Schools will use flying desks by 2050."
+   ],
+   "answer": 3,
+   "explanation": "'Looking Ahead' makes a prediction in the simple future (will + verb). The others are past, present continuous and past continuous.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q262",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "News Report and Interview Skills",
+   "question": "Which of these words are in the news report's Word Bank? (Select all that apply.)",
+   "options": [
+    "kok-boru",
+    "hologram",
+    "wholesale",
+    "solar-powered"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "The Word Bank lists robot, hologram, classroom, lunchtime, technology, flying and solar-powered.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q263",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "News Report and Interview Skills",
+   "question": "According to the Tense Checklist, how many tenses must the 2050 news report use?",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "The outline makes sure the report uses ALL SIX tenses — three simple and three continuous.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q264",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "News Report and Interview Skills",
+   "question": "In 'Interview the Poet', which two roles do the partners play?",
+   "options": [
+    "Reporter and Kamala Devi",
+    "Interviewer and Emily Brontë",
+    "Gulliver and a Laputan",
+    "Newsreader and a robot"
+   ],
+   "answer": 1,
+   "explanation": "One student is the Interviewer and the other acts as Emily Brontë, the poet.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q265",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "News Report and Interview Skills",
+   "question": "Which question is in FORMAL English, suitable for an interview?",
+   "options": [
+    "What do you feel about this poem?",
+    "How do you think this shows courage?",
+    "What inspired you to write this poem?",
+    "Hey, why did you write this one?"
+   ],
+   "answer": 2,
+   "explanation": "The Language Corner lists 'What inspired you to write…?' and 'Could you please explain why…?' as formal English.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q266",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "News Report and Interview Skills",
+   "question": "Which question is INFORMAL English, better for a discussion with a partner?",
+   "options": [
+    "Could you please explain the ending?",
+    "What inspired you to write the ending?",
+    "Could you please tell us about it?",
+    "What do you feel about the ending?"
+   ],
+   "answer": 3,
+   "explanation": "'What do you feel about…?' is listed as informal. 'Could you please…' and 'What inspired you…' are formal interview phrases.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q267",
+   "type": "multiple",
+   "difficulty": "simple",
+   "topic": "News Report and Interview Skills",
+   "question": "When presenting the interview to the class, what should you do? (Select all that apply.)",
+   "options": [
+    "Speak clearly and confidently",
+    "Read silently from your notebook",
+    "Listen carefully to your partner",
+    "Use only informal expressions"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "The book says: speak clearly and confidently, listen carefully to your partner and use appropriate expressions for an interview.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q268",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "News Report and Interview Skills",
+   "question": "A good interviewer changes language depending on the situation.",
+   "answer": true,
+   "explanation": "The Language Corner says so: formal English for a presentation or interview, informal English for a discussion with a partner.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q269",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "News Report and Interview Skills",
+   "question": "'Could you please explain why…?' is an example of informal English.",
+   "answer": false,
+   "explanation": "It is polite, formal English used in a presentation or interview.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q270",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "News Report and Interview Skills",
+   "question": "When preparing Emily Brontë's responses, what should you think about? (Select all that apply.)",
+   "options": [
+    "The theme of the poem",
+    "The price of the book",
+    "The power of nature",
+    "The rules of cricket",
+    "Courage and determination"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "The book lists: the theme of the poem, the power of nature, courage and determination, and the message you want to share.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q271",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "News Report and Interview Skills",
+   "question": "The 'Introduction' of the 2050 news report should state a general fact in the future continuous tense.",
+   "answer": false,
+   "explanation": "The introduction welcomes viewers and states a general fact in the SIMPLE PRESENT. Future continuous is for 'A Scene in Action'.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q272",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "News Report and Interview Skills",
+   "question": "Which sentence fits the 'A Scene in Action' part of the 2050 report?",
+   "options": [
+    "Robots will be serving meals to students.",
+    "Robots teach some lessons in 2050.",
+    "Schools will use flying desks by 2050.",
+    "In 2024, students carried backpacks."
+   ],
+   "answer": 0,
+   "explanation": "'A Scene in Action' describes an ongoing future action, so it needs the future continuous: will be serving.",
+   "source": "book:page12"
+  },
+  {
+   "id": "q273",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "What is the weather like in the poem?",
+   "options": [
+    "bright, warm and sunny, with a breeze blowing",
+    "dark, cold and windy, with a snowstorm coming",
+    "wet, foggy and mild, with light rain falling",
+    "hot, dry and dusty, with a sandstorm coming"
+   ],
+   "answer": 1,
+   "explanation": "The night is getting dark, cold wild winds are blowing, and a snowstorm is coming.",
+   "source": "worksheet-1 A1"
+  },
+  {
+   "id": "q274",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "At what time of day is the poem set?",
+   "options": [
+    "dawn",
+    "noon",
+    "night",
+    "dusk"
+   ],
+   "answer": 2,
+   "explanation": "The very first line says, 'The night is darkening round me.'",
+   "source": "book:page2"
+  },
+  {
+   "id": "q275",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "How many stanzas does the poem have?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "The poem has three stanzas — the Mood Map calls them Beginning, Middle and End.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q276",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "How many lines are there in each stanza of the poem?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "Each of the three stanzas has four lines, so the poem has twelve lines in all.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q277",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "The wild winds ___ blow.",
+   "options": [
+    "warmly",
+    "coldly",
+    "softly",
+    "slowly"
+   ],
+   "answer": "coldly",
+   "explanation": "Line 2 of the poem is 'The wild winds coldly blow' — the winds are freezing, not gentle.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q278",
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "But a ___ spell has bound me.",
+   "options": [
+    "giant",
+    "wicked",
+    "tyrant",
+    "frozen"
+   ],
+   "answer": "tyrant",
+   "explanation": "Line 3 is 'But a tyrant spell has bound me.' 'Giant' describes the trees in stanza 2.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q279",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "Complete the line: 'The giant trees are ___.'",
+   "options": [
+    "falling",
+    "growing",
+    "burning",
+    "bending"
+   ],
+   "answer": 3,
+   "explanation": "Stanza 2 begins, 'The giant trees are bending / Their bare boughs weighed with snow.'",
+   "source": "book:page2"
+  },
+  {
+   "id": "q280",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "Complete the line: 'Their bare boughs weighed with ___.'",
+   "options": [
+    "snow",
+    "rain",
+    "frost",
+    "leaves"
+   ],
+   "answer": 0,
+   "explanation": "The branches are bare (no leaves) and are weighed down with snow.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q281",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "Complete the line: 'But nothing ___ can move me.'",
+   "options": [
+    "giant",
+    "drear",
+    "cruel",
+    "wild"
+   ],
+   "answer": 1,
+   "explanation": "'Drear' means gloomy and sad. Nothing gloomy can make the speaker leave.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q282",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "What has 'bound' the speaker in stanza 1?",
+   "options": [
+    "a heavy chain",
+    "a fallen tree",
+    "a tyrant spell",
+    "a deep snowdrift"
+   ],
+   "answer": 2,
+   "explanation": "She says, 'But a tyrant spell has bound me, / And I cannot, cannot go.'",
+   "source": "book:page2"
+  },
+  {
+   "id": "q283",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "What is the 'tyrant spell' in the poem?",
+   "options": [
+    "A cruel king who has locked the speaker in a tower",
+    "A magic song that sends the speaker to sleep",
+    "A fierce storm that blows the speaker far away",
+    "A powerful force that holds the speaker in one place"
+   ],
+   "answer": 3,
+   "explanation": "The answer key explains it as a strong, powerful force, like a magic spell, that holds the speaker in one place.",
+   "source": "worksheet-1 A2"
+  },
+  {
+   "id": "q284",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "What are the giant trees doing in stanza 2?",
+   "options": [
+    "bending under the snow",
+    "falling across the path",
+    "swaying in warm sunshine",
+    "dropping their dry leaves"
+   ],
+   "answer": 0,
+   "explanation": "The giant trees are bending because their bare boughs are weighed with snow.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q285",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "What does the line 'The storm is fast descending' tell us?",
+   "options": [
+    "The storm is moving away slowly",
+    "The storm is coming down quickly",
+    "The storm has already ended",
+    "The storm is rising up the hill"
+   ],
+   "answer": 1,
+   "explanation": "'Descending' means coming down and 'fast' means quickly — the storm is about to arrive.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q286",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "What does the speaker see above her in stanza 3?",
+   "options": [
+    "stars beyond stars",
+    "birds beyond birds",
+    "clouds beyond clouds",
+    "hills beyond hills"
+   ],
+   "answer": 2,
+   "explanation": "Stanza 3 begins, 'Clouds beyond clouds above me.'",
+   "source": "book:page2"
+  },
+  {
+   "id": "q287",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "What lies below the speaker in stanza 3?",
+   "options": [
+    "rivers beyond rivers",
+    "forests beyond forests",
+    "fields beyond fields",
+    "wastes beyond wastes"
+   ],
+   "answer": 3,
+   "explanation": "The line is 'Wastes beyond wastes below' — large, empty areas of land stretching on and on.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q288",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "'But nothing drear can move me.' What does the speaker mean?",
+   "options": [
+    "No gloomy thing can make her leave",
+    "No kind friend can make her smile",
+    "No strong wind can make her cold",
+    "No giant tree can give her shade"
+   ],
+   "answer": 0,
+   "explanation": "'Drear' means gloomy and sad. However dark and frightening things are, she will not be moved.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q289",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "How is the last line, 'I will not, cannot go', different from the earlier 'I cannot go'?",
+   "options": [
+    "It adds 'will not', showing she is leaving",
+    "It adds 'will not', showing her own choice",
+    "It drops 'cannot', showing she is free now",
+    "It adds 'must not', showing a new rule"
+   ],
+   "answer": 1,
+   "explanation": "At first she only says she cannot go. At the end she adds 'will not' — she herself decides to stay. That shows determination.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q290",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "What is the central message of the poem?",
+   "options": [
+    "Stay indoors whenever a storm is coming",
+    "Stay away from forests on winter nights",
+    "Stay strong and do not give up in hard times",
+    "Stay close to friends when you feel cold"
+   ],
+   "answer": 2,
+   "explanation": "The poem is about being determined. Even when things are dark, cold and scary, the speaker stays strong and does not give up.",
+   "source": "worksheet-1 A5"
+  },
+  {
+   "id": "q291",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the answer key, the poem is mainly about being ___.",
+   "options": [
+    "frightened",
+    "forgetful",
+    "impatient",
+    "determined"
+   ],
+   "answer": 3,
+   "explanation": "The speaker stays strong and does not give up — that is determination.",
+   "source": "worksheet-1 A5"
+  },
+  {
+   "id": "q292",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the worksheet's sample answer, why is the speaker brave?",
+   "options": [
+    "She is scared but still does not run away",
+    "She is never scared of anything at all",
+    "She fights the storm with a magic spell",
+    "She runs quickly to a safe, warm place"
+   ],
+   "answer": 0,
+   "explanation": "The night is dark, the wind is cold and a storm is coming, but she does not run away. She stays strong even when she is scared.",
+   "source": "worksheet-2 A1"
+  },
+  {
+   "id": "q293",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the worksheet's sample answer, what does being brave mean?",
+   "options": [
+    "Never feeling afraid of anything",
+    "Being afraid but keeping going anyway",
+    "Running from danger as fast as you can",
+    "Staying silent when others need help"
+   ],
+   "answer": 1,
+   "explanation": "The sample answer says: 'Being brave does not mean you are not afraid. It means you keep going anyway.'",
+   "source": "worksheet-2 A1"
+  },
+  {
+   "id": "q294",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "Which picture from the poem does the worksheet's sample answer like the most?",
+   "options": [
+    "wild horses racing in the wind",
+    "a bright moon over the moors",
+    "giant trees bending under the snow",
+    "dark waves crashing on rocks"
+   ],
+   "answer": 2,
+   "explanation": "The sample answer says, 'I liked the picture of the giant trees bending under the snow… It felt like a real winter night.'",
+   "source": "worksheet-2 A2"
+  },
+  {
+   "id": "q295",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the sample answer, why did the poet choose a dark, stormy night?",
+   "options": [
+    "To show the speaker loves winter weather",
+    "To show the speaker is lost in a forest",
+    "To show the speaker is waiting for morning",
+    "To show the speaker is facing a big problem"
+   ],
+   "answer": 3,
+   "explanation": "A dark storm feels scary and lonely, so we understand how hard it is for the speaker to stay.",
+   "source": "worksheet-2 A3"
+  },
+  {
+   "id": "q296",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "How does the storm change the way we see the speaker's courage?",
+   "options": [
+    "It makes her courage look even bigger",
+    "It makes her courage look quite foolish",
+    "It makes her courage hard to notice",
+    "It makes her courage fade away slowly"
+   ],
+   "answer": 0,
+   "explanation": "The sample answer says, 'The storm makes her courage look even bigger.' The harder the problem, the braver it is to stay.",
+   "source": "worksheet-2 A3"
+  },
+  {
+   "id": "q297",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "Which challenges make the poem's setting harsh? (Select all that apply.)",
+   "options": [
+    "The darkening night",
+    "A burning forest fire",
+    "The cold wild winds",
+    "A flooded river",
+    "The coming snowstorm"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "The speaker faces a darkening night, cold wild winds and a storm that is fast descending. There is no fire or flood in the poem.",
+   "source": "book:page4"
+  },
+  {
+   "id": "q298",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the sample answer, how does a dark storm feel? (Select all that apply.)",
+   "options": [
+    "cheerful",
+    "scary",
+    "sleepy",
+    "lonely"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "The sample answer says, 'A dark storm feels scary and lonely, so we understand how hard it is to stay.'",
+   "source": "worksheet-2 A3"
+  },
+  {
+   "id": "q299",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the Mood Map, how does the mood change in the middle of the poem (stanza 2)?",
+   "options": [
+    "It becomes more cheerful",
+    "It becomes more intense",
+    "It becomes more playful",
+    "It becomes more sleepy"
+   ],
+   "answer": 1,
+   "explanation": "The Mood Map says: Beginning — a certain mood; Middle — the mood becomes more intense; End — a powerful mood.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q300",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the Mood Map, the poem closes with what kind of mood?",
+   "options": [
+    "a playful mood",
+    "a sleepy mood",
+    "a powerful mood",
+    "a comic mood"
+   ],
+   "answer": 2,
+   "explanation": "Stanza 3 ends strongly with 'I will not, cannot go' — the Mood Map calls it a powerful mood.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q301",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "Across the three stanzas the storm grows worse. What stays the same?",
+   "options": [
+    "the brightness of the night sky",
+    "the warmth of the wild winds",
+    "the number of trees around her",
+    "the speaker's decision not to go"
+   ],
+   "answer": 3,
+   "explanation": "Every stanza ends with 'cannot go'. The weather changes, but her firm decision does not.",
+   "source": "book:page5"
+  },
+  {
+   "id": "q302",
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "Put these lines from the poem in the order they appear.",
+   "items": [
+    "The night is darkening round me",
+    "But a tyrant spell has bound me",
+    "The giant trees are bending",
+    "The storm is fast descending",
+    "Clouds beyond clouds above me"
+   ],
+   "explanation": "Stanza 1: night and the tyrant spell. Stanza 2: giant trees and the descending storm. Stanza 3: clouds beyond clouds.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q303",
+   "type": "order",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "Put the last lines of the three stanzas in order (stanza 1, 2, 3).",
+   "items": [
+    "And I cannot, cannot go.",
+    "And yet I cannot go.",
+    "I will not, cannot go."
+   ],
+   "explanation": "Stanza 1 doubles 'cannot', stanza 2 says 'And yet I cannot go', and stanza 3 adds 'will not' for the strongest ending.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q304",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "Which stanza describes the giant trees and the descending storm?",
+   "options": [
+    "Stanza 2 (the middle)",
+    "Stanza 1 (the beginning)",
+    "Stanza 3 (the end)",
+    "No stanza at all"
+   ],
+   "answer": 0,
+   "explanation": "Stanza 1 has the darkening night and wild winds; stanza 2 has the trees and the storm; stanza 3 has the clouds and wastes.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q305",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "The speaker finally leaves when the storm gets worse.",
+   "answer": false,
+   "explanation": "She never leaves. Even at the end she says, 'I will not, cannot go.'",
+   "source": "book:page2"
+  },
+  {
+   "id": "q306",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "The poem ends with the speaker still refusing to go.",
+   "answer": true,
+   "explanation": "The last line is 'I will not, cannot go.' Nothing drear can move her.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q307",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "The words 'cannot go' appear only in the first stanza.",
+   "answer": false,
+   "explanation": "They end every stanza: 'I cannot, cannot go', 'And yet I cannot go' and 'I will not, cannot go'.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q308",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Poem: Meaning and Message",
+   "question": "In the poem, the boughs of the trees are weighed down with snow.",
+   "answer": true,
+   "explanation": "Stanza 2 says, 'Their bare boughs weighed with snow.'",
+   "source": "book:page2"
+  },
+  {
+   "id": "q309",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "The poem describes a warm summer evening on the moors.",
+   "answer": false,
+   "explanation": "It describes a dark winter night with cold winds, snow on the trees and a storm descending.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q310",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "The speaker says 'I' and 'me', so the poem is told in the first person.",
+   "answer": true,
+   "explanation": "'Round me', 'bound me' and 'I cannot go' are first-person words — the speaker tells her own experience.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q311",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem: Meaning and Message",
+   "question": "The 'Storms We Face' map asks you to connect the poem's message to what?",
+   "options": [
+    "your favourite storybook",
+    "your own life experiences",
+    "your science project",
+    "your school timetable"
+   ],
+   "answer": 1,
+   "explanation": "The map asks about a challenge you have faced, how you felt, who helped you and how it made you stronger.",
+   "source": "book:page6"
+  },
+  {
+   "id": "q312",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "According to the answer key, the speaker is brave because she feels no fear at all.",
+   "answer": false,
+   "explanation": "She IS scared. Being brave means she keeps going anyway and does not run away.",
+   "source": "worksheet-2 A1"
+  },
+  {
+   "id": "q313",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem: Meaning and Message",
+   "question": "The speaker says a spell 'has bound' her, yet the worksheet calls her determined. Which line best shows her own strong will?",
+   "options": [
+    "The wild winds coldly blow",
+    "The giant trees are bending",
+    "I will not, cannot go",
+    "Wastes beyond wastes below"
+   ],
+   "answer": 2,
+   "explanation": "'I will not' is her own decision. The other lines only describe the weather and the land around her.",
+   "source": "worksheet-1 A5"
+  },
+  {
+   "id": "q314",
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Poem Vocabulary",
+   "question": "Match each word from the poem to its meaning in the glossary.",
+   "pairs": [
+    [
+     "bare boughs",
+     "branches of a tree with no leaves"
+    ],
+    [
+     "drear",
+     "gloomy and sad"
+    ],
+    [
+     "tyrant",
+     "a cruel person with complete power"
+    ],
+    [
+     "wastes",
+     "large, empty areas of land"
+    ]
+   ],
+   "explanation": "These are the four glossary words printed beside the poem.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q315",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem Vocabulary",
+   "question": "What does 'drear' mean?",
+   "options": [
+    "bright and warm",
+    "loud and wild",
+    "tired and slow",
+    "gloomy and sad"
+   ],
+   "answer": 3,
+   "explanation": "The glossary gives 'drear' as gloomy and sad.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q316",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem Vocabulary",
+   "question": "What are 'bare boughs'?",
+   "options": [
+    "tree branches with no leaves",
+    "tree roots under the snow",
+    "tall trees with thick leaves",
+    "dry leaves on the ground"
+   ],
+   "answer": 0,
+   "explanation": "Boughs are branches, and 'bare' means uncovered — branches of a tree with no leaves.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q317",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem Vocabulary",
+   "question": "What does 'tyrant' mean?",
+   "options": [
+    "a kind ruler loved by everyone",
+    "a cruel person with complete power",
+    "a brave soldier lost in a storm",
+    "a clever witch who casts spells"
+   ],
+   "answer": 1,
+   "explanation": "The glossary says a tyrant is a cruel person who has complete power.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q318",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem Vocabulary",
+   "question": "In the poem, what are 'wastes'?",
+   "options": [
+    "piles of rubbish and litter",
+    "deep, dark holes in the snow",
+    "large, empty areas of land",
+    "small, rocky hills of ice"
+   ],
+   "answer": 2,
+   "explanation": "Here 'wastes' does not mean rubbish. It means large, empty areas of land.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q319",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poem Vocabulary",
+   "question": "Which word from the poem means 'branches'?",
+   "options": [
+    "wastes",
+    "spell",
+    "drear",
+    "boughs"
+   ],
+   "answer": 3,
+   "explanation": "'Boughs' are the branches of a tree. In the poem they are bare and weighed with snow.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q320",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem Vocabulary",
+   "question": "In 'The storm is fast descending', what does 'descending' mean?",
+   "options": [
+    "coming down",
+    "going away",
+    "calming down",
+    "rising up"
+   ],
+   "answer": 0,
+   "explanation": "To descend is to come down. The storm is coming down on the speaker quickly.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q321",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem Vocabulary",
+   "question": "Which word is closest in meaning to 'drear'?",
+   "options": [
+    "cheerful",
+    "gloomy",
+    "stormy",
+    "frozen"
+   ],
+   "answer": 1,
+   "explanation": "'Drear' means gloomy and sad. A stormy or frozen night may be drear, but those words do not mean the same thing.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q322",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem Vocabulary",
+   "question": "Which word is the opposite of 'bare' in 'bare boughs'?",
+   "options": [
+    "empty",
+    "naked",
+    "leafy",
+    "plain"
+   ],
+   "answer": 2,
+   "explanation": "Bare boughs have no leaves, so the opposite is 'leafy'. Empty, naked and plain mean nearly the same as bare.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q323",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem Vocabulary",
+   "question": "In 'a tyrant spell has bound me', what does 'bound' mean?",
+   "options": [
+    "jumped or leapt high",
+    "set free at last",
+    "pushed far away",
+    "tied or held firmly"
+   ],
+   "answer": 3,
+   "explanation": "'Bound' is the past form of 'bind' — to tie or hold firmly. The spell holds the speaker in one place.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q324",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poem Vocabulary",
+   "question": "'Their bare boughs weighed with snow' tells us that the branches are ___.",
+   "options": [
+    "pressed down by heavy snow",
+    "lightly dusted with frost",
+    "completely free of snow",
+    "broken off by the wind"
+   ],
+   "answer": 0,
+   "explanation": "'Weighed with' means loaded with something heavy. The snow presses the branches down, so the trees bend.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q325",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Poem Vocabulary",
+   "question": "In the poem, 'wastes' means large, empty areas of land.",
+   "answer": true,
+   "explanation": "That is the glossary meaning — not rubbish, but wide empty land stretching below the speaker.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q326",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Poem Vocabulary",
+   "question": "A 'tyrant' is a gentle person who shares power with everyone.",
+   "answer": false,
+   "explanation": "A tyrant is a cruel person who has complete power — the opposite of gentle and sharing.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q327",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poem Vocabulary",
+   "question": "'The night is darkening' means that the night is ___.",
+   "options": [
+    "already at its darkest",
+    "becoming darker",
+    "becoming lighter",
+    "nearly over now"
+   ],
+   "answer": 1,
+   "explanation": "The -ing verb shows a change in progress: the night is growing darker and darker.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q328",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Poem Vocabulary",
+   "question": "'Bare boughs' are branches that are thick with green leaves.",
+   "answer": false,
+   "explanation": "'Bare' means without covering. Bare boughs are branches with no leaves — it is winter in the poem.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q329",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "Who wrote 'The Night is Darkening Round Me'?",
+   "options": [
+    "Emily Dickinson",
+    "Charlotte Brontë",
+    "Emily Brontë",
+    "Christina Rossetti"
+   ],
+   "answer": 2,
+   "explanation": "The poem is signed '—Emily Brontë'.",
+   "source": "book:page2"
+  },
+  {
+   "id": "q330",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "When was Emily Brontë born?",
+   "options": [
+    "30 July 1848",
+    "13 July 1818",
+    "30 June 1881",
+    "30 July 1818"
+   ],
+   "answer": 3,
+   "explanation": "She was born on 30 July 1818. 1848 is the year she died.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q331",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "Where was Emily Brontë born?",
+   "options": [
+    "Yorkshire, England",
+    "London, England",
+    "Dublin, Ireland",
+    "Edinburgh, Scotland"
+   ],
+   "answer": 0,
+   "explanation": "The poet's page says she was born in Yorkshire, England.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q332",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "Which famous novel did Emily Brontë write?",
+   "options": [
+    "Gulliver's Travels",
+    "Wuthering Heights",
+    "Jane Eyre",
+    "Oliver Twist"
+   ],
+   "answer": 1,
+   "explanation": "She wrote powerful poems and the famous novel Wuthering Heights.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q333",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "In which year did Emily Brontë die?",
+   "options": [
+    "1818",
+    "1884",
+    "1848",
+    "1953"
+   ],
+   "answer": 2,
+   "explanation": "She died in 1848. She was born in 1818.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q334",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poet: Emily Brontë",
+   "question": "How did Emily Brontë and her sisters publish their poems?",
+   "options": [
+    "using their real names",
+    "in a school magazine",
+    "as letters to friends",
+    "using pen names"
+   ],
+   "answer": 3,
+   "explanation": "She published her poems with her sisters using pen names — made-up names instead of their real ones.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q335",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "Which landscape inspired Emily Brontë's writing?",
+   "options": [
+    "the wild Yorkshire moors",
+    "the sandy Yorkshire beaches",
+    "the busy London streets",
+    "the snowy Scottish mountains"
+   ],
+   "answer": 0,
+   "explanation": "She grew up near the wild Yorkshire moors, which inspired her writing.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q336",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poet: Emily Brontë",
+   "question": "Where did Emily Brontë live a quiet life?",
+   "options": [
+    "Windsor Castle",
+    "Haworth Parsonage",
+    "Wuthering Heights",
+    "Yorkshire Abbey"
+   ],
+   "answer": 1,
+   "explanation": "She lived a quiet life at Haworth Parsonage. 'Wuthering Heights' is the title of her novel, not her home.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q337",
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Poet: Emily Brontë",
+   "question": "Which themes does Emily Brontë's writing often explore? (Select all that apply.)",
+   "options": [
+    "city life",
+    "loneliness",
+    "sports",
+    "inner strength"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Her writing often explores nature, loneliness, freedom and inner strength — all of which appear in this poem.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q338",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "Emily Brontë loved animals.",
+   "answer": true,
+   "explanation": "The poet's page says she lived a quiet life at Haworth Parsonage and loved animals.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q339",
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Poet: Emily Brontë",
+   "question": "About how old was Emily Brontë when she died?",
+   "options": [
+    "20",
+    "40",
+    "30",
+    "48"
+   ],
+   "answer": 2,
+   "explanation": "She was born in 1818 and died in 1848: 1848 − 1818 = 30 years.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q340",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Poet: Emily Brontë",
+   "question": "Emily Brontë wrote the novel 'Gulliver's Travels'.",
+   "answer": false,
+   "explanation": "Her novel is Wuthering Heights. Gulliver appears in this chapter only in the Literature Reader section.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q341",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Poet: Emily Brontë",
+   "question": "Emily Brontë's work is still admired today.",
+   "answer": true,
+   "explanation": "The poet's page says, 'Her work is still admired today.'",
+   "source": "book:page3"
+  },
+  {
+   "id": "q342",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Poet: Emily Brontë",
+   "question": "The quote 'Whatever our souls are made of, his and mine are the same' comes from Wuthering Heights.",
+   "answer": true,
+   "explanation": "The quote is printed on the poet's page above the title 'Wuthering Heights', her famous novel.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q343",
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Poet: Emily Brontë",
+   "question": "Match each fact about Emily Brontë to what it tells us.",
+   "pairs": [
+    [
+     "1818",
+     "Year of birth"
+    ],
+    [
+     "1848",
+     "Year of death"
+    ],
+    [
+     "Yorkshire",
+     "Place of birth"
+    ],
+    [
+     "Haworth Parsonage",
+     "Her quiet home"
+    ],
+    [
+     "Wuthering Heights",
+     "Her famous novel"
+    ]
+   ],
+   "explanation": "Born in Yorkshire in 1818, she lived at Haworth Parsonage, wrote Wuthering Heights and died in 1848.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q344",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poet: Emily Brontë",
+   "question": "Which quote appears with Emily Brontë's name on the 'Interview the Poet' page?",
+   "options": [
+    "Words paint pictures in the heart.",
+    "Every life deserves kindness.",
+    "Never give up, never give up!",
+    "There is a strength in stillness."
+   ],
+   "answer": 3,
+   "explanation": "The interview page shows the quote 'There is a strength in stillness.' — it fits a speaker who stays firm in a storm.",
+   "source": "book:page13"
+  },
+  {
+   "id": "q345",
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Poet: Emily Brontë",
+   "question": "Emily Brontë published her poems alone, under her own name.",
+   "answer": false,
+   "explanation": "She published her poems together with her sisters, and they used pen names.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q346",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Poet: Emily Brontë",
+   "question": "Which words on the poet's page show how nature inspired her?",
+   "options": [
+    "The wild hills have always spoken to me.",
+    "The busy streets have always called me.",
+    "The calm seas have always carried me.",
+    "The tall towers have always amazed me."
+   ],
+   "answer": 0,
+   "explanation": "The page shows the words 'The wild hills have always spoken to me' beside the note that the moors inspired her writing.",
+   "source": "book:page3"
+  },
+  {
+   "id": "q347",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Literature Reader: Laputa",
+   "question": "In the Literature Reader, what are the people of Laputa highly interested in?",
+   "options": [
+    "painting and poetry",
+    "mathematics and music",
+    "farming and fishing",
+    "cooking and sports"
+   ],
+   "answer": 1,
+   "explanation": "Gulliver finds that the Laputans are highly interested in mathematics and music.",
+   "source": "book:page19"
+  },
+  {
+   "id": "q348",
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Literature Reader: Laputa",
+   "question": "How is the food served to Gulliver in Laputa arranged?",
+   "options": [
+    "in alphabetical order",
+    "in rainbow colours",
+    "in mathematical shapes",
+    "in tall towers"
+   ],
+   "answer": 2,
+   "explanation": "Even the food served to Gulliver is arranged in mathematical shapes.",
+   "source": "book:page19"
+  },
+  {
+   "id": "q349",
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Literature Reader: Laputa",
+   "question": "Why do servants have to remind some Laputans to respond when someone speaks?",
+   "options": [
+    "They are too tired after long journeys",
+    "They are too shy to talk to strangers",
+    "They are too busy cooking their meals",
+    "They are too absorbed in their thoughts"
+   ],
+   "answer": 3,
+   "explanation": "Some Laputans become so absorbed in their thoughts that servants must remind them to pay attention.",
+   "source": "book:page19"
+  },
+  {
+   "id": "q350",
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Literature Reader: Laputa",
+   "question": "The Laputans think so much about mathematics and music that they forget practical things.",
+   "answer": true,
+   "explanation": "Their knowledge takes them so far from everyday life that they forget practical things.",
+   "source": "book:page19"
+  },
+  {
+   "id": "q351",
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Literature Reader: Laputa",
+   "question": "The Laputans always notice everything that is happening around them.",
+   "answer": false,
+   "explanation": "They often FAIL to notice what is happening around them because they are lost in thought.",
+   "source": "book:page19"
+  }
+ ]
+}

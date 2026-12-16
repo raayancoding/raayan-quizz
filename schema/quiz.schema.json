@@ -28,6 +28,19 @@
       "minimum": 0,
       "description": "0 = no timer. The app can still override."
     },
+    "cards": {
+      "type": "array",
+      "description": "Optional concept cards (flashcards) shown as a warm-up before the quiz.",
+      "items": {
+        "type": "object",
+        "required": ["front", "back"],
+        "properties": {
+          "front": { "type": "string" },
+          "back": { "type": "string" },
+          "en": { "type": "object", "description": "English helper for Hindi/Kannada cards.", "properties": { "front": { "type": "string" }, "back": { "type": "string" } } }
+        }
+      }
+    },
     "questions": {
       "type": "array",
       "minItems": 1,
@@ -37,14 +50,14 @@
   "definitions": {
     "question": {
       "type": "object",
-      "required": ["id", "type", "question", "answer", "explanation"],
+      "required": ["id", "type", "question", "explanation"],
       "additionalProperties": true,
       "properties": {
         "id": { "type": "string" },
         "type": {
           "type": "string",
-          "enum": ["single", "multiple", "boolean"],
-          "description": "single = one correct option; multiple = several correct; boolean = true/false."
+          "enum": ["single", "multiple", "boolean", "match", "fill", "order", "hotspot"],
+          "description": "single = one correct option; multiple = several correct; boolean = true/false; match = pair up two columns ('pairs'); fill = fill the ___ blank ('answer' text, optional word bank in 'options'); order = arrange 'items' (listed in the correct order); hotspot = tap the right spot on 'image' ('target')."
         },
         "difficulty": {
           "type": "string",
@@ -59,15 +72,38 @@
         "options": {
           "type": "array",
           "items": { "type": "string" },
-          "description": "Required for single/multiple. Omitted (or ignored) for boolean."
+          "description": "Required for single/multiple. Optional word bank for fill (must contain the answer). Omitted (or ignored) for boolean."
         },
         "answer": {
-          "description": "single/boolean: index (int) OR boolean. multiple: array of indices.",
+          "description": "single: index (int). boolean: true/false. multiple: array of indices. fill: the accepted text (or an array of accepted texts). Not used by match/order/hotspot.",
           "oneOf": [
             { "type": "integer", "minimum": 0 },
             { "type": "boolean" },
-            { "type": "array", "items": { "type": "integer", "minimum": 0 } }
+            { "type": "string" },
+            { "type": "array", "items": { "type": ["integer", "string"] } }
           ]
+        },
+        "pairs": {
+          "type": "array", "minItems": 2,
+          "description": "match: [left, right] pairs in their correct pairing (the app shuffles the right column).",
+          "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "string" } }
+        },
+        "items": { "type": "array", "minItems": 2, "items": { "type": "string" }, "description": "order: the steps in the CORRECT order (the app shuffles them)." },
+        "target": {
+          "type": "object", "required": ["x", "y"],
+          "description": "hotspot: centre and radius of the correct spot, in % of the image width/height.",
+          "properties": { "x": { "type": "number" }, "y": { "type": "number" }, "r": { "type": "number" }, "label": { "type": "string" } }
+        },
+        "en": {
+          "type": "object",
+          "description": "English helper text for Hindi/Kannada questions, shown under the original (same order as the original lists).",
+          "properties": {
+            "question": { "type": "string" },
+            "options": { "type": "array", "items": { "type": "string" } },
+            "pairs": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } },
+            "items": { "type": "array", "items": { "type": "string" } },
+            "explanation": { "type": "string" }
+          }
         },
         "explanation": {
           "type": "string",

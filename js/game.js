@@ -237,14 +237,22 @@
     const trail = el("div", "trail");
     items.forEach((qz, i) => {
       const best = RQ.progress.best[qz.id];
+      const s = RQ.qStats([qz]);
       const paused = !!localStorage.getItem(`raayan-quizz:paused:${qz.id}`);
-      const state = best == null ? (paused ? "paused" : "new") : best >= 90 ? "mastered" : "done";
+      const boss = !!(RQ.progress.bosses || {})[qz.id];
+      const state = s.total && s.seen >= s.total ? (s.rightPct >= 90 ? "mastered" : "done") : paused ? "paused" : s.seen ? "started" : best != null ? "started" : "new";
       const node = el("button", `tnode ${state} ${i % 2 ? "right" : "left"}`);
-      const dot = el("span", "tdot", state === "mastered" ? "⭐" : state === "done" ? "✓" : state === "paused" ? "⏸" : String(i + 1));
+      const dot = el("span", "tdot", boss ? "👑" : state === "mastered" ? "⭐" : state === "done" ? "✓" : state === "paused" ? "⏸" : String(i + 1));
+      dot.style.setProperty("--p", s.pct);
       node.appendChild(dot);
       const lbl = el("span", "tlabel");
       lbl.appendChild(el("strong", null, qz.title));
-      lbl.appendChild(el("span", "muted", best != null ? `Best ${best}% · ${qz.count} Qs` : `${qz.count} questions`));
+      const bits = [s.seen ? `${s.seen}/${s.total} done` : `${qz.count} questions`];
+      if (s.seen && s.left) bits.push(`${s.left} left`);
+      if (best != null) bits.push(`best ${best}%`);
+      lbl.appendChild(el("span", "muted", bits.join(" · ")));
+      const mini = el("span", "tbar"); const mf = el("span", "tbar-fill"); mf.style.width = `${s.pct}%`; const mr = el("span", "tbar-fill right"); mr.style.width = `${s.rightPct}%`;
+      mini.append(mf, mr); lbl.appendChild(mini);
       node.appendChild(lbl);
       const book = RQ.books && RQ.books.bookFor(qz);
       if (book) {
@@ -260,14 +268,17 @@
   }
 
   // ---------------- hooks ----------------
-  RQ.hooks.onAnswer.push((q, right) => {
+  RQ.hooks.onAnswer.push((q, right, session) => {
     const s = g();
     s.today.answered += 1;
     if (right) {
       s.today.correct += 1;
       const d = q.difficulty === "tricky" ? 15 : q.difficulty === "tough" ? 10 : 5;
-      addXp(d);
+      // "Sure!" doubles XP, Fever Mode (5 in a row) doubles it again
+      addXp(d * (session.sure ? 2 : 1) * (session.fever ? 2 : 1));
       if (s.today.correct === DAILY_GOAL) setTimeout(() => toast("🎯 Daily goal reached!", `${DAILY_GOAL} correct answers today — streak safe!`), 300);
+    } else if (session.sure) {
+      s.xp = Math.max(0, s.xp - 5);   // being sure and wrong costs a little
     }
     touchStreak();
     RQ.saveProgress();
@@ -304,7 +315,7 @@
     });
   });
   RQ.trail = renderTrail;
-  RQ.game = { g, levelOf, LEVELS, AVATARS, THEMES, STICKERS, stickerSet, openProfile, get profile() { return profile; } };
+  RQ.game = { g, levelOf, LEVELS, AVATARS, THEMES, STICKERS, stickerSet, openProfile, addXp, toast, avatar, todayKey, get profile() { return profile; } };
 
   applyTheme();
   RQ.ready.then(() => { if (!profile) setTimeout(() => openProfile(true), 400); });

@@ -1,0 +1,2049 @@
+{
+ "schemaVersion": 1,
+ "id": "mathematics-ch77-understanding-decimals",
+ "title": "Understanding Decimals",
+ "subject": "Mathematics",
+ "grade": 4,
+ "sourceDir": "output/Mathematics/77_Understanding-Decimals",
+ "chapter": "77. Understanding Decimals",
+ "topic": "Full Chapter",
+ "description": "Tenths and hundredths, decimal place value and expanded form, reading and writing decimals, number lines, converting between fractions and decimals, comparing and ordering, and adding and subtracting decimals with word problems.",
+ "tags": [
+  "mathematics",
+  "grade4",
+  "decimals",
+  "tenths",
+  "hundredths",
+  "place-value",
+  "fractions",
+  "comparing-decimals",
+  "decimal-addition",
+  "decimal-subtraction"
+ ],
+ "cards": [
+  {
+   "front": "What is a decimal fraction?",
+   "back": "A fraction with denominator 10, 100, 1,000 … It can be written with a decimal point: 3/10 = 0.3, 37/100 = 0.37."
+  },
+  {
+   "front": "What are the two parts of a decimal number?",
+   "back": "Whole number part (left of the point) and decimal part (right of the point). In 23.57: whole part 23, decimal part 57."
+  },
+  {
+   "front": "How are tenths, hundredths and one whole related?",
+   "back": "10 tenths = 1 whole. 10 hundredths = 1 tenth. 100 hundredths = 1 whole. Each place is 10 times smaller as you move right."
+  },
+  {
+   "front": "What is the place value of each digit in 23.57?",
+   "back": "2 tens = 20, 3 ones = 3, 5 tenths = 0.5, 7 hundredths = 0.07."
+  },
+  {
+   "front": "How do you write 5.07 in expanded form?",
+   "back": "Fraction form: 5 + 7/100. Decimal form: 5 + 0.07. The tenths digit is 0, so it adds nothing."
+  },
+  {
+   "front": "How do you read 1.35?",
+   "back": "'One point three five' — digits after the point are read one by one. It is also 'one and thirty-five hundredths'."
+  },
+  {
+   "front": "Do zeros at the right end of a decimal matter?",
+   "back": "No: 0.3 = 0.30 and 2.2 = 2.20. But a zero in the middle does matter: 0.5 is not 0.05."
+  },
+  {
+   "front": "How do you change 8/10, 8/100 and 153/100 into decimals?",
+   "back": "Count the zeros in the denominator: 1 zero → 1 decimal place, 2 zeros → 2 places. 8/10 = 0.8, 8/100 = 0.08, 153/100 = 1.53."
+  },
+  {
+   "front": "How do you change 1/2, 3/4 or 1/5 into a decimal?",
+   "back": "First make the denominator 10 or 100: 1/2 = 5/10 = 0.5, 3/4 = 75/100 = 0.75, 1/5 = 2/10 = 0.2."
+  },
+  {
+   "front": "How do you change a decimal into a fraction?",
+   "back": "Write 1 and as many zeros as decimal places, drop the point, then simplify: 5.6 = 56/10 = 28/5; 0.05 = 5/100 = 1/20."
+  },
+  {
+   "front": "What are like and unlike decimals?",
+   "back": "Like decimals have the same number of decimal places (4.56, 2.35). Add zeros to make unlike decimals like: 0.8 → 0.80."
+  },
+  {
+   "front": "How do you compare 0.4 and 0.35?",
+   "back": "Make like decimals: 0.40 and 0.35. Tenths: 4 > 3, so 0.4 > 0.35. More digits does NOT mean a bigger number."
+  },
+  {
+   "front": "How do you add or subtract decimals?",
+   "back": "Make like decimals, line up the decimal points, add or subtract like whole numbers, put the point in the answer. 16.30 − 7.12 = 9.18."
+  },
+  {
+   "front": "How do decimals sit on a number line?",
+   "back": "Split 0 to 1 into 10 equal parts: each jump is 0.1 (1/10). Split 0 to 0.1 into 10 parts: each jump is 0.01 (1/100)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenths and Hundredths",
+   "question": "A decimal fraction is a fraction whose denominator is …",
+   "options": [
+    "3, 30, 300 and so on",
+    "2, 4, 8, 16 and so on",
+    "10, 100, 1,000 and so on",
+    "5, 50, 500 and so on"
+   ],
+   "answer": 2,
+   "explanation": "The book defines a decimal fraction as a fraction with denominator 10, 100, 1,000 and so on, like 3/10 or 37/100. These can be written with a decimal point: 0.3 and 0.37.",
+   "source": "book:page2",
+   "id": "q1"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenths and Hundredths",
+   "question": "A strip is divided into 10 equal parts and 7 parts are shaded. Which decimal shows the shaded part?",
+   "options": [
+    "0.7",
+    "7.0",
+    "0.3",
+    "0.07"
+   ],
+   "answer": 0,
+   "explanation": "7 out of 10 equal parts is 7/10 = 0.7 (seven tenths). 0.07 would be 7 out of 100, and 0.3 is the unshaded part.",
+   "source": "worksheet WAP-1 Q1c",
+   "id": "q2"
+  },
+  {
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Tenths and Hundredths",
+   "question": "Each picture shows a shaded part of a whole. Match the picture to its decimal.",
+   "pairs": [
+    [
+     "2 of 10 equal slices",
+     "0.2"
+    ],
+    [
+     "65 of 100 small squares",
+     "0.65"
+    ],
+    [
+     "7 of 10 equal parts",
+     "0.7"
+    ],
+    [
+     "6 of 10 equal parts",
+     "0.6"
+    ],
+    [
+     "2 wholes + 15 of 100 squares",
+     "2.15"
+    ]
+   ],
+   "explanation": "2/10 = 0.2, 65/100 = 0.65, 7/10 = 0.7 and 6/10 = 0.6. Two wholes and 15 hundredths is 215/100 = 2.15.",
+   "source": "worksheet WAP-1 Q1",
+   "id": "q3"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenths and Hundredths",
+   "question": "To show 0.5, 0.8 and 0.4 on shapes cut into 10 equal parts, how many parts must be shaded each time?",
+   "options": [
+    "15, 18 and 14 parts",
+    "50, 80 and 40 parts",
+    "5, 2 and 6 parts",
+    "5, 8 and 4 parts"
+   ],
+   "answer": 3,
+   "explanation": "0.5 = 5/10, 0.8 = 8/10 and 0.4 = 4/10. So shade 5, 8 and 4 of the 10 equal parts.",
+   "source": "worksheet WAP-1 Q2",
+   "id": "q4"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Tenths and Hundredths",
+   "question": "The 0 before the decimal point in 0.7 tells us that the number is less than one whole.",
+   "answer": true,
+   "explanation": "0.7 = 7/10, which is less than 1. When a number is less than 1 whole, we write a 0 to the left of the decimal point.",
+   "source": "book:page3",
+   "id": "q5"
+  },
+  {
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Tenths and Hundredths",
+   "question": "One whole is the same as ___ hundredths.",
+   "options": [
+    "1000",
+    "100",
+    "10",
+    "50"
+   ],
+   "answer": "100",
+   "explanation": "10 tenths make 1 whole and 10 hundredths make 1 tenth. So 10 × 10 = 100 hundredths make 1 whole (100/100 = 1).",
+   "source": "book:page6",
+   "id": "q6"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Tenths and Hundredths",
+   "question": "As we move one place to the RIGHT in the place value chart, each place value becomes 10 times bigger.",
+   "answer": false,
+   "explanation": "Moving right makes each place 10 times SMALLER: 1 → 0.1 → 0.01. Places become 10 times bigger only when we move left.",
+   "source": "book:page6",
+   "id": "q7"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Tenths and Hundredths",
+   "question": "Which of these are decimal fractions? (Select all)",
+   "options": [
+    "7/10",
+    "3/8",
+    "45/100",
+    "9/20",
+    "3/1000"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "Decimal fractions have denominator 10, 100, 1,000 …, so 7/10, 45/100 and 3/1000 qualify. 3/8 and 9/20 do not have such a denominator as written.",
+   "source": "book:page2",
+   "id": "q8"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Tenths and Hundredths",
+   "question": "Half of a circle is shaded. Which working correctly changes 1/2 into a decimal?",
+   "options": [
+    "1/2 = 12/10 = 1.2",
+    "1/2 = 1/20 = 0.05",
+    "1/2 = 5/10 = 0.5",
+    "1/2 = 2/10 = 0.2"
+   ],
+   "answer": 2,
+   "explanation": "Multiply top and bottom by 5: 1/2 = (1 × 5)/(2 × 5) = 5/10 = 0.5.",
+   "source": "worksheet MMJ-1 Q4a",
+   "id": "q9"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Tenths and Hundredths",
+   "question": "A pentagon is cut into 5 equal triangles and 3 of them are shaded. Which decimal shows the shaded part?",
+   "options": [
+    "0.6",
+    "3.5",
+    "0.5",
+    "0.3"
+   ],
+   "answer": 0,
+   "explanation": "3 of 5 equal parts is 3/5. Make the denominator 10: 3/5 = 6/10 = 0.6. It is not 0.3 (that would be 3 out of 10) and not 3.5.",
+   "source": "worksheet MMJ-1 Q4b",
+   "id": "q10"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Tenths and Hundredths",
+   "question": "2/10 and 20/100 cover the same amount of a 10 × 10 grid, so 0.2 and 0.20 are equal.",
+   "answer": true,
+   "explanation": "2/10 is 2 full columns = 20 small squares = 20/100. So 0.2 = 0.20: zeros at the extreme right of the decimal part do not change the value.",
+   "source": "book:page10",
+   "id": "q11"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Place Value and Expanded Form",
+   "question": "17.01, 23.98 and 107.70 are written in a place value chart. Which statements are true? (Select all)",
+   "options": [
+    "In 17.01 the tenths digit is 0",
+    "In 23.98 the hundredths digit is 8",
+    "In 107.70 the tens digit is 7",
+    "In 23.98 the ones digit is 2"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "17.01 = 1 ten, 7 ones, 0 tenths, 1 hundredth. 23.98 = 2 tens, 3 ones, 9 tenths, 8 hundredths. 107.70 = 1 hundred, 0 tens, 7 ones, 7 tenths, 0 hundredths, so its tens digit is 0.",
+   "source": "worksheet WAP-2 Q1",
+   "id": "q12"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Place Value and Expanded Form",
+   "question": "In 107.70, which two places hold the digit 7?",
+   "options": [
+    "Tens and tenths",
+    "Ones and tenths",
+    "Tens and hundredths",
+    "Ones and hundredths"
+   ],
+   "answer": 1,
+   "explanation": "107.70 = 1 hundred + 0 tens + 7 ones + 7 tenths + 0 hundredths. The 7s sit on either side of the decimal point: ones and tenths.",
+   "source": "worksheet WAP-2 Q1c",
+   "id": "q13"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Place Value and Expanded Form",
+   "question": "What is the place value of the digit 2 in 2.69?",
+   "options": [
+    "2 hundredths = 0.02",
+    "2 tens = 20",
+    "2 tenths = 0.2",
+    "2 ones = 2"
+   ],
+   "answer": 3,
+   "explanation": "The 2 is just left of the decimal point, in the ones place: 2 × 1 = 2. The 6 is 6 tenths and the 9 is 9 hundredths.",
+   "source": "worksheet MMJ-1 Q1a",
+   "id": "q14"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Place Value and Expanded Form",
+   "question": "In 122.71, what is the place value of the LAST digit, 1?",
+   "options": [
+    "1 hundred",
+    "1 thousandth",
+    "1 tenth",
+    "1 hundredth"
+   ],
+   "answer": 3,
+   "explanation": "After the decimal point come tenths, then hundredths. The 7 is 7 tenths and the last 1 is 1 hundredth = 1/100 = 0.01.",
+   "source": "worksheet MMJ-1 Q1b",
+   "id": "q15"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Place Value and Expanded Form",
+   "question": "What is the place value of the digit 0 in 3.04?",
+   "options": [
+    "0 tenths = 0",
+    "0 ones = 0",
+    "0 tens = 0",
+    "0 hundredths = 0"
+   ],
+   "answer": 0,
+   "explanation": "The first place after the decimal point is the tenths place, so the 0 means 0 tenths. The 4 is the digit in the hundredths place.",
+   "source": "worksheet MMJ-1 Q1c",
+   "id": "q16"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Place Value and Expanded Form",
+   "question": "In 23.25 the digit 2 appears twice. What is the place value of the 2 AFTER the decimal point?",
+   "options": [
+    "2 tens = 20",
+    "2 tenths = 0.2",
+    "2 ones = 2.0",
+    "2 hundredths = 0.02"
+   ],
+   "answer": 1,
+   "explanation": "The first 2 is 2 tens = 20. The 2 right after the decimal point is in the tenths place: 2 × 1/10 = 0.2.",
+   "source": "worksheet MMJ-1 Q1d",
+   "id": "q17"
+  },
+  {
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Place Value and Expanded Form",
+   "question": "13.56 = 1 ten + 3 ones + ___ tenths + 6 hundredths",
+   "options": [
+    "50",
+    "56",
+    "5",
+    "6"
+   ],
+   "answer": "5",
+   "explanation": "13.56 = 10 + 3 + 5/10 + 6/100 = 10 + 3 + 0.5 + 0.06. The digit just after the decimal point, 5, is the tenths digit.",
+   "source": "worksheet MMJ-1 Q3a",
+   "id": "q18"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Place Value and Expanded Form",
+   "question": "Which is the decimal expanded form of 130.07?",
+   "options": [
+    "100 + 3 + 0 + 0.0 + 0.07",
+    "100 + 30 + 7 + 0.0 + 0.00",
+    "100 + 30 + 0 + 0.0 + 0.07",
+    "100 + 30 + 0 + 0.7 + 0.00"
+   ],
+   "answer": 2,
+   "explanation": "130.07 = 1 hundred + 3 tens + 0 ones + 0 tenths + 7 hundredths = 100 + 30 + 0 + 0.0 + 0.07. In fractions: 100 + 30 + 0 + 0/10 + 7/100.",
+   "source": "worksheet MMJ-1 Q3b",
+   "id": "q19"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Place Value and Expanded Form",
+   "question": "Which is the decimal expanded form of 0.05?",
+   "options": [
+    "5 + 0.0 + 0.00",
+    "0 + 0.5 + 0.00",
+    "0 + 0.0 + 0.50",
+    "0 + 0.0 + 0.05"
+   ],
+   "answer": 3,
+   "explanation": "0.05 has 0 ones, 0 tenths and 5 hundredths: 0 + 0/10 + 5/100 = 0 + 0.0 + 0.05. It is read 'five hundredths'.",
+   "source": "worksheet WAP-2 Q2a",
+   "id": "q20"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Place Value and Expanded Form",
+   "question": "Which is the fractional expanded form of 9.56?",
+   "options": [
+    "9 + 5/10 + 6/100",
+    "9 + 5/100 + 6/10",
+    "9 + 6/10 + 5/100",
+    "90 + 5/10 + 6/100"
+   ],
+   "answer": 0,
+   "explanation": "9.56 = 9 ones + 5 tenths + 6 hundredths = 9 + 5/10 + 6/100 (in decimals: 9 + 0.5 + 0.06). It is read 'nine and fifty-six hundredths'.",
+   "source": "worksheet WAP-2 Q2c",
+   "id": "q21"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Place Value and Expanded Form",
+   "question": "200 + 6/100 written in standard form is …",
+   "options": [
+    "20.06",
+    "200.06",
+    "200.60",
+    "206.00"
+   ],
+   "answer": 1,
+   "explanation": "There are no tens, ones or tenths, so write 0 in those places: 2 hundreds, 0 tens, 0 ones, 0 tenths, 6 hundredths = 200.06. 200.60 would mean 6 tenths.",
+   "source": "worksheet WAP-2 Q3f",
+   "id": "q22"
+  },
+  {
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Place Value and Expanded Form",
+   "question": "Match each expanded form to its standard form.",
+   "pairs": [
+    [
+     "400 + 10 + 2 + 5/10",
+     "412.5"
+    ],
+    [
+     "3000 + 5 + 8/10 + 4/100",
+     "3,005.84"
+    ],
+    [
+     "800 + 0.08",
+     "800.08"
+    ],
+    [
+     "70 + 0.2 + 0.03",
+     "70.23"
+    ]
+   ],
+   "explanation": "Put each digit in its place and write 0 for empty places: 412.5; 3,005.84 (0 hundreds, 0 tens); 800.08 (0 tens, 0 ones, 0 tenths); 70.23.",
+   "source": "book:page8",
+   "id": "q23"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Place Value and Expanded Form",
+   "question": "Statement (I): The digit 6 represents 6 hundredths in 4.63. Statement (II): The place value of 3 is greater than the place value of 6 in 4.63. Choose the correct option.",
+   "options": [
+    "(I) is true and (II) is false",
+    "Both (I) and (II) are true",
+    "(I) is false and (II) is true",
+    "Both (I) and (II) are false"
+   ],
+   "answer": 3,
+   "explanation": "In 4.63 the 6 is in the tenths place (0.6), not the hundredths place, so (I) is false. The 3 is worth 0.03, which is smaller than 0.6, so (II) is false too.",
+   "source": "worksheet MMJ-1 Q5",
+   "id": "q24"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Place Value and Expanded Form",
+   "question": "In 8.04, the digit 4 is in the tenths place.",
+   "answer": false,
+   "explanation": "The tenths place comes first after the decimal point and it holds 0. The 4 is in the hundredths place: 4/100 = 0.04.",
+   "source": "book:page11",
+   "id": "q25"
+  },
+  {
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Reading and Writing Decimals",
+   "question": "Match each number name or expanded form to its standard form.",
+   "pairs": [
+    [
+     "Fifteen hundredths",
+     "0.15"
+    ],
+    [
+     "Two and three tenths",
+     "2.3"
+    ],
+    [
+     "Thirteen point three four",
+     "13.34"
+    ],
+    [
+     "Sixty-three point two zero",
+     "63.20"
+    ],
+    [
+     "10 + 7 + 1/10",
+     "17.1"
+    ]
+   ],
+   "explanation": "15/100 = 0.15 and 2 + 3/10 = 2.3. Digits after 'point' are written one by one: 13.34 and 63.20. Lastly 10 + 7 + 0.1 = 17.1.",
+   "source": "worksheet WAP-2 Q3",
+   "id": "q26"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Reading and Writing Decimals",
+   "question": "1.8 written in words is …",
+   "options": [
+    "One and eight tenths",
+    "One and eight hundredths",
+    "Eighteen and one tenth",
+    "Eight and one tenth"
+   ],
+   "answer": 0,
+   "explanation": "1.8 = 1 + 8/10: one whole and eight tenths. 'One and eight hundredths' would be 1.08.",
+   "source": "worksheet WAP-2 Q2b",
+   "id": "q27"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Reading and Writing Decimals",
+   "question": "'Sixteen and twenty-eight hundredths' is the word form of which decimal?",
+   "options": [
+    "1.628",
+    "16.028",
+    "16.28",
+    "60.28"
+   ],
+   "answer": 2,
+   "explanation": "Sixteen is the whole part and 28 hundredths = 28/100 = 0.28. So the number is 16 + 0.28 = 16.28 = 10 + 6 + 0.2 + 0.08.",
+   "source": "worksheet WAP-2 Q2d",
+   "id": "q28"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Reading and Writing Decimals",
+   "question": "How is the decimal 0.01 read?",
+   "options": [
+    "Zero point ten",
+    "Zero point zero one",
+    "Zero point one",
+    "Zero point one zero"
+   ],
+   "answer": 1,
+   "explanation": "Digits are read one at a time: zero, point, zero, one. 0.01 is 1/100, which is one hundredth.",
+   "source": "book:page3",
+   "id": "q29"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Reading and Writing Decimals",
+   "question": "1.35 is read as 'one point thirty-five'.",
+   "answer": false,
+   "explanation": "After the decimal point each digit is read separately, so 1.35 is 'one point three five' (135/100).",
+   "source": "book:page4",
+   "id": "q30"
+  },
+  {
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Reading and Writing Decimals",
+   "question": "232.45 is read as 'two hundred thirty-two and forty-five ___'.",
+   "options": [
+    "hundredths",
+    "ones",
+    "tenths",
+    "thousandths"
+   ],
+   "answer": "hundredths",
+   "explanation": "232.45 = 232 + 4/10 + 5/100 = 232 + 45/100. So it is two hundred thirty-two and forty-five hundredths (or 'two hundred thirty-two point four five').",
+   "source": "book:page8",
+   "id": "q31"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Number Line and Patterns",
+   "question": "The part of a number line between 0 and 1 is divided into 10 equal parts. What is each small part worth?",
+   "options": [
+    "0.01 (one hundredth)",
+    "0.5 (one half)",
+    "1.0 (one whole)",
+    "0.1 (one tenth)"
+   ],
+   "answer": 3,
+   "explanation": "1 whole ÷ 10 = 1/10 = 0.1. The marks are 0.1, 0.2, 0.3 … 0.9, which are 1/10, 2/10, 3/10 … 9/10.",
+   "source": "worksheet WAP-2 Q4",
+   "id": "q32"
+  },
+  {
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Number Line and Patterns",
+   "question": "On a number line from 0 to 1 marked in tenths, the mark for 7/10 has the decimal ___ written above it.",
+   "options": [
+    "0.07",
+    "0.7",
+    "1.7",
+    "7.0"
+   ],
+   "answer": "0.7",
+   "explanation": "Each mark is one tenth more than the last: 1/10 = 0.1, 2/10 = 0.2 … so 7/10 = 0.7.",
+   "source": "worksheet WAP-2 Q4",
+   "id": "q33"
+  },
+  {
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Number Line and Patterns",
+   "question": "These labels are on a number line between 0 and 1. Put them in order from smallest to largest.",
+   "items": [
+    "0.1",
+    "3/10",
+    "0.5",
+    "8/10",
+    "1"
+   ],
+   "explanation": "Change all to tenths: 0.1 = 1/10, 3/10, 0.5 = 5/10, 8/10 and 1 = 10/10. So the order is 0.1, 3/10, 0.5, 8/10, 1.",
+   "source": "worksheet WAP-2 Q4",
+   "id": "q34"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Number Line and Patterns",
+   "question": "Look at the pattern: 23.95; 23.96; 23.97; 23.98; 23.99; … What comes next?",
+   "options": [
+    "23.100",
+    "23.10",
+    "24.00",
+    "24.10"
+   ],
+   "answer": 2,
+   "explanation": "Each step adds 0.01. 23.99 + 0.01 = 24.00, because 99 hundredths + 1 hundredth = 100 hundredths = 1 whole. So after 23.97 come 23.98, 23.99 and 24.00.",
+   "source": "worksheet MMJ-1 Q2a",
+   "id": "q35"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Number Line and Patterns",
+   "question": "Which are the next three decimals? 103.14; 103.15; 103.16; …",
+   "options": [
+    "103.17; 103.18; 103.19",
+    "103.17; 103.27; 103.37",
+    "104.16; 105.16; 106.16",
+    "103.26; 103.36; 103.46"
+   ],
+   "answer": 0,
+   "explanation": "The pattern goes up by 1 hundredth (0.01) each time: 103.17, 103.18, 103.19.",
+   "source": "worksheet MMJ-1 Q2b",
+   "id": "q36"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Number Line and Patterns",
+   "question": "The pattern 2.10; 2.09; 2.08; … goes on. Which are the next three decimals?",
+   "options": [
+    "2.70; 2.60; 2.50",
+    "1.98; 1.88; 1.78",
+    "2.09; 2.10; 2.11",
+    "2.07; 2.06; 2.05"
+   ],
+   "answer": 3,
+   "explanation": "The numbers go DOWN by 1 hundredth (0.01) each time: 2.08 − 0.01 = 2.07, then 2.06, then 2.05.",
+   "source": "worksheet MMJ-1 Q2c",
+   "id": "q37"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Number Line and Patterns",
+   "question": "A number line from 7 to 9 has each whole split into 4 equal jumps of 0.25. The points 7.25, 8.5 and 8.75 are marked. Which statements are true? (Select all)",
+   "options": [
+    "7.25 is one jump after 7",
+    "8.5 is exactly halfway between 8 and 9",
+    "8.75 is closer to 8 than to 9",
+    "8.5 is to the left of 7.25"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Jumps of 0.25 give 7, 7.25, 7.5, 7.75, 8, 8.25, 8.5, 8.75, 9. So 7.25 is the first jump after 7 and 8.5 is halfway between 8 and 9. 8.75 is only one jump before 9, and 8.5 lies to the right of 7.25.",
+   "source": "worksheet MMJ-2 Q5",
+   "id": "q38"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tricky",
+   "topic": "Number Line and Patterns",
+   "question": "Which decimals lie BETWEEN 7.60 and 7.70? (Select all)",
+   "options": [
+    "7.59",
+    "7.61",
+    "7.64",
+    "7.70",
+    "7.71"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Between means more than 7.60 and less than 7.70: that is 7.61 and 7.64. 7.59 is smaller than 7.60, 7.70 is the end point itself and 7.71 is bigger.",
+   "source": "book:page18",
+   "id": "q39"
+  },
+  {
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Fractions and Decimals",
+   "question": "Match each fraction to its decimal.",
+   "pairs": [
+    [
+     "6/10",
+     "0.6"
+    ],
+    [
+     "65/10",
+     "6.5"
+    ],
+    [
+     "5 3/10",
+     "5.3"
+    ],
+    [
+     "11/100",
+     "0.11"
+    ],
+    [
+     "39/100",
+     "0.39"
+    ]
+   ],
+   "explanation": "Tenths give 1 decimal place (6/10 = 0.6, 65/10 = 6.5, 5 3/10 = 5.3). Hundredths give 2 decimal places (11/100 = 0.11, 39/100 = 0.39).",
+   "source": "worksheet WAP-3 Q1a-e",
+   "id": "q40"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Fractions and Decimals",
+   "question": "15 7/100 written as a decimal is …",
+   "options": [
+    "15.70",
+    "157.0",
+    "15.07",
+    "1.507"
+   ],
+   "answer": 2,
+   "explanation": "Hundredths need 2 decimal places, so 7/100 = 0.07 (0 in the tenths place). 15 + 0.07 = 15.07. 15.70 would be 15 7/10.",
+   "source": "worksheet WAP-3 Q1f",
+   "id": "q41"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "17/25 written as a decimal is …",
+   "options": [
+    "0.34",
+    "0.68",
+    "0.25",
+    "0.17"
+   ],
+   "answer": 1,
+   "explanation": "Make the denominator 100: 17/25 = (17 × 4)/(25 × 4) = 68/100 = 0.68.",
+   "source": "worksheet WAP-3 Q1g",
+   "id": "q42"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "9/5 written as a decimal is …",
+   "options": [
+    "0.9",
+    "1.8",
+    "4.5",
+    "9.5"
+   ],
+   "answer": 1,
+   "explanation": "9/5 = (9 × 2)/(5 × 2) = 18/10 = 1.8. The fraction bar is not a decimal point, so the answer is not 9.5.",
+   "source": "worksheet WAP-3 Q1h",
+   "id": "q43"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Fractions and Decimals",
+   "question": "3 1/4 written as a decimal is …",
+   "options": [
+    "3.25",
+    "3.75",
+    "3.40",
+    "3.14"
+   ],
+   "answer": 0,
+   "explanation": "1/4 = 25/100 = 0.25, so 3 1/4 = 3 25/100 = 3.25. Writing 3.14 only copies the digits of the fraction.",
+   "source": "worksheet WAP-3 Q1i",
+   "id": "q44"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Fractions and Decimals",
+   "question": "Which pair of conversions is correct?",
+   "options": [
+    "0.3 = 3/100 and 0.03 = 3/10",
+    "0.3 = 30/10 and 0.03 = 3/100",
+    "0.3 = 3/10 and 0.03 = 3/100",
+    "0.3 = 3/10 and 0.03 = 30/100"
+   ],
+   "answer": 2,
+   "explanation": "One decimal place means tenths: 0.3 = 3/10. Two decimal places mean hundredths: 0.03 = 3/100.",
+   "source": "worksheet WAP-3 Q2a-b",
+   "id": "q45"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "3.2 as a fraction in its simplest form is …",
+   "options": [
+    "3/2",
+    "8/25",
+    "32/5",
+    "16/5"
+   ],
+   "answer": 3,
+   "explanation": "3.2 = 32/10. Divide top and bottom by 2: 32/10 = 16/5.",
+   "source": "worksheet WAP-3 Q2c",
+   "id": "q46"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Fractions and Decimals",
+   "question": "7.37 written as a fraction is …",
+   "options": [
+    "737/1000",
+    "73/700",
+    "737/100",
+    "737/10"
+   ],
+   "answer": 2,
+   "explanation": "Two digits after the decimal point means the denominator is 100. Remove the point for the numerator: 737/100. It cannot be reduced.",
+   "source": "worksheet WAP-3 Q2d",
+   "id": "q47"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Fractions and Decimals",
+   "question": "71.25 as a fraction in its simplest form is …",
+   "options": [
+    "285/4",
+    "285/40",
+    "71/25",
+    "7125/10"
+   ],
+   "answer": 0,
+   "explanation": "71.25 = 7125/100. Divide top and bottom by 25: 7125 ÷ 25 = 285 and 100 ÷ 25 = 4, so the answer is 285/4.",
+   "source": "worksheet WAP-3 Q2e",
+   "id": "q48"
+  },
+  {
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "12.04 = 1204/100 = ___ in its simplest form.",
+   "options": [
+    "301/50",
+    "301/25",
+    "124/10",
+    "602/25"
+   ],
+   "answer": "301/25",
+   "explanation": "Divide top and bottom of 1204/100 by 4: 1204 ÷ 4 = 301 and 100 ÷ 4 = 25. So 12.04 = 301/25.",
+   "source": "worksheet WAP-3 Q2f",
+   "id": "q49"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "Which of these statements are TRUE? (Select all)",
+   "options": [
+    "7/10 = 0.7",
+    "0.03 = 30/100",
+    "5/2 = 2.5",
+    "0.30 = 0.3"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "7/10 = 0.7 is true. 0.03 = 3/100, not 30/100 (30/100 is 0.30). 5/2 = 25/10 = 2.5 is true. 0.30 = 0.3 is true because zeros at the right end do not change the value.",
+   "source": "worksheet MMJ-2 Q1",
+   "id": "q50"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "Riya changed a fraction into a decimal by making its denominator 100 with equivalent fractions. Option (I): 4/7. Option (II): 4/8. Which could have been her fraction?",
+   "options": [
+    "Only (I), which is 4/7",
+    "Both (I) and (II) work",
+    "Neither (I) nor (II)",
+    "Only (II), which is 4/8"
+   ],
+   "answer": 3,
+   "explanation": "4/8 = 1/2 = 50/100 = 0.5, so (II) works. 7 does not divide 100 exactly, so 4/7 cannot get the denominator 100. (I) is false and (II) is true.",
+   "source": "worksheet MMJ-2 Q2",
+   "id": "q51"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Fractions and Decimals",
+   "question": "Ishaan says 1/5 = 0.5, because the fraction bar can simply be replaced by a decimal point. He is correct.",
+   "answer": false,
+   "explanation": "1/5 = 2/10 = 0.2, not 0.5. The fraction bar is not a decimal point: first make the denominator 10 or 100.",
+   "source": "worksheet MMJ-2 Q3",
+   "id": "q52"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "Statement (I): Aarav had ₹10 and used ₹6; the fraction of money used, as a decimal, is 0.6. Statement (II): Meera had ₹100 and used ₹60; the fraction of money used, as a decimal, is 0.6. Choose the correct option.",
+   "options": [
+    "Both (I) and (II) are false",
+    "(I) is true and (II) is false",
+    "(I) is false and (II) is true",
+    "Both (I) and (II) are true"
+   ],
+   "answer": 3,
+   "explanation": "Aarav used 6/10 = 0.6. Meera used 60/100 = 0.60 = 0.6. Both statements are true.",
+   "source": "worksheet MMJ-2 Q4",
+   "id": "q53"
+  },
+  {
+   "type": "match",
+   "difficulty": "simple",
+   "topic": "Fractions and Decimals",
+   "question": "Fraction strips show these fractions. Match each one to its decimal.",
+   "pairs": [
+    [
+     "1/2",
+     "0.5"
+    ],
+    [
+     "1/4",
+     "0.25"
+    ],
+    [
+     "1/5",
+     "0.2"
+    ],
+    [
+     "3/4",
+     "0.75"
+    ]
+   ],
+   "explanation": "1/2 = 5/10 = 0.5; 1/4 = 25/100 = 0.25; 1/5 = 2/10 = 0.2; 3/4 = 75/100 = 0.75.",
+   "source": "worksheet MMJ-4 Q6; book:page13",
+   "id": "q54"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Fractions and Decimals",
+   "question": "3 1/2 written as a decimal is 3.05.",
+   "answer": false,
+   "explanation": "1/2 = 5/10 = 0.5, so 3 1/2 = 3.5. The decimal 3.05 means 3 and 5 hundredths (3 5/100).",
+   "source": "book:page14",
+   "id": "q55"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tough",
+   "topic": "Fractions and Decimals",
+   "question": "3/20 written as a decimal is 0.15.",
+   "answer": true,
+   "explanation": "3/20 = (3 × 5)/(20 × 5) = 15/100 = 0.15, so the statement is true.",
+   "source": "book:page14",
+   "id": "q56"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tricky",
+   "topic": "Fractions and Decimals",
+   "question": "Which of these are equal to 2.5? (Select all)",
+   "options": [
+    "5/2",
+    "25/100",
+    "2 5/10",
+    "2.05"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "5/2 = 25/10 = 2.5 and 2 5/10 = 2.5. But 25/100 = 0.25, and 2.05 is 2 and 5 hundredths.",
+   "source": "practice; book:page13",
+   "id": "q57"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Like decimals are decimals that have …",
+   "options": [
+    "the same value as each other",
+    "the same digits after the point",
+    "the same number of decimal places",
+    "the same whole number part"
+   ],
+   "answer": 2,
+   "explanation": "Like decimals have the same number of digits after the decimal point, e.g. 4.56, 2.35 and 7.89 (2 places each). 7.45 and 0.2 are unlike decimals.",
+   "source": "book:page16",
+   "id": "q58"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Comparing and Ordering",
+   "question": "Weights (kg): Aarav 31.25, Meera 31.8, Riya 30.95, Kabir 31.08, Anaya 30.8. Which two weights are like decimals with ONE decimal place?",
+   "options": [
+    "Aarav and Kabir",
+    "Meera and Anaya",
+    "Meera and Kabir",
+    "Riya and Anaya"
+   ],
+   "answer": 1,
+   "explanation": "31.8 (Meera) and 30.8 (Anaya) each have one digit after the decimal point. The other three weights have two decimal places.",
+   "source": "worksheet MMJ-3 Q4b",
+   "id": "q59"
+  },
+  {
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Choose the sign: 3.66 ___ 3.6",
+   "options": [
+    "<",
+    ">",
+    "="
+   ],
+   "answer": ">",
+   "explanation": "Write 3.6 as 3.60. Ones and tenths are equal (3 and 6). In the hundredths place 6 > 0, so 3.66 > 3.60.",
+   "source": "worksheet WAP-4 Q1a",
+   "id": "q60"
+  },
+  {
+   "type": "fill",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "Choose the sign: 0.5 ___ 0.55",
+   "options": [
+    "<",
+    "=",
+    ">"
+   ],
+   "answer": "<",
+   "explanation": "Write 0.5 as 0.50. Tenths are equal (5 and 5). In the hundredths place 0 < 5, so 0.50 < 0.55.",
+   "source": "worksheet WAP-4 Q1d",
+   "id": "q61"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Comparing and Ordering",
+   "question": "Which comparisons are TRUE? (Select all)",
+   "options": [
+    "7.26 < 7.29",
+    "22.16 < 22.06",
+    "132.09 > 113.89",
+    "9.89 > 9.90"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "7.26 < 7.29 (hundredths 6 < 9) is true. 22.16 > 22.06 (tenths 1 > 0), so the second is wrong. 132.09 > 113.89 (whole part 132 > 113) is true. 9.89 < 9.90 (tenths 8 < 9), so the last is wrong.",
+   "source": "worksheet WAP-4 Q1b,c,e,f",
+   "id": "q62"
+  },
+  {
+   "type": "order",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Arrange 9.02, 15.1, 2.88, 2.56 and 0.9 in ascending order (smallest to largest).",
+   "items": [
+    "0.9",
+    "2.56",
+    "2.88",
+    "9.02",
+    "15.1"
+   ],
+   "explanation": "Compare whole parts first: 0 < 2 < 9 < 15. For 2.56 and 2.88 compare tenths: 5 < 8. So 0.9 < 2.56 < 2.88 < 9.02 < 15.1.",
+   "source": "worksheet WAP-4 Q2a",
+   "id": "q63"
+  },
+  {
+   "type": "order",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "Arrange 3.15, 0.62, 7 and 7.05 in ascending order (smallest to largest).",
+   "items": [
+    "0.62",
+    "3.15",
+    "7",
+    "7.05"
+   ],
+   "explanation": "Write 7 as 7.00. Whole parts: 0 < 3 < 7. Then 7.00 < 7.05 (hundredths 0 < 5). Order: 0.62 < 3.15 < 7 < 7.05.",
+   "source": "worksheet WAP-4 Q2b",
+   "id": "q64"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Comparing and Ordering",
+   "question": "Which shows 10.4, 10.26 and 10.31 in ascending order?",
+   "options": [
+    "10.26 < 10.31 < 10.4",
+    "10.26 < 10.4 < 10.31",
+    "10.31 < 10.26 < 10.4",
+    "10.4 < 10.26 < 10.31"
+   ],
+   "answer": 0,
+   "explanation": "Make like decimals: 10.40, 10.26, 10.31. Tenths: 2 < 3 < 4, so 10.26 < 10.31 < 10.40. 10.4 is not the smallest just because it has fewer digits.",
+   "source": "worksheet WAP-4 Q2c",
+   "id": "q65"
+  },
+  {
+   "type": "order",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "Arrange 8.13, 8.31 and 8.013 in descending order (largest to smallest).",
+   "items": [
+    "8.31",
+    "8.13",
+    "8.013"
+   ],
+   "explanation": "All have 8 ones, so compare tenths: 3 > 1 > 0. So 8.31 > 8.13 > 8.013. The number with the most digits (8.013) is actually the smallest.",
+   "source": "worksheet WAP-4 Q3a",
+   "id": "q66"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Comparing and Ordering",
+   "question": "Which shows 60.21, 60.7, 60.71 and 60.07 in descending order?",
+   "options": [
+    "60.71 > 60.7 > 60.21 > 60.07",
+    "60.7 > 60.71 > 60.21 > 60.07",
+    "60.71 > 60.21 > 60.07 > 60.7",
+    "60.71 > 60.7 > 60.07 > 60.21"
+   ],
+   "answer": 0,
+   "explanation": "Write 60.7 as 60.70. Tenths are 7, 7, 2 and 0. Between 60.71 and 60.70, hundredths 1 > 0. So 60.71 > 60.7 > 60.21 > 60.07.",
+   "source": "worksheet WAP-4 Q3b",
+   "id": "q67"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Which shows 0.73, 0.32 and 0.37 in descending order?",
+   "options": [
+    "0.37 > 0.73 > 0.32",
+    "0.73 > 0.37 > 0.32",
+    "0.32 > 0.37 > 0.73",
+    "0.73 > 0.32 > 0.37"
+   ],
+   "answer": 1,
+   "explanation": "Tenths first: 7 is the largest, so 0.73 comes first. 0.37 and 0.32 both have 3 tenths; hundredths 7 > 2. So 0.73 > 0.37 > 0.32.",
+   "source": "worksheet WAP-4 Q3c",
+   "id": "q68"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Pick the SMALLEST of 13.01, 13.13, 13.10 and the LARGEST of 94.02, 94.12, 94.13, 94.20. Which pair is right?",
+   "options": [
+    "13.01 and 94.13",
+    "13.10 and 94.20",
+    "13.01 and 94.20",
+    "13.10 and 94.13"
+   ],
+   "answer": 2,
+   "explanation": "Smallest: the tenths are 0, 1 and 1, so 13.01 is smallest. Largest: the tenths are 0, 1, 1 and 2, so 94.20 is largest (2 tenths beats 94.13, even though 13 looks bigger than 2).",
+   "source": "worksheet MMJ-3 Q1-2",
+   "id": "q69"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Kimaya ran a lap in 38.19 seconds and Saara took 38.90 seconds. Who took LESS time?",
+   "options": [
+    "Saara, as 38.9 < 38.19",
+    "Kimaya, as 38.19 > 38.90",
+    "Saara, as 38.90 < 38.19",
+    "Kimaya, as 38.19 < 38.90"
+   ],
+   "answer": 3,
+   "explanation": "The whole parts are equal (38). Tenths: 1 < 9, so 38.19 < 38.90. Kimaya took less time.",
+   "source": "worksheet MMJ-3 Q3",
+   "id": "q70"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Comparing and Ordering",
+   "question": "Aarav weighs 31.25 kg and Kabir weighs 31.08 kg. Who is heavier, and which place decides it?",
+   "options": [
+    "Kabir — hundredths: 8 > 5",
+    "Kabir — tenths: 8 > 2",
+    "Aarav — ones: 31 > 30",
+    "Aarav — tenths: 2 > 0"
+   ],
+   "answer": 3,
+   "explanation": "Both have 31 as the whole part. Compare tenths: 31.25 has 2 tenths and 31.08 has 0 tenths. 2 > 0, so 31.25 > 31.08 and Aarav is heavier.",
+   "source": "worksheet MMJ-3 Q4a",
+   "id": "q71"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Riya weighs 30.95 kg, Kabir 31.08 kg and Aarav 31.25 kg. Which is the correct descending order?",
+   "options": [
+    "31.25 > 30.95 > 31.08",
+    "31.25 > 31.08 > 30.95",
+    "30.95 > 31.25 > 31.08",
+    "31.08 > 31.25 > 30.95"
+   ],
+   "answer": 1,
+   "explanation": "30.95 has the smallest whole part (30), so it is last. For 31.25 and 31.08 compare tenths: 2 > 0. So 31.25 > 31.08 > 30.95.",
+   "source": "worksheet MMJ-3 Q4c",
+   "id": "q72"
+  },
+  {
+   "type": "order",
+   "difficulty": "tough",
+   "topic": "Comparing and Ordering",
+   "question": "Five students were weighed at the health check-up. Arrange them from lightest to heaviest.",
+   "items": [
+    "Anaya (30.8 kg)",
+    "Riya (30.95 kg)",
+    "Kabir (31.08 kg)",
+    "Aarav (31.25 kg)",
+    "Meera (31.8 kg)"
+   ],
+   "explanation": "Make like decimals: 30.80, 30.95, 31.08, 31.25, 31.80. So 30.8 < 30.95 < 31.08 < 31.25 < 31.8.",
+   "source": "worksheet MMJ-3 Q4d",
+   "id": "q73"
+  },
+  {
+   "type": "multiple",
+   "difficulty": "tough",
+   "topic": "Comparing and Ordering",
+   "question": "Weights (kg): Aarav 31.25, Meera 31.8, Riya 30.95, Kabir 31.08, Anaya 30.8. Which students weigh between 31.0 kg and 31.9 kg? (Select all)",
+   "options": [
+    "Aarav",
+    "Meera",
+    "Riya",
+    "Kabir",
+    "Anaya"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanation": "31.25, 31.8 and 31.08 all have 31 as the whole part, so they lie between 31.0 and 31.9. Riya (30.95) and Anaya (30.8) are below 31.0.",
+   "source": "worksheet MMJ-3 Q4e",
+   "id": "q74"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "Kabir weighs 31.08 kg. Between which two consecutive whole numbers does his weight lie?",
+   "options": [
+    "31 and 32",
+    "30 and 31",
+    "32 and 33",
+    "29 and 30"
+   ],
+   "answer": 0,
+   "explanation": "31.08 is a little more than 31 and less than 32, so it lies between 31 and 32.",
+   "source": "worksheet MMJ-3 Q4f",
+   "id": "q75"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "Aarav weighs 31.25 kg. Between which two consecutive TENTHS does his weight lie?",
+   "options": [
+    "31.5 and 31.6",
+    "31.1 and 31.2",
+    "31.2 and 31.3",
+    "31.3 and 31.4"
+   ],
+   "answer": 2,
+   "explanation": "31.25 has 2 tenths and 5 hundredths more. So it is past 31.2 (= 31.20) but before 31.3 (= 31.30).",
+   "source": "worksheet MMJ-3 Q4g",
+   "id": "q76"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "The five weights are 31.25, 31.8, 30.95, 31.08 and 30.8 kg. Between which two whole numbers do ALL of them lie?",
+   "options": [
+    "29 and 31",
+    "31 and 32",
+    "30 and 32",
+    "30 and 31"
+   ],
+   "answer": 2,
+   "explanation": "The lightest is 30.8 (more than 30) and the heaviest is 31.8 (less than 32). So all the weights lie between 30 and 32.",
+   "source": "worksheet MMJ-3 Q4h",
+   "id": "q77"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "Option (I): 5.7 > 5.70. Option (II): 6.0 > 6.05. Choose the correct option.",
+   "options": [
+    "Both (I) and (II) are true",
+    "Both (I) and (II) are false",
+    "(I) is false and (II) is true",
+    "(I) is true and (II) is false"
+   ],
+   "answer": 1,
+   "explanation": "5.7 = 5.70 (a zero at the right end changes nothing), so (I) is false. 6.0 = 6.00 and 6.00 < 6.05, so (II) is false as well.",
+   "source": "worksheet MMJ-3 Q5",
+   "id": "q78"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Comparing and Ordering",
+   "question": "9.2 is greater than 8.99, because 9 ones is more than 8 ones.",
+   "answer": true,
+   "explanation": "When the whole number parts differ, the number with the bigger whole part is greater, whatever comes after the point. 9 > 8, so 9.2 > 8.99.",
+   "source": "book:page16",
+   "id": "q79"
+  },
+  {
+   "type": "order",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "Arrange 10.03, 1.30, 10.3 and 1.33 in ascending order (smallest to largest).",
+   "items": [
+    "1.30",
+    "1.33",
+    "10.03",
+    "10.3"
+   ],
+   "explanation": "Whole part 1 comes before whole part 10. Then 1.30 < 1.33 (hundredths 0 < 3) and 10.03 < 10.30 (tenths 0 < 3). So 1.30 < 1.33 < 10.03 < 10.3.",
+   "source": "book:page17",
+   "id": "q80"
+  },
+  {
+   "type": "order",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "Insect weights: grasshopper 0.16 g, beetle 0.3 g, caterpillar 0.28 g, ladybird 0.1 g, dragonfly 0.24 g. Arrange the insects from lightest to heaviest.",
+   "items": [
+    "Ladybird (0.1 g)",
+    "Grasshopper (0.16 g)",
+    "Dragonfly (0.24 g)",
+    "Caterpillar (0.28 g)",
+    "Beetle (0.3 g)"
+   ],
+   "explanation": "Make like decimals: 0.10, 0.16, 0.24, 0.28, 0.30. So ladybird < grasshopper < dragonfly < caterpillar < beetle. The beetle (0.3) is heaviest even though it shows only one decimal digit.",
+   "source": "book:page18",
+   "id": "q81"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Comparing and Ordering",
+   "question": "8.09 is greater than 8.6 because it has more digits after the decimal point.",
+   "answer": false,
+   "explanation": "Compare digit by digit from the tenths place: 8.6 has 6 tenths and 8.09 has 0 tenths, so 8.6 > 8.09. More digits does not mean a bigger number.",
+   "source": "book:page18",
+   "id": "q82"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Addition and Subtraction",
+   "question": "6.03 + 2.31 = ?",
+   "options": [
+    "8.43",
+    "9.34",
+    "8.04",
+    "8.34"
+   ],
+   "answer": 3,
+   "explanation": "Line up the decimal points. Hundredths: 3 + 1 = 4. Tenths: 0 + 3 = 3. Ones: 6 + 2 = 8. Answer 8.34.",
+   "source": "worksheet WAP-5 Q1a",
+   "id": "q83"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "5.78 + 11.24 = ?",
+   "options": [
+    "17.02",
+    "16.92",
+    "16.02",
+    "17.12"
+   ],
+   "answer": 0,
+   "explanation": "Hundredths: 8 + 4 = 12, write 2 and carry 1. Tenths: 7 + 2 + 1 = 10, write 0 and carry 1. Ones: 5 + 1 + 1 = 7 and tens: 1. Answer 17.02.",
+   "source": "worksheet WAP-5 Q1b",
+   "id": "q84"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Addition and Subtraction",
+   "question": "111.26 + 123.7 = ?",
+   "options": [
+    "234.96",
+    "235.96",
+    "123.63",
+    "234.33"
+   ],
+   "answer": 0,
+   "explanation": "Write 123.7 as 123.70 so the points line up: 111.26 + 123.70 = 234.96. Lining up the last digits instead (111.26 + 12.37) gives the wrong answer 123.63.",
+   "source": "worksheet WAP-5 Q1c",
+   "id": "q85"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Addition and Subtraction",
+   "question": "9.7 − 3.7 = ?",
+   "options": [
+    "6.4",
+    "6.0",
+    "5.0",
+    "6.7"
+   ],
+   "answer": 1,
+   "explanation": "Tenths: 7 − 7 = 0. Ones: 9 − 3 = 6. So the answer is 6.0, which is the same as 6.",
+   "source": "worksheet WAP-5 Q2a",
+   "id": "q86"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Addition and Subtraction",
+   "question": "16.3 − 7.12 = ?",
+   "options": [
+    "9.28",
+    "8.18",
+    "9.18",
+    "9.22"
+   ],
+   "answer": 2,
+   "explanation": "Write 16.3 as 16.30. Hundredths: regroup, 10 − 2 = 8. Tenths: 2 − 1 = 1. Whole part: 16 − 7 = 9. Answer 9.18. (9.22 comes from wrongly doing 2 − 0 in the hundredths.)",
+   "source": "worksheet WAP-5 Q2b",
+   "id": "q87"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "107.9 − 29.62 = ?",
+   "options": [
+    "88.28",
+    "78.32",
+    "77.28",
+    "78.28"
+   ],
+   "answer": 3,
+   "explanation": "Write 107.9 as 107.90. Hundredths: regroup, 10 − 2 = 8. Tenths: 8 − 6 = 2. Whole part: 107 − 29 = 78. Answer 78.28.",
+   "source": "worksheet WAP-5 Q2c",
+   "id": "q88"
+  },
+  {
+   "type": "fill",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "5.65 + ___ = 10.0",
+   "options": [
+    "5.45",
+    "4.35",
+    "5.35",
+    "4.45"
+   ],
+   "answer": "4.35",
+   "explanation": "Find the missing part by subtracting: 10.00 − 5.65 = 4.35. Check: 5.65 + 4.35 = 10.00.",
+   "source": "worksheet WAP-5 Q3a",
+   "id": "q89"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Addition and Subtraction",
+   "question": "2.3 − ? = 1.2. What is the missing number?",
+   "options": [
+    "0.9",
+    "3.5",
+    "1.5",
+    "1.1"
+   ],
+   "answer": 3,
+   "explanation": "Missing number = 2.3 − 1.2 = 1.1. Check: 2.3 − 1.1 = 1.2.",
+   "source": "worksheet WAP-5 Q3b",
+   "id": "q90"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "21.25 + ? = 32.35. What is the missing number?",
+   "options": [
+    "10.10",
+    "53.60",
+    "11.10",
+    "11.01"
+   ],
+   "answer": 2,
+   "explanation": "Subtract: 32.35 − 21.25 = 11.10, which is the same as 11.1. Check: 21.25 + 11.10 = 32.35.",
+   "source": "worksheet WAP-5 Q3c",
+   "id": "q91"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Addition and Subtraction",
+   "question": "In the number sentence '? − 0 = 5.8', the missing number is 5.8.",
+   "answer": true,
+   "explanation": "Subtracting 0 leaves a number unchanged, so 5.8 − 0 = 5.8.",
+   "source": "worksheet WAP-5 Q3d",
+   "id": "q92"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "6,435.85 + 1,529.18 + 854.23 = ?",
+   "options": [
+    "8,819.26",
+    "8,809.26",
+    "8,719.26",
+    "8,819.16"
+   ],
+   "answer": 0,
+   "explanation": "Hundredths: 5 + 8 + 3 = 16, write 6 and carry 1. Tenths: 8 + 1 + 2 + 1 = 12, write 2 and carry 1. Whole part: 6,435 + 1,529 + 854 + 1 = 8,819. Answer 8,819.26.",
+   "source": "worksheet MMJ-4 Q1a",
+   "id": "q93"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "9,160.60 − 2,370.70 = ?",
+   "options": [
+    "6,789.90",
+    "6,889.90",
+    "6,790.10",
+    "7,210.10"
+   ],
+   "answer": 0,
+   "explanation": "Tenths: 6 − 7 needs regrouping, 16 − 7 = 9. Whole part: 9,159 − 2,370 = 6,789. Answer 6,789.90. (7,210.10 comes from always taking the smaller digit from the bigger one.)",
+   "source": "worksheet MMJ-4 Q1b",
+   "id": "q94"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "Statement (I): The sum of 0.7 and 0.3 is 1. Statement (II): The sum of 0.70 and 0.30 is 1. Choose the correct option.",
+   "options": [
+    "(I) is false and (II) is true",
+    "(I) is true and (II) is false",
+    "Both (I) and (II) are false",
+    "Both (I) and (II) are true"
+   ],
+   "answer": 3,
+   "explanation": "7 tenths + 3 tenths = 10 tenths = 1. Also 70 hundredths + 30 hundredths = 100 hundredths = 1. Both are true, since 0.70 = 0.7 and 0.30 = 0.3.",
+   "source": "worksheet MMJ-4 Q4",
+   "id": "q95"
+  },
+  {
+   "type": "order",
+   "difficulty": "simple",
+   "topic": "Addition and Subtraction",
+   "question": "Put the steps of the column method for adding or subtracting decimals in the right order (first step to last step).",
+   "items": [
+    "Convert the decimals to like decimals",
+    "Write the numbers with decimal points aligned",
+    "Add or subtract as with whole numbers",
+    "Place the decimal point in the answer"
+   ],
+   "explanation": "Step 1: make like decimals. Step 2: write the numbers one below the other with the decimal points aligned. Step 3: add or subtract like whole numbers. Step 4: place the decimal point in the answer directly below the others.",
+   "source": "book:page20",
+   "id": "q96"
+  },
+  {
+   "type": "fill",
+   "difficulty": "tricky",
+   "topic": "Addition and Subtraction",
+   "question": "12.5 + 2.5 + 7.05 = ___",
+   "options": [
+    "21.05",
+    "22.50",
+    "22.05",
+    "22.55"
+   ],
+   "answer": "22.05",
+   "explanation": "Make like decimals: 12.50 + 2.50 + 7.05. Hundredths: 0 + 0 + 5 = 5. Tenths: 5 + 5 + 0 = 10, write 0 and carry 1. Whole part: 12 + 2 + 7 + 1 = 22. Answer 22.05.",
+   "source": "book:page21",
+   "id": "q97"
+  },
+  {
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Addition and Subtraction",
+   "question": "Match each number sentence to its missing number.",
+   "pairs": [
+    [
+     "0.65 + ? = 1.0",
+     "0.35"
+    ],
+    [
+     "12.3 − ? = 7.4",
+     "4.9"
+    ],
+    [
+     "2.35 + ? = 2.35",
+     "0"
+    ],
+    [
+     "? − 11.3 = 8.5",
+     "19.8"
+    ]
+   ],
+   "explanation": "1.00 − 0.65 = 0.35 and 12.3 − 7.4 = 4.9. Adding 0 changes nothing, so the third is 0. For the last, 8.5 + 11.3 = 19.8.",
+   "source": "book:page22",
+   "id": "q98"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "tricky",
+   "topic": "Addition and Subtraction",
+   "question": "0.7 + 0.3 = 0.10",
+   "answer": false,
+   "explanation": "7 tenths + 3 tenths = 10 tenths = 1 whole, so 0.7 + 0.3 = 1.0. The regrouped 1 goes to the ones place, not after the decimal point.",
+   "source": "book:page25",
+   "id": "q99"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Addition and Subtraction",
+   "question": "To add 20.25 and 75.5 in columns, we first write 75.5 as 75.50 so that the decimal points line up.",
+   "answer": true,
+   "explanation": "Making like decimals (20.25 and 75.50) keeps tenths under tenths and hundredths under hundredths. Then 20.25 + 75.50 = 95.75.",
+   "source": "book:page21",
+   "id": "q100"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Word Problems",
+   "question": "Reema had 52.5 g of butter. She needed 6.9 g more to complete her recipe. How much butter did she need altogether?",
+   "options": [
+    "45.6 g",
+    "59.4 g",
+    "60.4 g",
+    "58.4 g"
+   ],
+   "answer": 1,
+   "explanation": "Add: 52.5 + 6.9. Tenths: 5 + 9 = 14, write 4 and carry 1. Whole part: 52 + 6 + 1 = 59. She needed 59.4 g.",
+   "source": "worksheet WAP-5 Q4",
+   "id": "q101"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Word Problems",
+   "question": "The luggage limit on a flight is 25 kg. Neeta's luggage weighed 16.7 kg. How much below the limit is her luggage?",
+   "options": [
+    "8.3 kg",
+    "7.3 kg",
+    "9.3 kg",
+    "9.7 kg"
+   ],
+   "answer": 0,
+   "explanation": "Subtract: 25.0 − 16.7. Tenths: regroup, 10 − 7 = 3. Whole part: 24 − 16 = 8. Her luggage is 8.3 kg below the limit.",
+   "source": "worksheet WAP-5 Q5",
+   "id": "q102"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Word Problems",
+   "question": "Two models at a science exhibition are 2.85 m and 1.9 m tall. What is their total height?",
+   "options": [
+    "3.04 m",
+    "4.75 m",
+    "4.65 m",
+    "0.95 m"
+   ],
+   "answer": 1,
+   "explanation": "Write 1.9 as 1.90: 2.85 + 1.90 = 4.75 m. (3.04 comes from wrongly lining up 2.85 + 0.19.)",
+   "source": "worksheet MMJ-4 Q2a",
+   "id": "q103"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Word Problems",
+   "question": "The first model is 2.85 m tall and the second model is 1.9 m tall. How much taller is the first model?",
+   "options": [
+    "2.66 m",
+    "1.05 m",
+    "1.95 m",
+    "0.95 m"
+   ],
+   "answer": 3,
+   "explanation": "2.85 − 1.90. Hundredths: 5 − 0 = 5. Tenths: 8 − 9 needs regrouping, 18 − 9 = 9. Ones: 1 − 1 = 0. The first model is 0.95 m taller.",
+   "source": "worksheet MMJ-4 Q2b",
+   "id": "q104"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Word Problems",
+   "question": "A ribbon was 6.5 m long. Meera used 2.75 m of it for classroom decoration. What length of ribbon remains?",
+   "options": [
+    "3.85 m",
+    "9.25 m",
+    "3.75 m",
+    "4.25 m"
+   ],
+   "answer": 2,
+   "explanation": "Write 6.5 as 6.50, then 6.50 − 2.75. Hundredths: 10 − 5 = 5. Tenths: 14 − 7 = 7. Ones: 5 − 2 = 3. So 3.75 m remains.",
+   "source": "worksheet MMJ-4 Q3",
+   "id": "q105"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Word Problems",
+   "question": "Three blocks of length 12.32 cm, 4.1 cm and 17.43 cm are placed end to end. What total length is needed?",
+   "options": [
+    "33.76 cm",
+    "30.16 cm",
+    "34.85 cm",
+    "33.85 cm"
+   ],
+   "answer": 3,
+   "explanation": "Write 4.1 as 4.10, then 12.32 + 4.10 + 17.43. Hundredths: 2 + 0 + 3 = 5. Tenths: 3 + 1 + 4 = 8. Whole part: 12 + 4 + 17 = 33. Total 33.85 cm.",
+   "source": "worksheet MMJ-4 Q5",
+   "id": "q106"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Word Problems",
+   "question": "A bakery had 19.5 kg of flour. It used 12.9 kg for baking and then received 11.45 kg of new stock. How much flour does it have now?",
+   "options": [
+    "18.05 kg",
+    "17.95 kg",
+    "43.85 kg",
+    "19.05 kg"
+   ],
+   "answer": 0,
+   "explanation": "Step 1: 19.5 − 12.9 = 6.6 kg left after baking. Step 2: 6.60 + 11.45 = 18.05 kg.",
+   "source": "book:page23",
+   "id": "q107"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Word Problems",
+   "question": "Two identical squares, each 5.32 cm wide, stand at the two ends of a rectangle. The whole figure is 23 cm long. How long is the rectangle?",
+   "options": [
+    "17.68 cm",
+    "12.36 cm",
+    "12.64 cm",
+    "33.64 cm"
+   ],
+   "answer": 1,
+   "explanation": "The two squares take 5.32 + 5.32 = 10.64 cm. Rectangle = 23.00 − 10.64 = 12.36 cm.",
+   "source": "book:page23",
+   "id": "q108"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Decimals Around Us",
+   "question": "India started using a decimal system for money in 1957. After that, 1 rupee became …",
+   "options": [
+    "50 paise",
+    "16 annas",
+    "100 paise",
+    "10 paise"
+   ],
+   "answer": 2,
+   "explanation": "Before 1957, 1 rupee was divided into 16 annas. After decimalisation 1 rupee = 100 paise, which made money calculations easier (like ₹3.50).",
+   "source": "book:page26",
+   "id": "q109"
+  },
+  {
+   "type": "boolean",
+   "difficulty": "simple",
+   "topic": "Decimals Around Us",
+   "question": "Before 1957, one rupee was divided into 16 annas.",
+   "answer": true,
+   "explanation": "The book's Heritage Route says 1 rupee was divided into 16 annas before 1957 and became 100 paise after decimalisation.",
+   "source": "book:page26",
+   "id": "q110"
+  },
+  {
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Fraction Revision",
+   "question": "Match each mixed fraction to its improper fraction.",
+   "pairs": [
+    [
+     "7 2/3",
+     "23/3"
+    ],
+    [
+     "2 4/5",
+     "14/5"
+    ],
+    [
+     "6 3/7",
+     "45/7"
+    ],
+    [
+     "3 1/6",
+     "19/6"
+    ],
+    [
+     "8 3/15",
+     "41/5"
+    ]
+   ],
+   "explanation": "Multiply the whole number by the denominator and add the numerator: 7 × 3 + 2 = 23, 2 × 5 + 4 = 14, 6 × 7 + 3 = 45, 3 × 6 + 1 = 19. Lastly 8 3/15 = 123/15 = 41/5.",
+   "source": "worksheet Boost Q6 (MMJ-1)",
+   "id": "q111"
+  },
+  {
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Fraction Revision",
+   "question": "Number lines and fraction strips show equivalent fractions. Match each fraction to its equivalent.",
+   "pairs": [
+    [
+     "3/5",
+     "6/10"
+    ],
+    [
+     "8/10",
+     "16/20"
+    ],
+    [
+     "5/7",
+     "20/28"
+    ],
+    [
+     "1/3",
+     "2/6"
+    ],
+    [
+     "1/6",
+     "2/12"
+    ]
+   ],
+   "explanation": "Multiply numerator and denominator by the same number: 3/5 = 6/10 and 8/10 = 16/20 (× 2), 5/7 = 20/28 (× 4), 1/3 = 2/6 and 1/6 = 2/12 (× 2).",
+   "source": "worksheet Boost Q7 (MMJ-1); Boost Q6 (MMJ-4)",
+   "id": "q112"
+  },
+  {
+   "type": "match",
+   "difficulty": "tough",
+   "topic": "Fraction Revision",
+   "question": "Match each equivalent-fraction puzzle to its missing number.",
+   "pairs": [
+    [
+     "4/8 = ?/20",
+     "10"
+    ],
+    [
+     "11/16 = 66/?",
+     "96"
+    ],
+    [
+     "?/120 = 3/20",
+     "18"
+    ],
+    [
+     "?/135 = 7/15",
+     "63"
+    ],
+    [
+     "8/15 = 64/?",
+     "120"
+    ]
+   ],
+   "explanation": "4/8 = 1/2 = 10/20. 11 × 6 = 66, so 16 × 6 = 96. 20 × 6 = 120, so 3 × 6 = 18. 15 × 9 = 135, so 7 × 9 = 63. 8 × 8 = 64, so 15 × 8 = 120.",
+   "source": "worksheet Boost Q6 (MMJ-2)",
+   "id": "q113"
+  },
+  {
+   "type": "fill",
+   "difficulty": "simple",
+   "topic": "Fraction Revision",
+   "question": "12/13 = ___/130",
+   "options": [
+    "117",
+    "120",
+    "100",
+    "129"
+   ],
+   "answer": "120",
+   "explanation": "13 × 10 = 130, so multiply the numerator by 10 too: 12 × 10 = 120. So 12/13 = 120/130.",
+   "source": "worksheet Boost Q6e (MMJ-2)",
+   "id": "q114"
+  },
+  {
+   "type": "single",
+   "difficulty": "tough",
+   "topic": "Fraction Revision",
+   "question": "Jane bought 45 storybooks. 4/9 of them were fairy tales and the rest were adventure stories. How many adventure storybooks did she buy?",
+   "options": [
+    "41",
+    "20",
+    "36",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "Fairy tales = 4/9 of 45 = 45 ÷ 9 × 4 = 20. Adventure stories = 45 − 20 = 25. (20 is the number of fairy tales, not the answer.)",
+   "source": "worksheet Boost Q7 (MMJ-2)",
+   "id": "q115"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Fraction Revision",
+   "question": "A gardener plants roses in one-third of a flower bed and marigolds in another one-third. What fraction of the bed is left for other flowers?",
+   "options": [
+    "1/6",
+    "2/3",
+    "1/3",
+    "1/2"
+   ],
+   "answer": 2,
+   "explanation": "1 − 1/3 − 1/3 = 3/3 − 2/3 = 1/3 of the flower bed is left.",
+   "source": "worksheet Boost Q6 (MMJ-3)",
+   "id": "q116"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Fraction Revision",
+   "question": "Jaina eats 3/4 of a pizza and Leena eats 1/4 of it. How much MORE pizza did Jaina eat than Leena?",
+   "options": [
+    "1/2",
+    "1/4",
+    "3/4",
+    "1/8"
+   ],
+   "answer": 0,
+   "explanation": "Jaina ate more, because 3/4 > 1/4. Difference: 3/4 − 1/4 = 2/4 = 1/2 of the pizza.",
+   "source": "worksheet Boost Q7a-b (MMJ-3)",
+   "id": "q117"
+  },
+  {
+   "type": "single",
+   "difficulty": "tricky",
+   "topic": "Fraction Revision",
+   "question": "Jaina eats 3/4 of a pizza and Leena eats 1/4 of it. What fraction of the pizza remains?",
+   "options": [
+    "1/4 of the pizza",
+    "4/4 of the pizza",
+    "0 of the pizza",
+    "1/2 of the pizza"
+   ],
+   "answer": 2,
+   "explanation": "Together they ate 3/4 + 1/4 = 4/4 = 1 whole pizza. So 1 − 1 = 0 remains: nothing is left.",
+   "source": "worksheet Boost Q7c-d (MMJ-3)",
+   "id": "q118"
+  },
+  {
+   "type": "single",
+   "difficulty": "simple",
+   "topic": "Fraction Revision",
+   "question": "Fraction strips show 1/2 = ?/4 and 1/2 = ?/6. What are the two missing numerators?",
+   "options": [
+    "2 and 3",
+    "1 and 2",
+    "2 and 4",
+    "4 and 6"
+   ],
+   "answer": 0,
+   "explanation": "1/2 = 2/4 (two quarters fit under one half) and 1/2 = 3/6 (three sixths fit under one half). As a decimal, 1/2 = 0.5.",
+   "source": "worksheet Boost Q6 (MMJ-4)",
+   "id": "q119"
+  }
+ ]
+}

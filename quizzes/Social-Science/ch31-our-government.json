@@ -1,0 +1,4200 @@
+{
+  "schemaVersion": 1,
+  "id": "social-science-ch31-our-government",
+  "title": "Our Government: Working Together for Our Country",
+  "subject": "Social Science",
+  "grade": 4,
+  "sourceDir": "output/Social-Science/31_Our-Government-Working-Together-for-Our-Country",
+  "chapter": "31. Our Government",
+  "topic": "Full Chapter",
+  "description": "Practice on the three levels of government, taxes and public services, elections, and the rights and responsibilities of citizens.",
+  "tags": [
+    "social-science",
+    "grade4",
+    "civics",
+    "government",
+    "elections",
+    "taxes",
+    "public-services",
+    "citizens"
+  ],
+  "cards": [
+    {
+      "front": "How many levels of government look after India?",
+      "back": "Three: Local, State and Union. Each works at a different level, and they work together."
+    },
+    {
+      "front": "Local Government",
+      "back": "Looks after your neighbourhood or town. Village: Gram Panchayat led by a Sarpanch. City: Municipal Corporation led by a Mayor."
+    },
+    {
+      "front": "State Government",
+      "back": "Looks after an entire state, led by a Chief Minister: state highways, state hospitals, state run schools and the state police."
+    },
+    {
+      "front": "Union (Central) Government",
+      "back": "Looks after the whole country, led by the Prime Minister: defence, relations with other countries, currency, railways, highways between states."
+    },
+    {
+      "front": "One Goal, Different Responsibilities",
+      "back": "Pothole on a street = Local. Highway within a state = State. Highway connecting different states = Union."
+    },
+    {
+      "front": "What is a tax?",
+      "back": "A part of the money people and businesses pay to the government on certain earnings, purchases or activities."
+    },
+    {
+      "front": "CGST and SGST",
+      "back": "CGST = Central Goods and Services Tax, goes to the Union Government. SGST = State Goods and Services Tax, goes to the State Government."
+    },
+    {
+      "front": "What are public services?",
+      "back": "Services provided for everyone to use: roads, hospitals, government schools, water supply, garbage collection. Taxes pay for them."
+    },
+    {
+      "front": "IAS, IPS and IFoS",
+      "back": "IAS plans and implements programmes; IPS keeps law and order; IFoS protects forests and wildlife. All are selected through UPSC examinations."
+    },
+    {
+      "front": "Who can vote in India?",
+      "back": "Every Indian citizen aged 18 or above who is eligible and registered as a voter. The vote is cast by secret ballot."
+    },
+    {
+      "front": "Three types of elections",
+      "back": "General Election: MPs, Union Government. State Election: MLAs, State Government. Local Body Election: Sarpanch or Councillors and Mayor."
+    },
+    {
+      "front": "Two main responsibilities of citizens",
+      "back": "Participate in elections, and care for both public and private property."
+    },
+    {
+      "front": "Public property",
+      "back": "Parks, roads, schools, buses and monuments belong to everyone. Do not litter, spit, scratch, tear seats or write on monuments."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "The chapter describes India as the world's largest democracy.",
+      "answer": true,
+      "explanation": "Page 2 says: 'Today, India is the world's largest democracy.'",
+      "source": "book:page2"
+    },
+    {
+      "id": "q2",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "India, the World's Largest Democracy",
+      "question": "According to the chapter, democracy is only about choosing our leaders.",
+      "answer": false,
+      "explanation": "The chapter says democracy is NOT only about choosing leaders. It is also about how the government works, how decisions are made, how services reach people and how citizens contribute.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "Today, India is the world's largest ___.",
+      "options": [
+        "democracy",
+        "monarchy",
+        "territory",
+        "continent"
+      ],
+      "answer": "democracy",
+      "explanation": "The chapter states that India is the world's largest democracy, a country where people choose their leaders.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "India, the World's Largest Democracy",
+      "question": "In a country as vast and diverse as India, which two things does the chapter say are BOTH important?",
+      "options": [
+        "Strong kings and obedient village councils",
+        "Strong systems of governance and active citizens",
+        "Large armies and powerful tribal leaders",
+        "Frequent elections and very high shop taxes"
+      ],
+      "answer": 1,
+      "explanation": "The chapter says that in a country as vast and diverse as ours, strong systems of governance and active citizens are both important.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "India, the World's Largest Democracy",
+      "question": "Besides choosing leaders, which of these is also part of democracy according to the chapter?",
+      "options": [
+        "How kings pass on their thrones",
+        "How tribal chiefs are obeyed",
+        "How services reach the people",
+        "How one family rules a state"
+      ],
+      "answer": 2,
+      "explanation": "Democracy is also about how the government works, how decisions are made, how services reach people and how citizens contribute. Kings and tribal chiefs belong to the older ways of governing.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "India, the World's Largest Democracy",
+      "question": "Select ALL the things the chapter says democracy is also about.",
+      "options": [
+        "How decisions are made",
+        "How citizens contribute",
+        "How kingdoms win wars",
+        "How leaders avoid elections",
+        "How taxes are kept secret"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The chapter lists how the government works, how decisions are made, how services reach people and how citizens contribute. Wars, avoiding elections and secret taxes are not mentioned.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "India's journey of governance moved from tribal leaders to which leaders?",
+      "options": [
+        "Royal leaders",
+        "Temple leaders",
+        "Army leaders",
+        "Elected leaders"
+      ],
+      "answer": 3,
+      "explanation": "Page 2 describes the journey 'from tribal leaders to elected leaders'. Today leaders are chosen by the people in elections.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "In India's journey of governance, what did village councils grow into?",
+      "options": [
+        "Local governments",
+        "Royal kingdoms",
+        "National armies",
+        "Tribal assemblies"
+      ],
+      "answer": 0,
+      "explanation": "The chapter says the journey went 'from village councils to local governments'.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "India's journey of governance went 'from kingdoms to' what?",
+      "options": [
+        "A council of tribal chiefs and elders",
+        "A Constitution and a democratic nation",
+        "A group of villages ruled by one king",
+        "A Municipal Corporation led by a Mayor"
+      ],
+      "answer": 1,
+      "explanation": "Page 2 says India travelled 'from kingdoms to a Constitution and a democratic nation'.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q10",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "India, the World's Largest Democracy",
+      "question": "Match each starting point of India's journey of governance to what it became.",
+      "pairs": [
+        [
+          "Tribal leaders",
+          "Elected leaders"
+        ],
+        [
+          "Village councils",
+          "Local governments"
+        ],
+        [
+          "Kingdoms",
+          "A Constitution and a democratic nation"
+        ]
+      ],
+      "explanation": "The chapter sums up the journey: from tribal leaders to elected leaders, from village councils to local governments, and from kingdoms to a Constitution and a democratic nation.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q11",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "How many clues does the chapter's treasure hunt ask you to follow?",
+      "options": [
+        "Three",
+        "Five",
+        "Four",
+        "Two"
+      ],
+      "answer": 2,
+      "explanation": "The chapter says: 'Follow four clues, explore four trails, and solve challenges to earn your next clue.'",
+      "source": "book:page2"
+    },
+    {
+      "id": "q12",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "India, the World's Largest Democracy",
+      "question": "What is the 'treasure' waiting at the end of the chapter's treasure hunt?",
+      "options": [
+        "A gold coin handed out by the Union Government",
+        "A secret ballot box kept safe by the Sarpanch",
+        "A sample shop bill showing CGST and SGST taxes",
+        "An important idea that holds our country together"
+      ],
+      "answer": 3,
+      "explanation": "The chapter says that at the end of the journey you uncover 'a treasure, an important idea that helps hold our whole country together'.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "India, the World's Largest Democracy",
+      "question": "Put the four clues of the chapter's treasure hunt in order, from Clue 1 to Clue 4.",
+      "items": [
+        "Who helps run our country?",
+        "How do Public Services help us?",
+        "Choosing leaders in a Democracy",
+        "My Rights and Responsibilities as a citizen"
+      ],
+      "explanation": "Clue 1 is about who runs the country (the three levels), Clue 2 about public services and taxes, Clue 3 about elections, and Clue 4 about a citizen's rights and responsibilities.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q14",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "India, the World's Largest Democracy",
+      "question": "The chapter opens by asking why a lock and a key, made differently, work so well together. Going by the chapter's title, which pair must work together like that?",
+      "options": [
+        "Government and citizens",
+        "Kingdoms and tribal leaders",
+        "Sarpanches and Mayors",
+        "Shop bills and taxes"
+      ],
+      "answer": 0,
+      "explanation": "The chapter is titled 'Government and Citizens: Working Together for a Better India'. Like a lock and a key, the government and citizens are different but must work together.",
+      "source": "book:page1"
+    },
+    {
+      "id": "q15",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "India, the World's Largest Democracy",
+      "question": "Which of these is one of the two questions the chapter sets out to discover?",
+      "options": [
+        "How did kings collect their taxes?",
+        "How does our government help us?",
+        "How do tribal leaders make rules?",
+        "How are railway lines constructed?"
+      ],
+      "answer": 1,
+      "explanation": "The two quest questions are: 'How does our government help us?' and 'How can we, as citizens, work together to strengthen our democracy?'",
+      "source": "book:page2"
+    },
+    {
+      "id": "q16",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "The chapter's second quest question asks how citizens can work together to strengthen what?",
+      "options": [
+        "Our kingdoms",
+        "Our currency",
+        "Our democracy",
+        "Our highways"
+      ],
+      "answer": 2,
+      "explanation": "The question is: 'How can we, as citizens, work together to strengthen our democracy?'",
+      "source": "book:page2"
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "'Meet the Makers of Our India' asks you to read about some personalities in which reader?",
+      "options": [
+        "We, the People of India",
+        "We, the Makers of India",
+        "We, the Leaders of India",
+        "We, the Children of India"
+      ],
+      "answer": 3,
+      "explanation": "Page 15 asks you to read about the personalities in your reader 'We, the Children of India' from page 29 to 33.",
+      "source": "book:page15"
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "India, the World's Largest Democracy",
+      "question": "How many personalities does 'Meet the Makers of Our India' ask you to read about?",
+      "options": [
+        "Seven",
+        "Four",
+        "Three",
+        "Nine"
+      ],
+      "answer": 0,
+      "explanation": "The activity says: 'Read about the seven personalities in your reader'.",
+      "source": "book:page15"
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Three Levels of Government",
+      "question": "How many governments, each working at a different level, look after our country?",
+      "options": [
+        "Two governments",
+        "Three governments",
+        "Four governments",
+        "Five governments"
+      ],
+      "answer": 1,
+      "explanation": "The chapter says our country is looked after 'not by one government, but by three, each working at a different level'.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Three Levels of Government",
+      "question": "Which list names the three levels of government in India?",
+      "options": [
+        "Village, City and Town",
+        "Mayor, MLA and Sarpanch",
+        "Local, State and Union",
+        "Local, District and World"
+      ],
+      "answer": 2,
+      "explanation": "The three levels are the Local Government, the State Government and the Union (Central) Government.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q21",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Three Levels of Government",
+      "question": "Arrange the levels of government by the size of the area they look after, smallest first.",
+      "items": [
+        "Local Government",
+        "State Government",
+        "Union Government"
+      ],
+      "explanation": "The Local Government looks after a neighbourhood or town, the State Government an entire state, and the Union Government the whole country.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q22",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Three Levels of Government",
+      "question": "Arrange in order of scale, smallest to largest: I. State Government, II. Union Government, III. Local Government.",
+      "options": [
+        "I, II, III",
+        "II, I, III",
+        "III, II, I",
+        "III, I, II"
+      ],
+      "answer": 3,
+      "explanation": "Local (III) is the smallest, State (I) is in the middle and Union (II) is the largest, so the order is III, I, II.",
+      "source": "book:page17"
+    },
+    {
+      "id": "q23",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Three Levels of Government",
+      "question": "Match each level of government to the area it looks after.",
+      "pairs": [
+        [
+          "Local Government",
+          "Your own neighbourhood or town"
+        ],
+        [
+          "State Government",
+          "An entire state"
+        ],
+        [
+          "Union Government",
+          "The whole country"
+        ]
+      ],
+      "explanation": "Local looks after the smallest, nearest area; State looks after an entire state; Union looks after the whole country.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q24",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "Match each government body to its leader.",
+      "pairs": [
+        [
+          "Gram Panchayat",
+          "Sarpanch"
+        ],
+        [
+          "Municipal Corporation",
+          "Mayor"
+        ],
+        [
+          "State Government",
+          "Chief Minister"
+        ],
+        [
+          "Union Government",
+          "Prime Minister"
+        ]
+      ],
+      "explanation": "A village's Gram Panchayat is led by a Sarpanch and a city's Municipal Corporation by a Mayor. A Chief Minister leads a State Government and the Prime Minister leads the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q25",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "Arrange these leaders by the size of the area their government looks after, smallest first.",
+      "items": [
+        "Mayor of a city",
+        "Chief Minister of a state",
+        "Prime Minister of the country"
+      ],
+      "explanation": "A Mayor leads a city's local government, a Chief Minister leads a whole state, and the Prime Minister leads the government of the whole country.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q26",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "Why are different levels of government needed in a country like India?",
+      "options": [
+        "Each level takes care of the needs within its area",
+        "Each level uses a different currency for its taxes",
+        "Each level is ruled by a different royal family",
+        "Each level works only in the big cities of India"
+      ],
+      "answer": 0,
+      "explanation": "The chapter says the levels work together, 'each taking care of the needs within its area, so that people across the country are served effectively'.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q27",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "The three levels of government work separately and never together.",
+      "answer": false,
+      "explanation": "The chapter says: 'The three levels of government do not work separately. They work together.'",
+      "source": "book:page4"
+    },
+    {
+      "id": "q28",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Three Levels of Government",
+      "question": "The Local Government looks after the smallest, nearest area.",
+      "answer": true,
+      "explanation": "The Local Government looks after 'the smallest, nearest area, your own neighbourhood or town'.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "What happens when the three levels of government work together, each caring for its own area?",
+      "options": [
+        "People pay tax to only one level of government",
+        "People across the country are served effectively",
+        "Only people living in cities get public services",
+        "Every road gets repaired by the Union Government"
+      ],
+      "answer": 1,
+      "explanation": "By each taking care of the needs within its area, the three levels make sure 'people across the country are served effectively'.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q30",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Three Levels of Government",
+      "question": "Which statement about the three levels of government is NOT correct?",
+      "options": [
+        "They work at three different levels",
+        "They work together to serve people",
+        "They all look after the very same area",
+        "Each has its own elected representatives"
+      ],
+      "answer": 2,
+      "explanation": "Each level looks after a DIFFERENT area: a neighbourhood or town, a state, or the whole country. The other three statements are all given in the chapter.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q31",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Three Levels of Government",
+      "question": "In the pyramid of India's three levels of government, which level looks after the smallest area?",
+      "options": [
+        "Local Government",
+        "State Government",
+        "Union Government"
+      ],
+      "answer": 0,
+      "explanation": "The Local Government looks after the smallest, nearest area: your own neighbourhood or town.",
+      "source": "book:page18"
+    },
+    {
+      "id": "q32",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "Which level looks after an area bigger than a town but smaller than the whole country?",
+      "options": [
+        "Local Government",
+        "State Government",
+        "Union Government"
+      ],
+      "answer": 1,
+      "explanation": "The State Government looks after an entire state, which is larger than a town (Local) but smaller than the whole country (Union).",
+      "source": "book:page4"
+    },
+    {
+      "id": "q33",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Three Levels of Government",
+      "question": "The State Government looks after a larger area than the Union Government.",
+      "answer": false,
+      "explanation": "It is the other way round: the State Government looks after one state, while the Union Government looks after the whole country.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q34",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "Select ALL the true statements about the levels of government.",
+      "options": [
+        "The Union Government is also called the Central Government",
+        "The Local Government looks after a whole state",
+        "The State Government is led by a Chief Minister",
+        "The Union Government is led by a Mayor"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The Union Government is also called the Central Government and a State Government is led by a Chief Minister. The Local Government looks after a neighbourhood or town, and the Union Government is led by the Prime Minister.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q35",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "Which phrase from the chapter sums up how the three levels share work?",
+      "options": [
+        "One Leader, Different Governments",
+        "One State, Different Currencies",
+        "One Election, Different Countries",
+        "One Goal, Different Responsibilities"
+      ],
+      "answer": 3,
+      "explanation": "The box on page 4 is titled 'One Goal, Different Responsibilities': the same kind of work is handled by the level responsible for it.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q36",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Three Levels of Government",
+      "question": "Match each service to the level of government that takes care of it.",
+      "pairs": [
+        [
+          "Streetlights outside your house",
+          "Local Government"
+        ],
+        [
+          "The state police",
+          "State Government"
+        ],
+        [
+          "The country's defence",
+          "Union Government"
+        ]
+      ],
+      "explanation": "Streetlights are close to home (Local), the state police works across a state (State), and defence affects every citizen (Union).",
+      "source": "book:page4"
+    },
+    {
+      "id": "q37",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Three Levels of Government",
+      "question": "Select ALL the leaders who head a LOCAL government.",
+      "options": [
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister",
+        "Prime Minister"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "A Sarpanch leads a village's Gram Panchayat and a Mayor leads a city's Municipal Corporation; both are local governments. A Chief Minister leads a state and the Prime Minister leads the Union Government.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q38",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Three Levels of Government",
+      "question": "Our country is looked after 'not by one government, but by three'. What is different about each of the three?",
+      "options": [
+        "Each works at a different level",
+        "Each works in a different country",
+        "Each works for a different king",
+        "Each works on a different day"
+      ],
+      "answer": 0,
+      "explanation": "The chapter says the three governments are 'each working at a different level': local, state and union.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "In a village, what is the local government called?",
+      "options": [
+        "Municipal Corporation",
+        "Gram Panchayat",
+        "Legislative Assembly",
+        "Union Parliament"
+      ],
+      "answer": 1,
+      "explanation": "In a village the local government is called a Gram Panchayat. A Municipal Corporation is the local government of a city.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q40",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "Who leads a Gram Panchayat?",
+      "options": [
+        "Mayor",
+        "Chief Minister",
+        "Sarpanch",
+        "Prime Minister"
+      ],
+      "answer": 2,
+      "explanation": "A Gram Panchayat, the local government of a village, is led by a Sarpanch. A Mayor leads a city's Municipal Corporation.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "A Municipal Corporation is the local government of which kind of place?",
+      "options": [
+        "A village",
+        "A state",
+        "A country",
+        "A city"
+      ],
+      "answer": 3,
+      "explanation": "In a city, the local government is called a Municipal Corporation. In a village it is a Gram Panchayat.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "Who leads a Municipal Corporation?",
+      "options": [
+        "Mayor",
+        "Sarpanch",
+        "Chief Minister",
+        "Prime Minister"
+      ],
+      "answer": 0,
+      "explanation": "A Municipal Corporation, the local government of a city, is led by a Mayor. A Sarpanch leads a village's Gram Panchayat.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q43",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Local Government",
+      "question": "Which pair correctly matches a local government with its leader?",
+      "options": [
+        "Gram Panchayat – Mayor",
+        "Gram Panchayat – Sarpanch",
+        "Municipal Corporation – Sarpanch",
+        "Municipal Corporation – Chief Minister"
+      ],
+      "answer": 1,
+      "explanation": "A Gram Panchayat is led by a Sarpanch. A Municipal Corporation is led by a Mayor, and a Chief Minister leads a State Government.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q44",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "In a village, the local government is called a Gram ___.",
+      "options": [
+        "Parliament",
+        "Assembly",
+        "Panchayat",
+        "Corporation"
+      ],
+      "answer": "Panchayat",
+      "explanation": "A village's local government is the Gram Panchayat, led by a Sarpanch.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "Which of these is looked after by the Local Government?",
+      "options": [
+        "The defence of the whole country",
+        "State government hospitals",
+        "Railways across the country",
+        "Streetlights outside your house"
+      ],
+      "answer": 3,
+      "explanation": "The Local Government takes care of things close to home, such as the streetlights outside your house. Defence and railways are Union subjects and state hospitals are State subjects.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q46",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Local Government",
+      "question": "Select ALL the things the Local Government takes care of.",
+      "options": [
+        "The street you walk on",
+        "Garbage collected daily",
+        "The state police",
+        "The country's currency",
+        "Railways between states"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The Local Government looks after the street you walk on, purified tap water, streetlights and daily garbage collection. The state police is a State job; currency and railways are Union jobs.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q47",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Local Government",
+      "question": "Which level of government makes sure purified water reaches the tap in your home?",
+      "options": [
+        "State Government",
+        "Union Government",
+        "Local Government"
+      ],
+      "answer": 2,
+      "explanation": "'The purified water that reaches your tap' is listed among the things close to home that the Local Government takes care of.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q48",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Local Government",
+      "question": "Which of these is NOT a job of the Local Government?",
+      "options": [
+        "Running the state police",
+        "Collecting garbage daily",
+        "Keeping streetlights working",
+        "Supplying purified tap water"
+      ],
+      "answer": 0,
+      "explanation": "The state police is looked after by the State Government. Garbage collection, streetlights and tap water are local jobs.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q49",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "In a city, the local government is called a Municipal Corporation.",
+      "answer": true,
+      "explanation": "In a city the local government is called a Municipal Corporation, led by a Mayor. A Gram Panchayat is the local government of a village.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q50",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "A Sarpanch leads the Gram Panchayat in a village.",
+      "answer": true,
+      "explanation": "The chapter says that in a village the local government is called a Gram Panchayat, led by a Sarpanch.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q51",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "How does the chapter describe the things the Local Government takes care of?",
+      "options": [
+        "Things spread across the whole state",
+        "Things that are close to your home",
+        "Things shared with other countries",
+        "Things needed by the entire country"
+      ],
+      "answer": 1,
+      "explanation": "The Local Government 'takes care of things close to home': your street, tap water, streetlights and garbage collection.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q52",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Local Government",
+      "question": "What does the local government's own smaller tax support?",
+      "options": [
+        "The defence and currency of the country",
+        "State highways and state run schools",
+        "Street lighting and garbage collection",
+        "Railways that connect different states"
+      ],
+      "answer": 2,
+      "explanation": "Page 7 says local governments collect their own smaller tax, and this money supports services like street lighting and garbage collection.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q53",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Local Government",
+      "question": "Asha lives in a big city and Ravi lives in a village. Which local governments look after their areas?",
+      "options": [
+        "Asha – Gram Panchayat; Ravi – Municipal Corporation",
+        "Asha – State Government; Ravi – Gram Panchayat",
+        "Asha – Municipal Corporation; Ravi – Union Government",
+        "Asha – Municipal Corporation; Ravi – Gram Panchayat"
+      ],
+      "answer": 3,
+      "explanation": "A city's local government is the Municipal Corporation and a village's is the Gram Panchayat.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q54",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Local Government",
+      "question": "Which area does the Local Government look after?",
+      "options": [
+        "Your own neighbourhood or town",
+        "An entire state of the country",
+        "The whole country of India",
+        "All the countries near India"
+      ],
+      "answer": 0,
+      "explanation": "The Local Government looks after the smallest, nearest area: your own neighbourhood or town.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q55",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Local Government",
+      "question": "Daily garbage collection, working streetlights and purified tap water are all handled by one level of government. In a village, who leads that level's government?",
+      "options": [
+        "Mayor",
+        "Sarpanch",
+        "Chief Minister",
+        "Prime Minister"
+      ],
+      "answer": 1,
+      "explanation": "These are local services. In a village the local government is the Gram Panchayat, and it is led by a Sarpanch (a Mayor leads it in a city).",
+      "source": "book:page4"
+    },
+    {
+      "id": "q56",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "Who leads a State Government?",
+      "options": [
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister",
+        "Prime Minister"
+      ],
+      "answer": 2,
+      "explanation": "The State Government looks after an entire state and is led by a Chief Minister. The Prime Minister leads the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q57",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "Which area does the State Government look after?",
+      "options": [
+        "A single town",
+        "The whole country",
+        "One neighbourhood",
+        "An entire state"
+      ],
+      "answer": 3,
+      "explanation": "The State Government looks after 'a much larger area, an entire state'.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q58",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "Which of these is taken care of by the State Government?",
+      "options": [
+        "The state police",
+        "The country's defence",
+        "The Indian railways",
+        "The street lighting"
+      ],
+      "answer": 0,
+      "explanation": "The State Government takes care of state highways, state government hospitals, state run schools and the state police.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q59",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "State Government",
+      "question": "Select ALL the things the State Government takes care of.",
+      "options": [
+        "State highways",
+        "State run schools",
+        "The country's currency",
+        "Garbage collection in your lane",
+        "Relationships with other countries"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "State highways and state run schools are State jobs. Currency and relationships with other countries are Union jobs, and garbage collection is a Local job.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q60",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "State Government",
+      "question": "Which of these is NOT looked after by the State Government?",
+      "options": [
+        "The state highways",
+        "The Indian railways",
+        "The state police",
+        "The state run schools"
+      ],
+      "answer": 1,
+      "explanation": "Railways are taken care of by the Union Government. State highways, the state police and state run schools belong to the State Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q61",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "State Government",
+      "question": "The State Government is led by the Prime Minister.",
+      "answer": false,
+      "explanation": "Page 4 says the State Government is led by a Chief Minister. The Prime Minister leads the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q62",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "State government hospitals are looked after by the State Government.",
+      "answer": true,
+      "explanation": "State government hospitals are in the chapter's list of things the State Government takes care of across the whole state.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q63",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "The State Government takes care of things that need to work across what?",
+      "options": [
+        "One single street",
+        "All other countries",
+        "The whole state",
+        "A single village"
+      ],
+      "answer": 2,
+      "explanation": "The chapter says the State Government 'takes care of things that need to work across the whole state'.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q64",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "State Government",
+      "question": "The headline 'Goa government to build new State Highway to Connect Five Districts' is about which level of government?",
+      "options": [
+        "State Government",
+        "Local Government",
+        "Union Government"
+      ],
+      "answer": 0,
+      "explanation": "Goa is a state, and state highways are looked after by the State Government.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q65",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "In the chapter's headline, how many districts will Goa's new State Highway connect?",
+      "options": [
+        "Three districts",
+        "Four districts",
+        "Nine districts",
+        "Five districts"
+      ],
+      "answer": 3,
+      "explanation": "The headline reads: 'Goa government to build new State Highway to Connect Five Districts'.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q66",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "Rohan studies in a state run school. Which level of government takes care of it?",
+      "options": [
+        "Local Government",
+        "State Government",
+        "Union Government"
+      ],
+      "answer": 1,
+      "explanation": "State run schools are listed among the things the State Government takes care of.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q67",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "State Government",
+      "question": "The State Government is led by the ___ Minister.",
+      "options": [
+        "Chief",
+        "Prime",
+        "Union",
+        "Local"
+      ],
+      "answer": "Chief",
+      "explanation": "A State Government is led by a Chief Minister. The Prime Minister leads the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q68",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "State Government",
+      "question": "Which pair are BOTH looked after by the State Government?",
+      "options": [
+        "State police and railways",
+        "State police and state highways",
+        "Currency and state highways",
+        "Defence and state run schools"
+      ],
+      "answer": 1,
+      "explanation": "Both the state police and state highways are State jobs. Railways, currency and defence belong to the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q69",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "State Government",
+      "question": "A government hospital that serves people across a whole state comes under which leader's government?",
+      "options": [
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister",
+        "Prime Minister"
+      ],
+      "answer": 2,
+      "explanation": "State government hospitals are looked after by the State Government, which is led by a Chief Minister.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q70",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Union Government",
+      "question": "The Union Government is also called the ___ Government.",
+      "options": [
+        "Capital",
+        "Country",
+        "General",
+        "Central"
+      ],
+      "answer": "Central",
+      "explanation": "The chapter says: 'The Union Government, also called the Central Government, looks after the whole country.'",
+      "source": "book:page4"
+    },
+    {
+      "id": "q71",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Union Government",
+      "question": "The Union Government and the Central Government are two names for the same government.",
+      "answer": true,
+      "explanation": "The Union Government is 'also called the Central Government'.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q72",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Union Government",
+      "question": "Who leads the Union Government?",
+      "options": [
+        "Prime Minister",
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister"
+      ],
+      "answer": 0,
+      "explanation": "The Union Government looks after the whole country and is led by the Prime Minister. A Chief Minister leads a State Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q73",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Union Government",
+      "question": "Which area does the Union Government look after?",
+      "options": [
+        "An entire state",
+        "The whole country",
+        "A single town",
+        "One neighbourhood"
+      ],
+      "answer": 1,
+      "explanation": "The Union (Central) Government looks after the whole country.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q74",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "Select ALL the things the Union Government takes care of.",
+      "options": [
+        "The country's defence",
+        "The country's currency",
+        "State run schools",
+        "Streetlights outside your house",
+        "The state police"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Defence and currency affect every citizen, so the Union Government takes care of them. State run schools and the state police are State jobs; streetlights are a Local job.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q75",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Union Government",
+      "question": "Why is the Union Government responsible for the defence of the country?",
+      "options": [
+        "Defence is needed only in the capital city of India",
+        "Defence is paid for by the local government's tax",
+        "Defence affects every citizen, wherever they live",
+        "Defence matters only to people in the border states"
+      ],
+      "answer": 2,
+      "explanation": "The Union Government 'takes care of things that affect every citizen, wherever they live', and the country's defence is the first example given.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q76",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "The Union Government takes care of things that affect every citizen, wherever they live.",
+      "answer": true,
+      "explanation": "This is how page 4 describes the Union Government's work: defence, relationships with other countries, currency, railways and highways between states.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q77",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Union Government",
+      "question": "Which level of government handles India's relationships with other countries?",
+      "options": [
+        "Local Government",
+        "State Government",
+        "Union Government"
+      ],
+      "answer": 2,
+      "explanation": "The country's 'relationships with other countries' are taken care of by the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q78",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "The country's currency is looked after by the government led by whom?",
+      "options": [
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister",
+        "Prime Minister"
+      ],
+      "answer": 3,
+      "explanation": "Currency is a Union Government subject, and the Union Government is led by the Prime Minister.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q79",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Union Government",
+      "question": "Which of these is NOT taken care of by the Union Government?",
+      "options": [
+        "The state's police",
+        "The country's defence",
+        "The country's currency",
+        "The country's railways"
+      ],
+      "answer": 0,
+      "explanation": "The state police is looked after by the State Government. Defence, currency and railways are Union jobs.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q80",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "Which highways does the Union Government take care of?",
+      "options": [
+        "Highways that stay inside a single state",
+        "Highways that connect one state to another",
+        "Streets inside one small neighbourhood",
+        "Lanes shared between two nearby colonies"
+      ],
+      "answer": 1,
+      "explanation": "The Union Government looks after 'highways that connect one state to another'. Highways within a state are a State job and streets are a Local job.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q81",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Union Government",
+      "question": "Railways are looked after by the State Government.",
+      "answer": false,
+      "explanation": "Railways are in the Union Government's list, along with defence, currency and relationships with other countries.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q82",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Union Government",
+      "question": "The Union Government looks after only the capital city of India.",
+      "answer": false,
+      "explanation": "The Union Government looks after the whole country, not just one city.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q83",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "In the headline 'Centre Announces New National Highway Corridor', which government does 'Centre' mean?",
+      "options": [
+        "Union Government",
+        "Local Government",
+        "State Government"
+      ],
+      "answer": 0,
+      "explanation": "The Union Government is also called the Central Government, so 'Centre' in the headline means the Union Government.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q84",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "Complete the analogy: Local Government : Street Roads :: Union Government : ?",
+      "options": [
+        "Village main roads",
+        "State highways",
+        "National highways",
+        "Colony link roads"
+      ],
+      "answer": 2,
+      "explanation": "The Local Government handles street roads; the Union Government handles the highways that connect one state to another, the national highways. State highways belong to the State Government.",
+      "source": "book:page16"
+    },
+    {
+      "id": "q85",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "The Union Government looks after the country's defence, its currency and its ___.",
+      "options": [
+        "potholes",
+        "dustbins",
+        "councils",
+        "railways"
+      ],
+      "answer": "railways",
+      "explanation": "Page 4 lists the country's defence, its relationships with other countries, its currency, its railways and highways that connect states.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q86",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Union Government",
+      "question": "New railway lines and new currency notes are announced on the same day. Which leader's government is responsible for both?",
+      "options": [
+        "Prime Minister",
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister"
+      ],
+      "answer": 0,
+      "explanation": "Railways and currency are both Union Government subjects, and the Union Government is led by the Prime Minister.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q87",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "A pothole on one street needs repair. Which level of government handles it?",
+      "options": [
+        "State Government",
+        "Local Government",
+        "Union Government"
+      ],
+      "answer": 1,
+      "explanation": "The chapter says: 'A pothole on one street is handled by the local government.'",
+      "source": "book:page4"
+    },
+    {
+      "id": "q88",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "A highway that lies within one state needs maintenance. Which level handles it?",
+      "options": [
+        "Local Government",
+        "Union Government",
+        "State Government"
+      ],
+      "answer": 2,
+      "explanation": "'A highway within a state is handled by the State Government.'",
+      "source": "book:page4"
+    },
+    {
+      "id": "q89",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "A highway connecting different states is being built. Which level handles it?",
+      "options": [
+        "Union Government",
+        "Local Government",
+        "State Government"
+      ],
+      "answer": 0,
+      "explanation": "'A highway connecting different states is handled by the Union Government.'",
+      "source": "book:page4"
+    },
+    {
+      "id": "q90",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "Match each road job to the level of government that handles it.",
+      "pairs": [
+        [
+          "A pothole on one street",
+          "Local Government"
+        ],
+        [
+          "A highway within a state",
+          "State Government"
+        ],
+        [
+          "A highway connecting different states",
+          "Union Government"
+        ]
+      ],
+      "explanation": "It is the same kind of work, but a street pothole is Local, a highway within a state is State, and a highway connecting states is Union.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q91",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "Arrange these road jobs by the level of government that handles them, from the smallest level to the largest.",
+      "items": [
+        "Repairing a pothole on one street",
+        "Maintaining a highway within a state",
+        "Building a highway that connects states"
+      ],
+      "explanation": "A street pothole is handled by the Local Government, a highway within a state by the State Government, and a highway connecting states by the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q92",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "Building and maintaining roads is 'the same kind of work'. How is it decided which government handles a particular road?",
+      "options": [
+        "By which government has collected most tax",
+        "By which level is responsible for that road",
+        "By which leader visits the road site first",
+        "By which state the road workers come from"
+      ],
+      "answer": 1,
+      "explanation": "The chapter says road work 'is handled at the level of government that is responsible for it'.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q93",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "The streetlights in your neighbourhood are not working. Which level of government should handle it?",
+      "options": [
+        "State Government",
+        "Local Government",
+        "Union Government"
+      ],
+      "answer": 1,
+      "explanation": "Streetlights outside your house are close to home, so the Local Government takes care of them.",
+      "source": "book:page5"
+    },
+    {
+      "id": "q94",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "A new highway is being built to connect two cities in the same state. Who should handle it?",
+      "options": [
+        "Local Government",
+        "Union Government",
+        "State Government"
+      ],
+      "answer": 2,
+      "explanation": "Both cities are in the same state, so this is a highway within a state, which the State Government handles.",
+      "source": "book:page5"
+    },
+    {
+      "id": "q95",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "A railway line is being planned to connect different states. Who should handle it?",
+      "options": [
+        "Union Government",
+        "Local Government",
+        "State Government"
+      ],
+      "answer": 0,
+      "explanation": "Railways are a Union Government subject, and this line also links different states.",
+      "source": "book:page5"
+    },
+    {
+      "id": "q96",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "A highway runs from your town into a neighbouring state. Using the chapter's rule about roads, which level of government would be involved?",
+      "options": [
+        "Local Government",
+        "Union Government",
+        "State Government"
+      ],
+      "answer": 1,
+      "explanation": "The road starts in a town, but it connects one state to another. Highways that connect states are handled by the Union Government.",
+      "source": "book:page5"
+    },
+    {
+      "id": "q97",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "Two colonies share one narrow lane and disagree over who should repair it. Who would most likely help resolve this?",
+      "options": [
+        "The Union Government",
+        "The State Chief Minister",
+        "The Local Government",
+        "The State Government"
+      ],
+      "answer": 2,
+      "explanation": "A lane between two colonies is in the nearest, smallest area, so the Local Government looks after it.",
+      "source": "book:page17"
+    },
+    {
+      "id": "q98",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "Garbage has not been collected from Sana's street in a big city for a week. Which leader's government should fix it?",
+      "options": [
+        "Sarpanch",
+        "Chief Minister",
+        "Prime Minister",
+        "Mayor"
+      ],
+      "answer": 3,
+      "explanation": "Garbage collection is a local service. In a city the local government is the Municipal Corporation, led by a Mayor (a Sarpanch leads a village's Gram Panchayat).",
+      "source": "book:page4"
+    },
+    {
+      "id": "q99",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "In Ravi's village the streetlights have stopped working. Which leader's government should repair them?",
+      "options": [
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister",
+        "Prime Minister"
+      ],
+      "answer": 0,
+      "explanation": "Streetlights are a local service. In a village the local government is the Gram Panchayat, led by a Sarpanch.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q100",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "The army needs new equipment to guard India's borders. Which level of government is responsible?",
+      "options": [
+        "Local Government",
+        "State Government",
+        "Union Government"
+      ],
+      "answer": 2,
+      "explanation": "The country's defence is taken care of by the Union Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q101",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "A state needs more police officers for its towns. Which level of government is responsible?",
+      "options": [
+        "State Government",
+        "Local Government",
+        "Union Government"
+      ],
+      "answer": 0,
+      "explanation": "The state police is taken care of by the State Government.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q102",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "Which of these jobs needs the Union Government rather than the State Government?",
+      "options": [
+        "A highway joining two cities in one state",
+        "A railway line joining two states",
+        "A new state government hospital",
+        "More officers for the state police"
+      ],
+      "answer": 1,
+      "explanation": "Railways are a Union job. A highway within a state, state government hospitals and the state police are all State jobs.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q103",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "A pothole on one street is handled by the Union Government.",
+      "answer": false,
+      "explanation": "A pothole on one street is handled by the Local Government. The Union Government handles highways that connect different states.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q104",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "A highway that stays within one state is handled by the State Government.",
+      "answer": true,
+      "explanation": "The chapter says: 'A highway within a state is handled by the State Government.'",
+      "source": "book:page4"
+    },
+    {
+      "id": "q105",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "Because building roads is the same kind of work, one government builds every road in India.",
+      "answer": false,
+      "explanation": "It is the same kind of work, but each road is handled by the level of government responsible for it: Local, State or Union.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q106",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "Match each newspaper headline from the chapter to the level of government doing the work.",
+      "pairs": [
+        [
+          "Goa government to build State Highway",
+          "State Government"
+        ],
+        [
+          "Centre announces National Highway Corridor",
+          "Union Government"
+        ],
+        [
+          "Corporation repairs potholes on MG Road",
+          "Local Government"
+        ]
+      ],
+      "explanation": "A state's government builds state highways, the Centre (Union Government) builds national highways, and a Municipal Corporation (Local Government) repairs street potholes.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q107",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "The headline 'Corporation Repairs Potholes on MG Road Within A Week' shows which level of government at work?",
+      "options": [
+        "State Government",
+        "Local Government",
+        "Union Government"
+      ],
+      "answer": 1,
+      "explanation": "A Municipal Corporation is a city's local government, and potholes on a street are handled by the Local Government.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q108",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "The chapter's three headlines all talk about roads. Why are three different governments involved?",
+      "options": [
+        "Each government copies the work of the others",
+        "Each road lies in a different country's land",
+        "Each road falls under a different level's care",
+        "Each headline was printed in a different year"
+      ],
+      "answer": 2,
+      "explanation": "Street potholes, a state highway and a national highway are each handled by the level of government responsible for that kind of road.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q109",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Who Should Handle It?",
+      "question": "Select ALL the situations that the Local Government should handle.",
+      "options": [
+        "Broken streetlights in a neighbourhood",
+        "A pothole on one street",
+        "A railway line between two states",
+        "A highway between two cities of a state"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Streetlights and street potholes are close to home, so they are Local jobs. A railway line between states is a Union job and a highway within a state is a State job.",
+      "source": "book:page5"
+    },
+    {
+      "id": "q110",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Who Should Handle It?",
+      "question": "According to the chapter's headline, how quickly did the Corporation repair the potholes on MG Road?",
+      "options": [
+        "Within a day",
+        "Within a month",
+        "Within a year",
+        "Within a week"
+      ],
+      "answer": 3,
+      "explanation": "The headline reads: 'Corporation Repairs Potholes on MG Road Within A Week'.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q111",
+      "type": "match",
+      "difficulty": "tricky",
+      "topic": "Who Should Handle It?",
+      "question": "Match each of these services to the level of government responsible for it.",
+      "pairs": [
+        [
+          "Daily garbage collection",
+          "Local Government"
+        ],
+        [
+          "State government hospitals",
+          "State Government"
+        ],
+        [
+          "Railways",
+          "Union Government"
+        ]
+      ],
+      "explanation": "Garbage collection is close to home (Local), state government hospitals serve a whole state (State), and railways affect the whole country (Union).",
+      "source": "book:page4"
+    },
+    {
+      "id": "q112",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "What is the little extra amount added to a shop bill called?",
+      "options": [
+        "Tax",
+        "Fine",
+        "Rent",
+        "Loan"
+      ],
+      "answer": 0,
+      "explanation": "The chapter says: 'That extra amount is called tax.'",
+      "source": "book:page6"
+    },
+    {
+      "id": "q113",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "According to the chapter, who pays tax to the government?",
+      "options": [
+        "Mayors and Sarpanches",
+        "People and businesses",
+        "Voters and candidates",
+        "Police and soldiers"
+      ],
+      "answer": 1,
+      "explanation": "A tax is 'a part of the money people and businesses pay to the government'.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q114",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Taxes: CGST and SGST",
+      "question": "On what do people and businesses pay tax?",
+      "options": [
+        "Only the water that reaches their taps",
+        "Every vote they cast in an election",
+        "Certain earnings, purchases or activities",
+        "Only the parks and roads they walk on"
+      ],
+      "answer": 2,
+      "explanation": "Tax is paid to the government 'on certain earnings, purchases or activities'. Voting is never taxed.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q115",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "What does CGST stand for?",
+      "options": [
+        "Citizen Goods and Services Tax",
+        "Central Government Sales Tax",
+        "Country Goods and Shops Tax",
+        "Central Goods and Services Tax"
+      ],
+      "answer": 3,
+      "explanation": "CGST stands for Central Goods and Services Tax, and it goes to the Union (Central) Government.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q116",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "What does SGST stand for?",
+      "options": [
+        "State Goods and Services Tax",
+        "Shop Goods and Services Tax",
+        "State Government Sales Tax",
+        "Street Goods and Services Tax"
+      ],
+      "answer": 0,
+      "explanation": "SGST stands for State Goods and Services Tax, and it goes to the State Government.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q117",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "CGST goes to which level of government?",
+      "options": [
+        "Local Government",
+        "State Government",
+        "Union Government"
+      ],
+      "answer": 2,
+      "explanation": "CGST is the Central Goods and Services Tax, so it goes to the Union (Central) Government.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q118",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "SGST goes to which level of government?",
+      "options": [
+        "State Government",
+        "Local Government",
+        "Union Government"
+      ],
+      "answer": 0,
+      "explanation": "SGST is the State Goods and Services Tax, so it goes to the State Government.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q119",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Match each tax to the government that receives it.",
+      "pairs": [
+        [
+          "CGST",
+          "Union Government"
+        ],
+        [
+          "SGST",
+          "State Government"
+        ],
+        [
+          "A smaller local tax",
+          "Local Government"
+        ]
+      ],
+      "explanation": "CGST goes to the Union Government, SGST goes to the State Government, and local governments collect their own smaller tax.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q120",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "A shop bill shows both CGST and SGST. What does this quietly show us?",
+      "options": [
+        "That the shop has been fined two times",
+        "That two levels of government get tax",
+        "That the customer bought only two items",
+        "That the bill was printed in two copies"
+      ],
+      "answer": 1,
+      "explanation": "CGST goes to the Union Government and SGST to the State Government, so 'even an ordinary shop bill quietly reflects the same levels of government'.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q121",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "CGST goes to the Union Government.",
+      "answer": true,
+      "explanation": "CGST (Central Goods and Services Tax) goes to the Union Government, also called the Central Government. SGST goes to the State Government.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q122",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "SGST stands for State Goods and Services Tax.",
+      "answer": true,
+      "explanation": "The chapter gives SGST as State Goods and Services Tax.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q123",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "The 'C' in CGST stands for 'Citizen'.",
+      "answer": false,
+      "explanation": "The 'C' stands for Central: CGST is the Central Goods and Services Tax.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q124",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Taxes: CGST and SGST",
+      "question": "What does the chapter say about the sample bill it shows?",
+      "options": [
+        "It shows the exact tax rates used by every shop today",
+        "It is a real bill from a famous shop on MG Road, Goa",
+        "It is for learning and may not show current tax rates",
+        "It shows only the tax collected by a Gram Panchayat"
+      ],
+      "answer": 2,
+      "explanation": "The note under the bill says it is 'a sample bill for learning purposes only' and the tax details 'may not reflect current tax rates'.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q125",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Put the journey of tax money in the right order.",
+      "items": [
+        "People pay taxes",
+        "The government collects the taxes",
+        "The government provides public services"
+      ],
+      "explanation": "The chapter's simple connection: people pay taxes, the government collects these taxes, and uses them to provide public services.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q126",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Taxes: CGST and SGST",
+      "question": "What is the connection between taxes and public services?",
+      "options": [
+        "Public services are used to collect even more taxes",
+        "Taxes are paid only by those who use no services",
+        "Public services are free because nobody pays tax",
+        "Collected taxes are used to provide public services"
+      ],
+      "answer": 3,
+      "explanation": "People pay taxes, the government collects them, and uses the money to provide public services that help all of us.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q127",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Assertion (A): The government uses tax revenue to provide and maintain public services and facilities. Reason (R): Only the people who directly pay taxes are entitled to use public services. Which option is correct?",
+      "options": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer": 2,
+      "explanation": "A is true: taxes pay for public services. R is false: public services are 'provided for everyone to use', not only for those who directly pay taxes.",
+      "source": "book:page16"
+    },
+    {
+      "id": "q128",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Only the people who directly pay taxes are entitled to use public services.",
+      "answer": false,
+      "explanation": "Public services are 'services provided for everyone to use', such as roads, hospitals and water supply.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q129",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "A ___ is a part of the money people and businesses pay to the government.",
+      "options": [
+        "tax",
+        "bill",
+        "loan",
+        "coin"
+      ],
+      "answer": "tax",
+      "explanation": "This is the chapter's definition of a tax: money paid to the government on certain earnings, purchases or activities.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q130",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "CGST stands for ___ Goods and Services Tax.",
+      "options": [
+        "Citizen",
+        "Central",
+        "Country",
+        "Capital"
+      ],
+      "answer": "Central",
+      "explanation": "CGST is the Central Goods and Services Tax; it goes to the Union (Central) Government.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q131",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Who collects the taxes that people pay?",
+      "options": [
+        "The shopkeeper",
+        "The candidates",
+        "The government",
+        "The customers"
+      ],
+      "answer": 2,
+      "explanation": "The chapter says: 'people pay taxes, the government collects these taxes'.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q132",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Local governments also collect a tax. How does the chapter describe it?",
+      "options": [
+        "A much bigger CGST",
+        "A second kind of SGST",
+        "A tax on every vote",
+        "Their own smaller tax"
+      ],
+      "answer": 3,
+      "explanation": "Page 7 says: 'Local governments collect their own smaller tax too.'",
+      "source": "book:page7"
+    },
+    {
+      "id": "q133",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Select ALL the true statements about CGST and SGST.",
+      "options": [
+        "CGST goes to the Union Government",
+        "SGST goes to the Local Government",
+        "The 'S' in SGST stands for State",
+        "The 'G' in both stands for Government"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "CGST goes to the Union Government and the 'S' in SGST means State. SGST goes to the State Government, and the 'G' stands for Goods.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q134",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Select ALL the governments that receive the CGST shown on a shop bill.",
+      "options": [
+        "Union Government",
+        "State Government",
+        "Local Government",
+        "Gram Panchayat"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Only one is correct: CGST goes to the Union Government. SGST goes to the State Government, and local governments collect their own smaller tax.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q135",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Taxes: CGST and SGST",
+      "question": "Local governments collect a smaller tax of their own.",
+      "answer": true,
+      "explanation": "The chapter says local governments collect their own smaller tax, which supports street lighting and garbage collection.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q136",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "The CGST on a shop bill goes to the government led by whom?",
+      "options": [
+        "Prime Minister",
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister"
+      ],
+      "answer": 0,
+      "explanation": "CGST goes to the Union Government, and the Union Government is led by the Prime Minister.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q137",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Taxes: CGST and SGST",
+      "question": "The SGST on a shop bill goes to the government led by whom?",
+      "options": [
+        "Sarpanch",
+        "Chief Minister",
+        "Mayor",
+        "Prime Minister"
+      ],
+      "answer": 1,
+      "explanation": "SGST goes to the State Government, and a State Government is led by a Chief Minister.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q138",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "What are public services?",
+      "options": [
+        "Services sold only to wealthy families",
+        "Services used only by tax officers",
+        "Services provided for everyone to use",
+        "Services kept only for city people"
+      ],
+      "answer": 2,
+      "explanation": "Public services are 'services provided for everyone to use', such as roads, hospitals, government schools, water supply and garbage collection.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q139",
+      "type": "multiple",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "Select ALL the examples of public services named in the chapter.",
+      "options": [
+        "Water supply",
+        "Government schools",
+        "A family's kitchen",
+        "A shop's bill counter"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The chapter names roads, hospitals, government schools, water supply and garbage collection. A family kitchen and a shop counter are private.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q140",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Public Services",
+      "question": "Why are public services needed in a city or village?",
+      "options": [
+        "Every family already owns its own roads and streetlights",
+        "Most families do not want clean water or safe roads",
+        "Only a school can arrange benches for every family",
+        "No single family can provide these needs for everyone"
+      ],
+      "answer": 3,
+      "explanation": "Thousands of families need clean water, safe roads, streetlights and garbage collection, and 'no single family can provide these basic needs for everyone'.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q141",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "In the chapter's example, who cooks for you at home when you are hungry?",
+      "options": [
+        "Someone in your family",
+        "The Local Government",
+        "A trained public servant",
+        "The Municipal Mayor"
+      ],
+      "answer": 0,
+      "explanation": "The chapter says: 'When you are hungry, someone in your family cooks for you.' A home's needs are met by the family.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q142",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "In the chapter's example, who arranges new benches when a classroom needs them?",
+      "options": [
+        "The parents",
+        "The school",
+        "The Sarpanch",
+        "The police"
+      ],
+      "answer": 1,
+      "explanation": "'At school, when your classroom needs new benches, the school arranges them for the students.'",
+      "source": "book:page7"
+    },
+    {
+      "id": "q143",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Public Services",
+      "question": "Match each place in the chapter's example to who meets the need there.",
+      "pairs": [
+        [
+          "At home, when you are hungry",
+          "Someone in your family cooks"
+        ],
+        [
+          "At school, when benches are needed",
+          "The school arranges them"
+        ],
+        [
+          "In a whole city or village",
+          "Public services are provided"
+        ]
+      ],
+      "explanation": "A family looks after its home and a school looks after its classrooms, but a whole city or village needs public services provided by governments.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q144",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "Who provides public services such as roads, hospitals and water supply?",
+      "options": [
+        "Families living in the same colony",
+        "Shopkeepers who collect the tax",
+        "Governments working at different levels",
+        "Voters who have won an election"
+      ],
+      "answer": 2,
+      "explanation": "Public services are provided 'by the Governments working at different levels'.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q145",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "Public services are provided only for people who live in cities.",
+      "answer": false,
+      "explanation": "Public services are provided for everyone to use, in a city or a village.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q146",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "Garbage collection is an example of a public service.",
+      "answer": true,
+      "explanation": "The chapter lists roads, hospitals, government schools, water supply and garbage collection as public services.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q147",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Public Services",
+      "question": "Which of these is NOT a public service in the chapter's sense?",
+      "options": [
+        "Water supply to all homes",
+        "Daily garbage collection",
+        "A government school",
+        "A meal cooked at home"
+      ],
+      "answer": 3,
+      "explanation": "A meal cooked at home is provided by your own family, for your family. Public services are provided for everyone to use.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q148",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Public Services",
+      "question": "Thousands of families in a city or village need the same basic things. Which list matches the chapter?",
+      "options": [
+        "Clean water, safe roads, working streetlights, garbage collection",
+        "Clean water, new benches, home-cooked food, garbage collection",
+        "Safe roads, shop bills, working streetlights, secret ballots",
+        "Clean water, safe roads, currency notes, railway tickets"
+      ],
+      "answer": 0,
+      "explanation": "The chapter says thousands of families need 'clean water, safe roads, working streetlights and garbage collection'.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q149",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "Public services are services provided for ___ to use.",
+      "options": [
+        "officers",
+        "everyone",
+        "visitors",
+        "families"
+      ],
+      "answer": "everyone",
+      "explanation": "The definition says public services are 'services provided for everyone to use'.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q150",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Public Services",
+      "question": "A single family can provide clean water, safe roads and streetlights for a whole city.",
+      "answer": false,
+      "explanation": "The chapter says no single family can provide these basic needs for everyone. That is why public services are needed.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q151",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Services",
+      "question": "People pay taxes and the government provides public services. How often do these services help us, according to the chapter?",
+      "options": [
+        "Once every year",
+        "Only at elections",
+        "Every single day",
+        "Only in emergencies"
+      ],
+      "answer": 2,
+      "explanation": "The chapter says public services 'help all of us, every single day'.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q152",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Public Services",
+      "question": "Select ALL the needs of a whole city or village that the chapter lists.",
+      "options": [
+        "Clean water",
+        "Working streetlights",
+        "New classroom benches",
+        "Home-cooked meals"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "A city or village needs clean water, safe roads, working streetlights and garbage collection. Benches are arranged by a school and meals are cooked by a family.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q153",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Behind every public service is a team of people. What do they do with the work of the government?",
+      "options": [
+        "Vote, count, elect, announce and celebrate it",
+        "Buy, sell, tax, bill and deliver it to shops",
+        "Collect, spend, borrow, lend and save it up",
+        "Plan, manage, protect, implement and monitor it"
+      ],
+      "answer": 3,
+      "explanation": "Page 8 says the team of people 'plan, manage, protect, implement and monitor the work of the government'.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q154",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "What does IAS stand for?",
+      "options": [
+        "Indian Administrative Service",
+        "Indian Agricultural Service",
+        "Indian Assembly Service",
+        "Indian Accounts Service"
+      ],
+      "answer": 0,
+      "explanation": "The Clue Box names the Indian Administrative Service (IAS).",
+      "source": "book:page8"
+    },
+    {
+      "id": "q155",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "What does IPS stand for?",
+      "options": [
+        "Indian Public Service",
+        "Indian Police Service",
+        "Indian Postal Service",
+        "Indian Panchayat Service"
+      ],
+      "answer": 1,
+      "explanation": "The Clue Box names the Indian Police Service (IPS), whose officers maintain law and order.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q156",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "What does IFoS stand for?",
+      "options": [
+        "Indian Foreign Service",
+        "Indian Food Service",
+        "Indian Forest Service",
+        "Indian Finance Service"
+      ],
+      "answer": 2,
+      "explanation": "The Clue Box names the Indian Forest Service (IFoS), whose officers protect forests and wildlife.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q157",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Match each short form to its full name.",
+      "pairs": [
+        [
+          "IAS",
+          "Indian Administrative Service"
+        ],
+        [
+          "IPS",
+          "Indian Police Service"
+        ],
+        [
+          "IFoS",
+          "Indian Forest Service"
+        ],
+        [
+          "UPSC",
+          "Union Public Service Commission"
+        ]
+      ],
+      "explanation": "IAS, IPS and IFoS are three public services; the UPSC (Union Public Service Commission) conducts the examinations to select their officers.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q158",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Who conducts the examinations that select officers for the IAS, IPS and IFoS?",
+      "options": [
+        "State Goods and Services Commission",
+        "Indian Administrative Service Board",
+        "Municipal Corporation Committee",
+        "Union Public Service Commission"
+      ],
+      "answer": 3,
+      "explanation": "The chapter says: 'Selection for these services is through examinations conducted by the Union Public Service Commission (UPSC).'",
+      "source": "book:page9"
+    },
+    {
+      "id": "q159",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Selection for these services is through examinations conducted by the Union Public ___ Commission.",
+      "options": [
+        "Service",
+        "Safety",
+        "School",
+        "Sector"
+      ],
+      "answer": "Service",
+      "explanation": "UPSC stands for Union Public Service Commission.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q160",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I protect forests and wildlife.' Who is speaking?",
+      "options": [
+        "An IAS officer",
+        "An IFoS officer",
+        "An IPS officer"
+      ],
+      "answer": 1,
+      "explanation": "Protecting forests and wildlife is the work of the Indian Forest Service (IFoS).",
+      "source": "book:page9"
+    },
+    {
+      "id": "q161",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I maintain law and order and public safety.' Who is speaking?",
+      "options": [
+        "An IAS officer",
+        "An IFoS officer",
+        "An IPS officer"
+      ],
+      "answer": 2,
+      "explanation": "Maintaining law and order and public safety is the work of the Indian Police Service (IPS).",
+      "source": "book:page9"
+    },
+    {
+      "id": "q162",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I may work as a district administrator.' Who is speaking?",
+      "options": [
+        "An IAS officer",
+        "An IPS officer",
+        "An IFoS officer"
+      ],
+      "answer": 0,
+      "explanation": "An officer of the Indian Administrative Service (IAS) may work as a district administrator.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q163",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I coordinate the work of different departments.' Who is speaking?",
+      "options": [
+        "An IPS officer",
+        "An IAS officer",
+        "An IFoS officer"
+      ],
+      "answer": 1,
+      "explanation": "Coordinating the work of different departments is an IAS clue. An IPS officer coordinates police action, not departments.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q164",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I manage and conserve natural resources.' Who is speaking?",
+      "options": [
+        "An IAS officer",
+        "An IPS officer",
+        "An IFoS officer"
+      ],
+      "answer": 2,
+      "explanation": "Managing and conserving natural resources is the work of the Indian Forest Service (IFoS).",
+      "source": "book:page9"
+    },
+    {
+      "id": "q165",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I coordinate police action in a large area.' Who is speaking?",
+      "options": [
+        "An IPS officer",
+        "An IAS officer",
+        "An IFoS officer"
+      ],
+      "answer": 0,
+      "explanation": "Coordinating police action is an IPS clue. The IAS clue is about coordinating the work of different departments.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q166",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I make sure government decisions reach people.' Who is speaking?",
+      "options": [
+        "An IPS officer",
+        "An IAS officer",
+        "An IFoS officer"
+      ],
+      "answer": 1,
+      "explanation": "Making sure government decisions reach people is one of the four IAS clues on page 8.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q167",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I keep India's natural heritage safe.' Who is speaking?",
+      "options": [
+        "An IAS officer",
+        "An IPS officer",
+        "An IFoS officer"
+      ],
+      "answer": 2,
+      "explanation": "Natural heritage means forests, wildlife and natural resources, which the Indian Forest Service (IFoS) protects.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q168",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I help the government plan and implement programmes.' Who is speaking?",
+      "options": [
+        "An IAS officer",
+        "An IPS officer",
+        "An IFoS officer"
+      ],
+      "answer": 0,
+      "explanation": "Helping the government plan and implement programmes is the first IAS clue on page 8.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q169",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "'I lead and manage police teams.' Who is speaking?",
+      "options": [
+        "An IAS officer",
+        "An IPS officer",
+        "An IFoS officer"
+      ],
+      "answer": 1,
+      "explanation": "Leading and managing police teams is the work of the Indian Police Service (IPS).",
+      "source": "book:page9"
+    },
+    {
+      "id": "q170",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Match each service to a clue about its work.",
+      "pairs": [
+        [
+          "IAS",
+          "Plans and implements government programmes"
+        ],
+        [
+          "IPS",
+          "Maintains law and order and public safety"
+        ],
+        [
+          "IFoS",
+          "Protects forests and wildlife"
+        ]
+      ],
+      "explanation": "IAS officers help plan and implement programmes, IPS officers maintain law and order, and IFoS officers protect forests and wildlife.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q171",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Select ALL the clues that describe an IAS officer.",
+      "options": [
+        "Coordinates the work of different departments",
+        "May work as a district administrator",
+        "Leads and manages police teams",
+        "Protects forests and wildlife"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "IAS officers coordinate departments and may work as district administrators. Leading police teams is IPS work and protecting forests is IFoS work.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q172",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Select ALL the clues that belong to the Indian Forest Service.",
+      "options": [
+        "Keeps India's natural heritage safe",
+        "Manages and conserves natural resources",
+        "Maintains law and order",
+        "Makes sure government decisions reach people"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The IFoS keeps natural heritage safe and conserves natural resources. Law and order is an IPS clue, and making decisions reach people is an IAS clue.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q173",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "Officers for the IAS, IPS and IFoS are selected through examinations conducted by the UPSC.",
+      "answer": true,
+      "explanation": "Selection for these services is through examinations conducted by the Union Public Service Commission (UPSC).",
+      "source": "book:page9"
+    },
+    {
+      "id": "q174",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "IFoS officers are chosen by voters through a secret ballot.",
+      "answer": false,
+      "explanation": "Public servants such as IFoS officers are selected through UPSC examinations. It is elected representatives who are chosen by secret ballot.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q175",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "An IPS officer's main work is to protect forests and wildlife.",
+      "answer": false,
+      "explanation": "Protecting forests and wildlife is IFoS work. IPS officers maintain law and order and public safety.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q176",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "What does the chapter call the people who work in services like the IAS, IPS and IFoS?",
+      "options": [
+        "Elected representatives",
+        "Trained public servants",
+        "Registered voters",
+        "Local councillors"
+      ],
+      "answer": 1,
+      "explanation": "Page 8 says: 'These trained public servants work in different services, each with a special role to play.' They are selected, not elected.",
+      "source": "book:page8"
+    },
+    {
+      "id": "q177",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "How is an IAS officer different from an MLA, according to the chapter?",
+      "options": [
+        "The officer is elected; the MLA is selected by examination",
+        "Both are selected through the UPSC's examinations",
+        "The officer is selected by examination; the MLA is elected",
+        "Both are elected by the voters in a State Election"
+      ],
+      "answer": 2,
+      "explanation": "IAS officers are selected through UPSC examinations, while MLAs are elected by voters in a State Election.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q178",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "A forest fire is threatening wild animals. Which officer works with teams that protect forests and animals?",
+      "options": [
+        "An IAS officer",
+        "An IPS officer",
+        "An IFoS officer"
+      ],
+      "answer": 2,
+      "explanation": "'I work with teams that protect forests and animals' is an Indian Forest Service (IFoS) clue.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q179",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "How many public services are named in the Clue Box of the Public Service Hunt?",
+      "options": [
+        "Two services",
+        "Four services",
+        "Five services",
+        "Three services"
+      ],
+      "answer": 3,
+      "explanation": "The Clue Box names three: the Indian Police Service (IPS), the Indian Forest Service (IFoS) and the Indian Administrative Service (IAS).",
+      "source": "book:page8"
+    },
+    {
+      "id": "q180",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Public Servants: IAS, IPS and IFoS",
+      "question": "UPSC stands for Union Police Service Commission.",
+      "answer": false,
+      "explanation": "The 'P' stands for Public: UPSC is the Union Public Service Commission.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q181",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "In a democracy, who chooses the leaders?",
+      "options": [
+        "The people",
+        "The kings",
+        "The police",
+        "The officers"
+      ],
+      "answer": 0,
+      "explanation": "The chapter says: 'In a Democracy, people are the ones who choose their leaders.'",
+      "source": "book:page10"
+    },
+    {
+      "id": "q182",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "From what age can an eligible, registered Indian citizen vote?",
+      "options": [
+        "16 or above",
+        "18 or above",
+        "21 or above",
+        "25 or above"
+      ],
+      "answer": 1,
+      "explanation": "Every Indian citizen aged 18 or above who is eligible and registered as a voter can vote.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q183",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "What is the process of choosing leaders called?",
+      "options": [
+        "An examination",
+        "An inspection",
+        "An election",
+        "An exhibition"
+      ],
+      "answer": 2,
+      "explanation": "The chapter says: 'This process of choosing leaders is called an election.' Examinations are used to select public servants, not leaders.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q184",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Voters choose, through a secret ___, who will represent them.",
+      "options": [
+        "budget",
+        "letter",
+        "ticket",
+        "ballot"
+      ],
+      "answer": "ballot",
+      "explanation": "The chapter says people choose 'through a SECRET BALLOT, who will represent them'.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q185",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "What do elected representatives do for the people who chose them?",
+      "options": [
+        "Make decisions on their behalf",
+        "Pay all the taxes on their behalf",
+        "Cast secret votes in their place",
+        "Clean the public parks for them"
+      ],
+      "answer": 0,
+      "explanation": "Voters choose who will 'represent them and make decisions on their behalf'.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q186",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Select ALL the conditions the chapter gives for an Indian citizen to vote.",
+      "options": [
+        "Aged 18 or above",
+        "Registered as a voter",
+        "Owns a shop or business",
+        "Has passed a UPSC examination",
+        "Pays CGST every month"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "A voter must be an Indian citizen aged 18 or above who is eligible and registered as a voter. Owning a shop, passing an examination or paying CGST is not needed.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q187",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Select ALL the true statements about voting in India.",
+      "options": [
+        "The vote is cast by secret ballot",
+        "A voter must be registered",
+        "A voter must be 18 or above",
+        "A voter must own a shop",
+        "A voter must pass an examination"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Three are true: voting is by secret ballot, and a voter must be 18 or above, eligible and registered. Owning a shop or passing an examination is not needed.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q188",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Every Indian citizen aged 16 or above can vote.",
+      "answer": false,
+      "explanation": "The voting age given in the chapter is 18 or above, and the citizen must be eligible and registered as a voter.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q189",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "In India, your vote is secret.",
+      "answer": true,
+      "explanation": "The chapter's poster says 'YOUR VOTE IS SECRET', and people vote through a secret ballot.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q190",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Voting and the Secret Ballot",
+      "question": "An 18-year-old citizen can vote even without being registered as a voter.",
+      "answer": false,
+      "explanation": "Age alone is not enough. The chapter says the citizen must be 'eligible and registered as a voter'.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q191",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Voting and the Secret Ballot",
+      "question": "What does 'YOUR VOTE IS SECRET' tell a voter?",
+      "options": [
+        "The voter's name is kept off the list",
+        "The voter's choice is kept secret",
+        "The election date is kept a secret",
+        "The winner's name is kept a secret"
+      ],
+      "answer": 1,
+      "explanation": "People vote through a secret ballot, so whom a voter chose stays secret.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q192",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Voting and the Secret Ballot",
+      "question": "How do voting and elections help people, according to the chapter?",
+      "options": [
+        "They help collect CGST and SGST from all the shops",
+        "They help select officers for the IAS and the IPS",
+        "They help choose leaders and make decisions fairly",
+        "They help repair potholes and broken streetlights"
+      ],
+      "answer": 2,
+      "explanation": "The chapter says: 'Voting and elections help people choose leaders and make decisions fairly.'",
+      "source": "book:page10"
+    },
+    {
+      "id": "q193",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Arjun is an Indian citizen aged 17. Meena is 19, eligible and registered as a voter. Who can vote?",
+      "options": [
+        "Only Arjun",
+        "Both of them",
+        "Neither one",
+        "Only Meena"
+      ],
+      "answer": 3,
+      "explanation": "A voter must be 18 or above, eligible and registered. Meena meets every condition; Arjun is not yet 18.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q194",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Kabir is 30 years old but is not on the voters' list. What does the chapter's rule say he needs before he can vote?",
+      "options": [
+        "To be registered as a voter",
+        "To pass a UPSC examination",
+        "To pay CGST on a shop bill",
+        "To be chosen by a Sarpanch"
+      ],
+      "answer": 0,
+      "explanation": "Being 18 or above is not enough: a citizen must also be eligible and registered as a voter.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q195",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Match each term to its meaning in the chapter.",
+      "pairs": [
+        [
+          "Tax",
+          "Money paid to the government"
+        ],
+        [
+          "Election",
+          "The process of choosing leaders"
+        ],
+        [
+          "Public service",
+          "A service provided for everyone to use"
+        ],
+        [
+          "Democracy",
+          "People choose their leaders"
+        ]
+      ],
+      "explanation": "A tax is money paid to the government, an election is the process of choosing leaders, a public service is for everyone to use, and in a democracy people choose their leaders.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q196",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Put these steps of how a citizen chooses a representative in order.",
+      "items": [
+        "The citizen registers as a voter at 18 or above",
+        "The citizen votes by secret ballot",
+        "The winner makes decisions on people's behalf"
+      ],
+      "explanation": "An eligible citizen aged 18 or above registers as a voter, votes through a secret ballot, and the elected representative then makes decisions on the people's behalf.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q197",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Voting and the Secret Ballot",
+      "question": "In India, who can vote?",
+      "options": [
+        "Any person who is living or working in India",
+        "Eligible, registered citizens aged 18 or above",
+        "Only citizens who pay CGST and SGST on bills",
+        "Only citizens selected by a UPSC examination"
+      ],
+      "answer": 1,
+      "explanation": "Every Indian citizen aged 18 or above who is eligible and registered as a voter can vote.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q198",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Voting and the Secret Ballot",
+      "question": "In a democracy, leaders are chosen by the people.",
+      "answer": true,
+      "explanation": "'In a Democracy, people are the ones who choose their leaders.'",
+      "source": "book:page10"
+    },
+    {
+      "id": "q199",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Voting and the Secret Ballot",
+      "question": "Which word names the PROCESS of choosing leaders, not the secret way a vote is cast?",
+      "options": [
+        "Ballot box",
+        "Candidate",
+        "Election",
+        "Voters' list"
+      ],
+      "answer": 2,
+      "explanation": "The process of choosing leaders is called an election. The secret ballot is the way each vote is cast.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q200",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "Which statement correctly explains why India holds elections at different levels?",
+      "options": [
+        "Each level of government works only in cities",
+        "Each level of government has its own currency",
+        "Each level holds elections on the same day",
+        "Each level has its own elected representatives"
+      ],
+      "answer": 3,
+      "explanation": "India holds different elections for the Union, State and Local Governments 'because each level has its own elected representatives'.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q201",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "Who gets elected in a General or National Election?",
+      "options": [
+        "Members of Parliament (MPs)",
+        "Members of the Legislative Assembly (MLAs)",
+        "Sarpanch and other village members",
+        "Councillors and the city Mayor"
+      ],
+      "answer": 0,
+      "explanation": "In a General or National Election, Members of Parliament (MPs) are elected and the Union Government is formed.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q202",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "Who gets elected in a State Election?",
+      "options": [
+        "MPs",
+        "MLAs",
+        "Mayors",
+        "Sarpanches"
+      ],
+      "answer": 1,
+      "explanation": "In a State Election, Members of the Legislative Assembly (MLAs) are elected and the State Government is formed.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q203",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "What does MP stand for?",
+      "options": [
+        "Member of Panchayat",
+        "Minister of Parliament",
+        "Member of Parliament",
+        "Mayor of the Province"
+      ],
+      "answer": 2,
+      "explanation": "MPs are Members of Parliament, elected in a General or National Election.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q204",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "What does MLA stand for?",
+      "options": [
+        "Member of the Local Assembly",
+        "Minister of the Legislative Area",
+        "Mayor of the Local Administration",
+        "Member of the Legislative Assembly"
+      ],
+      "answer": 3,
+      "explanation": "MLAs are Members of the Legislative Assembly, elected in a State Election.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q205",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "MLA stands for Member of the Legislative ___.",
+      "options": [
+        "Assembly",
+        "Authority",
+        "Committee",
+        "Parliament"
+      ],
+      "answer": "Assembly",
+      "explanation": "MLA stands for Member of the Legislative Assembly. MPs are Members of Parliament.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q206",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "Match each election to who gets elected.",
+      "pairs": [
+        [
+          "General Election",
+          "Members of Parliament (MPs)"
+        ],
+        [
+          "State Election",
+          "Members of the Legislative Assembly"
+        ],
+        [
+          "Local Body Election (village)",
+          "Sarpanch and other members"
+        ],
+        [
+          "Local Body Election (city)",
+          "Councillors and Mayor"
+        ]
+      ],
+      "explanation": "MPs are elected in the General Election and MLAs in a State Election. In Local Body Elections a village elects a Sarpanch and other members, and a city elects Councillors and a Mayor.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q207",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "Match each election to the government it forms.",
+      "pairs": [
+        [
+          "General or National Election",
+          "Union Government"
+        ],
+        [
+          "State Election",
+          "State Government"
+        ],
+        [
+          "Local Body Election",
+          "Local Government"
+        ]
+      ],
+      "explanation": "The General or National Election forms the Union Government, a State Election forms the State Government, and a Local Body Election forms the Local Government.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q208",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "Arrange these elections by the size of the area of the government they form, smallest first.",
+      "items": [
+        "Local Body Election",
+        "State Election",
+        "General Election"
+      ],
+      "explanation": "A Local Body Election forms the Local Government, a State Election the State Government, and the General Election the Union Government for the whole country.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q209",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "Which government is formed after a General or National Election?",
+      "options": [
+        "Union Government",
+        "Local Government",
+        "State Government"
+      ],
+      "answer": 0,
+      "explanation": "MPs are elected in a General or National Election and the Union Government is formed.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q210",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "A Local Body Election forms which government?",
+      "options": [
+        "State Government",
+        "Local Government",
+        "Union Government"
+      ],
+      "answer": 1,
+      "explanation": "In a Local Body Election a Sarpanch and other members (village) or Councillors and a Mayor (city) are elected to form the Local Government.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q211",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "MLAs are elected to form which government?",
+      "options": [
+        "Local Government",
+        "Union Government",
+        "State Government"
+      ],
+      "answer": 2,
+      "explanation": "Members of the Legislative Assembly (MLAs) are elected in a State Election, and the State Government is formed.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q212",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "In a village, who is elected in a Local Body Election?",
+      "options": [
+        "Councillors and the Mayor",
+        "Sarpanch and other members",
+        "MPs and the Prime Minister",
+        "MLAs and a Chief Minister"
+      ],
+      "answer": 1,
+      "explanation": "In a village's Local Body Election, the Sarpanch and other members are elected. Councillors and a Mayor are elected in a city.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q213",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "In a city, who is elected in a Local Body Election?",
+      "options": [
+        "Sarpanch and members",
+        "MPs and Prime Minister",
+        "Councillors and Mayor",
+        "MLAs and Chief Minister"
+      ],
+      "answer": 2,
+      "explanation": "In a city's Local Body Election, Councillors and a Mayor are elected. A Sarpanch and other members are elected in a village.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q214",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Elections at Different Levels",
+      "question": "Why does one village need three separate elections instead of just one?",
+      "options": [
+        "Its people must vote three times for the same Sarpanch",
+        "Its three streets each choose their own Prime Minister",
+        "Its voters are divided by law into three age groups",
+        "Its people elect representatives for all three levels"
+      ],
+      "answer": 3,
+      "explanation": "Each level of government (Local, State and Union) has its own elected representatives, so the village's voters take part in a Local Body, a State and a General Election.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q215",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "Members of Parliament (MPs) are chosen in a General or National Election.",
+      "answer": true,
+      "explanation": "MPs are chosen in a General or National Election. MLAs are chosen in a State Election.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q216",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "Councillors and a Mayor are elected in a city's Local Body Election.",
+      "answer": true,
+      "explanation": "The table on page 11 shows that a city's Local Body Election elects Councillors and a Mayor.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q217",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Elections at Different Levels",
+      "question": "Elections at the national, state and local levels always happen on the same day.",
+      "answer": false,
+      "explanation": "The chapter says: 'Elections happen at different levels and at different times.'",
+      "source": "book:page11"
+    },
+    {
+      "id": "q218",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "Which list names the three types of elections held in India?",
+      "options": [
+        "General, State and Local Body Elections",
+        "General, District and Colony Elections",
+        "National, Royal and Village Elections",
+        "State, School and Local Body Elections"
+      ],
+      "answer": 0,
+      "explanation": "The table on page 11 lists the General or National Election, the State Election and the Local Body Election.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q219",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "For the Election Date Hunt, which sources does the chapter suggest using?",
+      "options": [
+        "A shop bill, a railway ticket, or a new currency note",
+        "A newspaper, an official election website, or an adult",
+        "A treasure map, a route map, or a school calendar box",
+        "A Sarpanch, a Mayor, or the Prime Minister's own office"
+      ],
+      "answer": 1,
+      "explanation": "The mission says: 'Use a newspaper, an official election website, or ask an adult' to find out when the next elections will take place.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q220",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Elections at Different Levels",
+      "question": "Leela's family in a village votes for a Sarpanch, an MLA and an MP in three elections. How many levels of government are they helping to form?",
+      "options": [
+        "1 level",
+        "2 levels",
+        "3 levels",
+        "4 levels"
+      ],
+      "answer": 2,
+      "explanation": "A Sarpanch belongs to the Local Government, an MLA to the State Government and an MP to the Union Government: three levels.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q221",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elections at Different Levels",
+      "question": "Which election is also called the National Election?",
+      "options": [
+        "The State Election",
+        "The Local Body Election",
+        "The Village Election",
+        "The General Election"
+      ],
+      "answer": 3,
+      "explanation": "The table names it the 'General or National Election', in which MPs are elected.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q222",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "Select ALL who are elected in Local Body Elections.",
+      "options": [
+        "A Sarpanch",
+        "Councillors",
+        "Members of Parliament",
+        "Members of the Legislative Assembly"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "A Sarpanch (village) and Councillors (city) are elected in Local Body Elections. MPs are elected in the General Election and MLAs in a State Election.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q223",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "The MPs elected in a General Election are led by whom?",
+      "options": [
+        "Prime Minister",
+        "Sarpanch",
+        "Mayor",
+        "Chief Minister"
+      ],
+      "answer": 0,
+      "explanation": "The table says Members of Parliament (MPs) are led by the Prime Minister, and they form the Union Government.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q224",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Elections at Different Levels",
+      "question": "Each level of government has its own elected representatives.",
+      "answer": true,
+      "explanation": "This is the reason the chapter gives for holding different elections for the Union, State and Local Governments.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q225",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Elections at Different Levels",
+      "question": "Select ALL the true statements about elections in India.",
+      "options": [
+        "MPs form the Union Government",
+        "A General Election is also called a National Election",
+        "MLAs are elected in Local Body Elections",
+        "A Sarpanch is elected in a State Election"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "MPs form the Union Government and the General Election is also called the National Election. MLAs are elected in a State Election and a Sarpanch in a Local Body Election.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q226",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Responsibilities of Citizens",
+      "question": "Whose responsibility is it to look after the needs of a country?",
+      "options": [
+        "The shopkeepers",
+        "The government",
+        "The candidates",
+        "The neighbours"
+      ],
+      "answer": 1,
+      "explanation": "'It is the responsibility of the government to look after the needs of a country.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q227",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Responsibilities of Citizens",
+      "question": "Whose responsibility is it to help in the smooth functioning of the government?",
+      "options": [
+        "The police",
+        "The kings",
+        "The people",
+        "The Mayors"
+      ],
+      "answer": 2,
+      "explanation": "'It is the responsibility of the people to help in the smooth functioning of the government.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q228",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Responsibilities of Citizens",
+      "question": "What are the two main responsibilities of the citizens of a country?",
+      "options": [
+        "Collecting the taxes and repairing the highways",
+        "Selecting officers and conducting examinations",
+        "Printing the currency and defending the borders",
+        "Participating in elections and caring for property"
+      ],
+      "answer": 3,
+      "explanation": "The chapter names two: 'participation in elections and caring for public and private property'.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q229",
+      "type": "multiple",
+      "difficulty": "simple",
+      "topic": "Responsibilities of Citizens",
+      "question": "Select ALL the main responsibilities of citizens named in the chapter.",
+      "options": [
+        "Participation in elections",
+        "Caring for public and private property",
+        "Leading police teams",
+        "Conducting UPSC examinations"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The two main responsibilities are participation in elections and caring for public and private property. Police teams are led by IPS officers and examinations are conducted by the UPSC.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q230",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Responsibilities of Citizens",
+      "question": "How can people help make their locality, state and country a better place?",
+      "options": [
+        "By getting involved in their community's daily activities",
+        "By leaving all the community work to the government alone",
+        "By voting only when the Union Government asks them to",
+        "By paying their taxes and then doing nothing more at all"
+      ],
+      "answer": 0,
+      "explanation": "People can help 'by getting involved in the day-to-day activities of their community'.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q231",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Responsibilities of Citizens",
+      "question": "What do elections give citizens a chance to do?",
+      "options": [
+        "Collect their own local taxes",
+        "Choose their representatives",
+        "Become public servants",
+        "Select the IAS officers"
+      ],
+      "answer": 1,
+      "explanation": "'Elections give citizens a chance to choose their representatives.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q232",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Responsibilities of Citizens",
+      "question": "How should every eligible citizen use the right to vote?",
+      "options": [
+        "Quickly and carelessly",
+        "Rarely and unwillingly",
+        "Carefully and responsibly",
+        "Loudly and very publicly"
+      ],
+      "answer": 2,
+      "explanation": "'Every eligible citizen should use their right to vote carefully and responsibly.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q233",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Responsibilities of Citizens",
+      "question": "Voting helps citizens have a say in what?",
+      "options": [
+        "How much CGST and SGST each shop must charge them",
+        "Which officers the UPSC selects for the IAS and IPS",
+        "Which students get the new benches in a classroom",
+        "How their country, state or local area is governed"
+      ],
+      "answer": 3,
+      "explanation": "'Voting helps citizens have a say in how their country, state or local area is governed.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q234",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Responsibilities of Citizens",
+      "question": "Which situation best shows a citizen's responsibility, rather than the government's?",
+      "options": [
+        "Keeping the park clean",
+        "Building a new park",
+        "Appointing a park caretaker",
+        "Repairing a broken park bench"
+      ],
+      "answer": 0,
+      "explanation": "Citizens must use public property responsibly and not litter. Building parks, appointing caretakers and repairs are the government's work.",
+      "source": "book:page17"
+    },
+    {
+      "id": "q235",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Responsibilities of Citizens",
+      "question": "Why do a citizen's responsibilities NOT end after paying taxes?",
+      "options": [
+        "Citizens must also repair the state highways",
+        "Citizens must also vote and care for property",
+        "Citizens must also select the IAS officers",
+        "Citizens must also print the country's currency"
+      ],
+      "answer": 1,
+      "explanation": "The two main responsibilities of citizens are participating in elections and caring for public and private property, so paying taxes is not the end.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q236",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Responsibilities of Citizens",
+      "question": "According to the chapter, citizens have no part to play once the government is formed.",
+      "answer": false,
+      "explanation": "It is the responsibility of the people to help in the smooth functioning of the government by getting involved in their community.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q237",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Responsibilities of Citizens",
+      "question": "Citizens should take care of both public property and private property.",
+      "answer": true,
+      "explanation": "'Citizens should take care of both public property and private property.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q238",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Responsibilities of Citizens",
+      "question": "We must respect and protect the belongings and property of others.",
+      "answer": true,
+      "explanation": "The chapter says: 'We must also respect and protect the belongings and property of others.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q239",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Responsibilities of Citizens",
+      "question": "The park in Clue 4 'belongs to everyone, including you'. What right does this give you?",
+      "options": [
+        "The right to damage what you dislike",
+        "The right to keep other people out",
+        "The right to enjoy the shared place",
+        "The right to take the benches home"
+      ],
+      "answer": 2,
+      "explanation": "The clue says: 'You have every right to enjoy this shared place.' With that right comes the responsibility to care for it.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q240",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Responsibilities of Citizens",
+      "question": "Every eligible citizen should use their right to ___ carefully and responsibly.",
+      "options": [
+        "rule",
+        "shop",
+        "play",
+        "vote"
+      ],
+      "answer": "vote",
+      "explanation": "The chapter says every eligible citizen should use their right to vote carefully and responsibly.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q241",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Responsibilities of Citizens",
+      "question": "Paying taxes is the only responsibility a citizen has towards the country.",
+      "answer": false,
+      "explanation": "Citizens must also participate in elections and care for public and private property.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q242",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Responsibilities of Citizens",
+      "question": "By getting involved in their community's day-to-day activities, which three places can people make better?",
+      "options": [
+        "Their locality, state and country",
+        "Their home, school and playground",
+        "Their street, shop and bus stop",
+        "Their village, kingdom and world"
+      ],
+      "answer": 0,
+      "explanation": "People can help the government 'in making their locality, state and country a better place'.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q243",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Which of these is public property?",
+      "options": [
+        "Your school bag",
+        "A public park",
+        "A friend's cycle",
+        "A family's car"
+      ],
+      "answer": 1,
+      "explanation": "Public property, such as parks, roads, schools, buses and monuments, belongs to everyone. A bag, a cycle and a family car are private property.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q244",
+      "type": "multiple",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Select ALL the examples of public property given in the chapter.",
+      "options": [
+        "Buses",
+        "Monuments",
+        "A neighbour's bicycle",
+        "A friend's pencil box"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The chapter lists parks, roads, schools, buses and monuments as public property. A bicycle or pencil box belongs to one person.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q245",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Who does public property belong to?",
+      "options": [
+        "To the Mayor",
+        "To the police",
+        "To everyone",
+        "To no one"
+      ],
+      "answer": 2,
+      "explanation": "The chapter says public property 'belongs to everyone'.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q246",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "How should we use public property?",
+      "options": [
+        "Freely, since no one person owns it",
+        "Rarely, so that it never wears out",
+        "Carelessly, as caretakers will fix it",
+        "Responsibly, preventing damage or misuse"
+      ],
+      "answer": 3,
+      "explanation": "'We should use it responsibly and prevent damage or misuse.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q247",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Where should garbage always be thrown?",
+      "options": [
+        "In the dustbin",
+        "By the roadside",
+        "In the park",
+        "At the beach"
+      ],
+      "answer": 0,
+      "explanation": "One of the steps says: 'Always throw garbage in the dustbin.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q248",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "If you are on a picnic, what should you do before leaving?",
+      "options": [
+        "Leave the litter for the park caretaker",
+        "Clear the litter and put it in the bin",
+        "Hide the litter under the park benches",
+        "Carry the litter to the nearest street"
+      ],
+      "answer": 1,
+      "explanation": "'If on a picnic, always clear the litter and put it in the bin before leaving.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q249",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Put these picnic steps in the order a caring citizen follows.",
+      "items": [
+        "Enjoy the picnic",
+        "Clear up the litter",
+        "Put the litter in the bin",
+        "Leave the picnic spot"
+      ],
+      "explanation": "The step says to always clear the litter and put it in the bin BEFORE leaving the picnic spot.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q250",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "According to the steps, how can public transport get damaged?",
+      "options": [
+        "By throwing garbage into the dustbins",
+        "By standing in a queue at the bus stop",
+        "By scratching surfaces or tearing seats",
+        "By buying a ticket for every journey"
+      ],
+      "answer": 2,
+      "explanation": "The step says: 'Do not damage public transport by scratching surfaces or tearing seats.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q251",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "What should we do in places of worship?",
+      "options": [
+        "Write our names on the oldest walls",
+        "Leave our litter for others to clear",
+        "Ignore the rules meant for visitors",
+        "Respect the culture and follow the rules"
+      ],
+      "answer": 3,
+      "explanation": "'In places of worship, respect the culture and follow the rules.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q252",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Which of these should we NOT do to historical monuments?",
+      "options": [
+        "Write on them",
+        "Visit them",
+        "Protect them",
+        "Respect them"
+      ],
+      "answer": 0,
+      "explanation": "The step says: 'Do not litter, write on or otherwise damage historical monuments.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q253",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "Match each place to the right way to behave there.",
+      "pairs": [
+        [
+          "On a picnic",
+          "Clear the litter into the bin before leaving"
+        ],
+        [
+          "In a place of worship",
+          "Respect the culture and follow the rules"
+        ],
+        [
+          "On public transport",
+          "Do not scratch surfaces or tear seats"
+        ],
+        [
+          "At a historical monument",
+          "Do not litter, write on or damage it"
+        ]
+      ],
+      "explanation": "These are four of the chapter's steps to care for public property.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q254",
+      "type": "multiple",
+      "difficulty": "tricky",
+      "topic": "Caring for Public Property",
+      "question": "Select ALL the actions that go AGAINST the steps to care for public property.",
+      "options": [
+        "Spitting on the road",
+        "Tearing seats in a bus",
+        "Throwing garbage in the dustbin",
+        "Using a toilet"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The steps say do not spit on the road and do not damage public transport by tearing seats. Using a dustbin and a toilet are exactly what the steps ask for.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q255",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "The steps say litter may be left at a picnic spot if no dustbin is close by.",
+      "answer": false,
+      "explanation": "The step says to ALWAYS clear the litter and put it in the bin before leaving a picnic.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q256",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Always using a toilet helps keep our neighbourhood safe and hygienic.",
+      "answer": true,
+      "explanation": "The step says: 'Always use a toilet and help keep our neighbourhood safe and hygienic.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q257",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Caring for Public Property",
+      "question": "Public property belongs to the government, not to the people.",
+      "answer": false,
+      "explanation": "Public property 'belongs to everyone', which is why every citizen must care for it.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q258",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "We should not litter streets, parks, beaches or other public places.",
+      "answer": true,
+      "explanation": "The first step says: 'Do not litter the streets, parks, beaches or other public places.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q259",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Caring for Public Property",
+      "question": "Which action follows the chapter's steps to care for public property?",
+      "options": [
+        "Scratching your name neatly on a bus seat",
+        "Throwing a wrapper into a dustbin at the beach",
+        "Writing a kind message on a monument wall",
+        "Spitting only at the side of the main road"
+      ],
+      "answer": 1,
+      "explanation": "Garbage should always go in the dustbin. Scratching bus seats, writing on monuments and spitting on the road all break the steps, however neatly or kindly they are done.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q260",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "Besides public property, what else must we respect and protect?",
+      "options": [
+        "Only the things that we own ourselves",
+        "Only the parks nearest to our homes",
+        "The belongings and property of others",
+        "Only the monuments in the big cities"
+      ],
+      "answer": 2,
+      "explanation": "'We must also respect and protect the belongings and property of others.'",
+      "source": "book:page13"
+    },
+    {
+      "id": "q261",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "Which pair states two responsibilities of a citizen towards public property?",
+      "options": [
+        "Build new parks; appoint caretakers for them",
+        "Collect local taxes; repair the streetlights",
+        "Conduct elections; count the secret ballots",
+        "Do not litter; do not damage public transport"
+      ],
+      "answer": 3,
+      "explanation": "Not littering and not damaging public transport are two of the steps for citizens. Building parks, collecting taxes and conducting elections are not citizens' steps for public property.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q262",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "Names have been scratched on the wall of an old fort. Which step to care for public property was broken?",
+      "options": [
+        "Do not write on or damage historical monuments",
+        "Always throw your garbage into the dustbin",
+        "Do not spit on the road or in public places",
+        "Always clear the litter after your picnic"
+      ],
+      "answer": 0,
+      "explanation": "An old fort is a historical monument, and the step says not to litter, write on or otherwise damage historical monuments.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q263",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "Rani sees a classmate tearing a bus seat. Which idea from the chapter should she share?",
+      "options": [
+        "A bus belongs only to its driver and conductor",
+        "A bus is public property that belongs to everyone",
+        "A bus is the private property of ticket buyers",
+        "A bus is cared for only by the Union Government"
+      ],
+      "answer": 1,
+      "explanation": "Buses are named as public property, which belongs to everyone, and the steps say not to damage public transport by tearing seats.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q264",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Caring for Public Property",
+      "question": "Which message ends the chapter's steps to care for public property?",
+      "options": [
+        "Be a voter who pays the most tax",
+        "Be a leader who wins every election",
+        "Be a citizen who makes a difference",
+        "Be a visitor who leaves no litter"
+      ],
+      "answer": 2,
+      "explanation": "Page 14 ends with: 'Be a citizen who makes a difference.'",
+      "source": "book:page14"
+    },
+    {
+      "id": "q265",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Caring for Public Property",
+      "question": "Select ALL the public places the steps tell us not to litter.",
+      "options": [
+        "Streets",
+        "Beaches",
+        "Your own bedroom",
+        "A friend's school bag"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The step names 'the streets, parks, beaches or other public places'. A bedroom and a school bag are not public places.",
+      "source": "book:page14"
+    }
+  ]
+}

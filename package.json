@@ -1,6 +1,6 @@
 {
   "name": "raayan-quizz",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Raayan Quizz — playful offline quiz app + flipbook reader (web, PWA and Android via Capacitor).",
   "private": true,
   "type": "module",
@@ -27,6 +27,8 @@
     "@capacitor/android": "^8.6.0",
     "@capacitor/app": "^8.0.0",
     "@capacitor/cli": "^8.6.0",
-    "@capacitor/core": "^8.6.0"
+    "@capacitor/core": "^8.6.0",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/share": "^8.0.3"
   }
 }

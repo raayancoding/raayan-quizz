@@ -1,0 +1,1970 @@
+{
+  "schemaVersion": 1,
+  "id": "mathematics-ch76-metric-measures-time-and-money",
+  "title": "Metric Measures, Time and Money",
+  "subject": "Mathematics",
+  "grade": 4,
+  "sourceDir": "output/Mathematics/76_Metric-Measures-Time-and-Money",
+  "chapter": "76. Metric Measures, Time and Money",
+  "topic": "Full Chapter",
+  "description": "Practise measuring and converting length, weight and capacity, working with rupees and paise, reading 12-hour and 24-hour clocks and finding elapsed time.",
+  "tags": [
+    "mathematics",
+    "grade4",
+    "measurement",
+    "length",
+    "weight",
+    "capacity",
+    "unit-conversion",
+    "money",
+    "time",
+    "24-hour-clock",
+    "elapsed-time"
+  ],
+  "cards": [
+    {
+      "front": "Which standard units measure length?",
+      "back": "mm, cm, m and km. 10 mm = 1 cm, 100 cm = 1 m, 1,000 m = 1 km. Kilo means thousand."
+    },
+    {
+      "front": "Big unit → small unit: what do I do?",
+      "back": "Multiply. 5 m 65 cm → 5 × 100 = 500 cm, then 500 + 65 = 565 cm."
+    },
+    {
+      "front": "Small unit → big unit: what do I do?",
+      "back": "Divide by splitting. 615 cm = 600 cm + 15 cm = 6 m 15 cm (600 ÷ 100 = 6)."
+    },
+    {
+      "front": "Weight: kg and g",
+      "back": "1 kg = 1,000 g. 9 kg 750 g = 9,000 + 750 = 9,750 g. 4,500 g = 4,000 + 500 = 4 kg 500 g."
+    },
+    {
+      "front": "Capacity: L and mL",
+      "back": "1 L = 1,000 mL. 3 L 258 mL = 3,000 + 258 = 3,258 mL. 270 mL = 270/1,000 L = 0.27 L."
+    },
+    {
+      "front": "Watch the zeros!",
+      "back": "5,007 g = 5,000 + 7 = 5 kg 7 g (not 5 kg 70 g). 3 kg 75 g = 3,000 + 75 = 3,075 g."
+    },
+    {
+      "front": "Units are different in a word problem?",
+      "back": "Convert everything to the same unit first. 6 kg 400 g + 2,450 g → 6,400 + 2,450 = 8,850 g."
+    },
+    {
+      "front": "Rupees and paise",
+      "back": "₹1 = 100 paise. Rupees → paise: × 100 (₹743 = 74,300 p). Paise → rupees: ÷ 100 (650 p = ₹6.50)."
+    },
+    {
+      "front": "Writing money with a point",
+      "back": "Paise take two digits after the point: 8 rupees 5 paise = ₹8.05; 25 rupees 50 paise = ₹25.50."
+    },
+    {
+      "front": "Adding or subtracting money",
+      "back": "Line up the decimal points, then work like decimals: ₹145.65 + ₹52.35 = ₹198.00."
+    },
+    {
+      "front": "a.m. or p.m.?",
+      "back": "a.m. (ante meridiem) = midnight to noon. p.m. (post meridiem) = noon to midnight."
+    },
+    {
+      "front": "12-hour → 24-hour clock",
+      "back": "p.m.: add 12 (3:20 p.m. = 15:20). a.m.: keep the hour (3:20 a.m. = 03:20). 12:30 a.m. = 00:30; 12:30 p.m. = 12:30."
+    },
+    {
+      "front": "24-hour → 12-hour clock",
+      "back": "13 to 23: subtract 12, use p.m. (14:42 = 2:42 p.m.). 01 to 11: a.m. 00:50 = 12:50 a.m.; 12:50 = 12:50 p.m."
+    },
+    {
+      "front": "Finding elapsed time",
+      "back": "Count whole hours, then extra minutes: 10:30 a.m. → 2:30 p.m. = 4 h, + 15 min = 4 h 15 min. A full day = 24 h."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Units of Length",
+      "question": "Why do body measures such as paces and arm spans NOT give the same length every time?",
+      "options": [
+        "They differ from person to person",
+        "They are too small to count with",
+        "They can only measure weights",
+        "They work only on long roads"
+      ],
+      "answer": 0,
+      "explanation": "Arm spans, cubits, foot spans and paces are non-standard units. A grown-up's pace is longer than a child's, so two people measuring the same thing get different answers. Standard units such as cm and m are the same for everyone.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Units of Length",
+      "question": "How many millimetres are there in 1 centimetre?",
+      "options": [
+        "100 mm",
+        "10 mm",
+        "1,000 mm",
+        "5 mm"
+      ],
+      "answer": 1,
+      "explanation": "On a ruler there are 10 tiny gaps between two centimetre marks and each gap is 1 mm, so 1 cm = 10 mm. (100 belongs to cm in a metre and 1,000 belongs to m in a kilometre.)",
+      "source": "book:page2"
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Units of Length",
+      "question": "The distance from Kashmir to Kanyakumari is about 3,500 ___.",
+      "options": [
+        "m",
+        "cm",
+        "km",
+        "mm"
+      ],
+      "answer": "km",
+      "explanation": "Long distances between far-apart places are measured in kilometres. 3,500 m is only 3 km 500 m, about a 45-minute walk, which is far too short for the length of India.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Units of Length",
+      "question": "A pencil stub lies on a ruler with one end at the 1 cm mark and the other end at the 4 cm mark. How long is it?",
+      "options": [
+        "4 cm",
+        "5 cm",
+        "1 cm",
+        "3 cm"
+      ],
+      "answer": 3,
+      "explanation": "When the object does not start at zero, subtract the starting reading from the final reading: 4 − 1 = 3 cm. Reading only the end mark (4 cm) wrongly counts the first centimetre, which the pencil does not cover.",
+      "source": "book:page3"
+    },
+    {
+      "id": "q5",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Units of Length",
+      "question": "On a ruler, the gap between two neighbouring short lines is 1 centimetre.",
+      "answer": false,
+      "explanation": "The short lines are millimetre marks, so that tiny gap is 1 mm. The gap between two longer, numbered lines is 1 cm, and it holds 10 of the small gaps.",
+      "source": "book:page2"
+    },
+    {
+      "id": "q6",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Units of Length",
+      "question": "Match each unit of length to something it is best used to measure.",
+      "pairs": [
+        [
+          "Millimetre",
+          "Length of an ant"
+        ],
+        [
+          "Centimetre",
+          "Length of a pencil"
+        ],
+        [
+          "Metre",
+          "Height of a door"
+        ],
+        [
+          "Kilometre",
+          "Length of a highway"
+        ]
+      ],
+      "explanation": "Millimetres are for very small lengths (an ant), centimetres for small lengths (a pencil), metres for medium lengths (a door or a room) and kilometres for long distances (a highway).",
+      "source": "book:page3"
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Units of Length",
+      "question": "Which TWO of these are best measured in metres?",
+      "options": [
+        "Thickness of a coin",
+        "Length of a room",
+        "Distance between two cities",
+        "Height of a door",
+        "Width of a book"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Metres suit medium lengths such as a room or a door. A coin's thickness needs millimetres, a book's width needs centimetres and the distance between two cities needs kilometres.",
+      "source": "book:page4"
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Units of Length",
+      "question": "Which is the best estimate for the length of a pen?",
+      "options": [
+        "About 16 cm",
+        "About 16 mm",
+        "About 16 m",
+        "About 16 km"
+      ],
+      "answer": 0,
+      "explanation": "A pen is a little longer than your hand is wide, so about 16 cm fits. 16 mm is only about the width of a finger and 16 m is longer than a classroom.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Converting Lengths",
+      "question": "25 m 96 cm = ___ cm",
+      "options": [
+        "25,096",
+        "2,596",
+        "346",
+        "121"
+      ],
+      "answer": "2,596",
+      "explanation": "1 m = 100 cm, so 25 m = 25 × 100 = 2,500 cm. Add the extra 96 cm: 2,500 + 96 = 2,596 cm. Multiplying by 1,000 (25,096) or by 10 (346) uses the wrong conversion number.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Converting Lengths",
+      "question": "Write 2,000 m in kilometres.",
+      "options": [
+        "20 km",
+        "200 km",
+        "2 km",
+        "1 km"
+      ],
+      "answer": 2,
+      "explanation": "Metres are smaller than kilometres, so divide by 1,000: 2,000 ÷ 1,000 = 2 km.",
+      "source": "worksheet Q2"
+    },
+    {
+      "id": "q11",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Converting Lengths",
+      "question": "Express 907 cm in metres and centimetres.",
+      "options": [
+        "9 m 70 cm",
+        "90 m 7 cm",
+        "90 m 70 cm",
+        "9 m 7 cm"
+      ],
+      "answer": 3,
+      "explanation": "Split 907 cm into whole hundreds and the rest: 907 = 900 + 7. Since 100 cm = 1 m, 900 cm = 9 m, so 907 cm = 9 m 7 cm. (9 m 70 cm would be 970 cm.)",
+      "source": "worksheet Q3"
+    },
+    {
+      "id": "q12",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Converting Lengths",
+      "question": "Statement I: 2 km 40 m = 2,040 m. Statement II: 6 m 5 cm = 605 cm. Which option is right?",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Statement I: 2 km = 2,000 m and 2,000 + 40 = 2,040 m, so it is correct. Statement II: 6 m = 600 cm and 600 + 5 = 605 cm, so it is correct too. Both statements are correct.",
+      "source": "worksheet Q1"
+    },
+    {
+      "id": "q13",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Converting Lengths",
+      "question": "How many centimetres are there in 2 km?",
+      "options": [
+        "2,000 cm",
+        "2,00,000 cm",
+        "20,000 cm",
+        "20,00,000 cm"
+      ],
+      "answer": 1,
+      "explanation": "Go in two steps. First km to m: 2 × 1,000 = 2,000 m. Then m to cm: 2,000 × 100 = 2,00,000 cm (2 lakh cm). Stopping after the first step gives 2,000, which is the number of metres, not centimetres.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q14",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Converting Lengths",
+      "question": "Match the equal lengths.",
+      "pairs": [
+        [
+          "4 cm",
+          "40 mm"
+        ],
+        [
+          "19 cm 9 mm",
+          "199 mm"
+        ],
+        [
+          "400 cm",
+          "4 m"
+        ],
+        [
+          "5 km",
+          "5,000 m"
+        ],
+        [
+          "12 km 37 m",
+          "12,037 m"
+        ]
+      ],
+      "explanation": "4 cm = 4 × 10 = 40 mm; 19 cm 9 mm = 190 + 9 = 199 mm; 400 cm = 400 ÷ 100 = 4 m; 5 km = 5 × 1,000 = 5,000 m; 12 km 37 m = 12,000 + 37 = 12,037 m.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q15",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Converting Lengths",
+      "question": "To change a smaller unit into a bigger unit, such as centimetres into metres, we multiply.",
+      "answer": false,
+      "explanation": "Going from a smaller unit to a bigger unit we DIVIDE, because fewer big units are needed: 400 cm = 400 ÷ 100 = 4 m. We multiply only when going from a bigger unit to a smaller one.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q16",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Converting Lengths",
+      "question": "Put the steps for converting 6 km 230 m into metres in the right order.",
+      "items": [
+        "Recall that 1 km = 1,000 m",
+        "Multiply: 6 km = 6,000 m",
+        "Add the extra 230 m to 6,000 m",
+        "Write the answer: 6,230 m"
+      ],
+      "explanation": "First recall the link 1 km = 1,000 m, then change the kilometres (6 × 1,000 = 6,000 m), then add the metres that were already there (6,000 + 230) and finally write 6,230 m.",
+      "source": "book:page7"
+    },
+    {
+      "id": "q17",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "A bunch of grapes weighs about 400 ___.",
+      "options": [
+        "kg",
+        "mL",
+        "g",
+        "cm"
+      ],
+      "answer": "g",
+      "explanation": "Light objects are weighed in grams. 400 kg would be heavier than a motorbike, while mL measures capacity and cm measures length.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "Convert 9 kg 750 g into grams.",
+      "options": [
+        "9,075 g",
+        "1,650 g",
+        "90,750 g",
+        "9,750 g"
+      ],
+      "answer": 3,
+      "explanation": "1 kg = 1,000 g, so 9 kg = 9,000 g. Add the 750 g: 9,000 + 750 = 9,750 g. Using 100 instead of 1,000 gives the wrong answer 1,650 g.",
+      "source": "book:page12"
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "A parcel weighs 5,007 g. Express its weight in kilograms and grams.",
+      "options": [
+        "5 kg 7 g",
+        "5 kg 70 g",
+        "50 kg 7 g",
+        "5 kg 700 g"
+      ],
+      "answer": 0,
+      "explanation": "Split off the whole thousands: 5,007 = 5,000 + 7. Since 1,000 g = 1 kg, 5,000 g = 5 kg, so the parcel weighs 5 kg 7 g. The zeros in 5,007 only hold places; 5 kg 70 g would be 5,070 g and 5 kg 700 g would be 5,700 g.",
+      "source": "worksheet Q5"
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "Three packets each weigh 1 kg 200 g. What is their total weight in grams?",
+      "options": [
+        "3,200 g",
+        "3,600 g",
+        "36,000 g",
+        "1,600 g"
+      ],
+      "answer": 1,
+      "explanation": "First change one packet to grams: 1 kg 200 g = 1,000 + 200 = 1,200 g. Then 3 × 1,200 = 3,600 g. 3,200 g comes from multiplying only the kilograms by 3 and forgetting to multiply the 200 g.",
+      "source": "worksheet Q4"
+    },
+    {
+      "id": "q21",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "Statement I: 6 kg of rice can be packed into 12 bags of 500 g each. Statement II: To convert kilograms into grams, we divide by 1,000. Which option is right?",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "answer": 2,
+      "explanation": "Statement I: 6 kg = 6,000 g and 6,000 ÷ 500 = 12 bags, so it is correct. Statement II is incorrect: kilograms are the bigger unit, so we MULTIPLY by 1,000 to get grams. Only Statement I is correct.",
+      "source": "book:page14"
+    },
+    {
+      "id": "q22",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "Match the equal weights.",
+      "pairs": [
+        [
+          "4 kg",
+          "4,000 g"
+        ],
+        [
+          "7 kg 254 g",
+          "7,254 g"
+        ],
+        [
+          "3 kg 75 g",
+          "3,075 g"
+        ],
+        [
+          "9 kg 514 g",
+          "9,514 g"
+        ]
+      ],
+      "explanation": "Multiply the kilograms by 1,000 and add the grams: 4 kg = 4,000 g; 7 kg 254 g = 7,000 + 254 = 7,254 g; 3 kg 75 g = 3,000 + 75 = 3,075 g; 9 kg 514 g = 9,000 + 514 = 9,514 g.",
+      "source": "book:page12"
+    },
+    {
+      "id": "q23",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "Two bags that look almost the same size can have very different weights.",
+      "answer": true,
+      "explanation": "Weight tells how heavy something is, not how big it looks. A bag of potatoes weighs much more than a bag of spinach of a similar size.",
+      "source": "book:page11"
+    },
+    {
+      "id": "q24",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Weight: Grams and Kilograms",
+      "question": "Rhea is shorter than Priya and lighter than Arya. Arya is shorter than Jaya and lighter than Kavya. If a lighter person is always shorter, who is the shortest?",
+      "options": [
+        "Arya",
+        "Priya",
+        "Jaya",
+        "Rhea"
+      ],
+      "answer": 3,
+      "explanation": "Rhea is lighter than Arya, so Rhea is shorter than Arya. Arya is shorter than Jaya and, being lighter than Kavya, shorter than Kavya too. Rhea is also shorter than Priya. So Rhea is shorter than all the others.",
+      "source": "book:page13"
+    },
+    {
+      "id": "q25",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "What does the capacity of a container tell us?",
+      "options": [
+        "How much the container can hold",
+        "How heavy the container feels",
+        "How tall the container stands",
+        "How wide the container opens"
+      ],
+      "answer": 0,
+      "explanation": "Capacity (also called volume) is the amount a container can hold. The word comes from the Latin 'capax', meaning able to hold. Heaviness is weight, and tallness or width are lengths.",
+      "source": "book:page15"
+    },
+    {
+      "id": "q26",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "A bath tub holds about 80 ___ of water.",
+      "options": [
+        "mL",
+        "L",
+        "kg",
+        "m"
+      ],
+      "answer": "L",
+      "explanation": "Large amounts of liquid are measured in litres. 80 mL is less than half a glass of milk (a glass is about 200 mL), so it could never fill a bath tub.",
+      "source": "book:page17"
+    },
+    {
+      "id": "q27",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "Express 5,000 mL in litres.",
+      "options": [
+        "50 L",
+        "500 L",
+        "5 L",
+        "1 L"
+      ],
+      "answer": 2,
+      "explanation": "Millilitres are smaller than litres, so divide by 1,000: 5,000 ÷ 1,000 = 5 L.",
+      "source": "worksheet Q6"
+    },
+    {
+      "id": "q28",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "A 1-litre bottle has 270 mL of juice in it. How is 270 mL written in litres as a decimal?",
+      "options": [
+        "2.7 L",
+        "0.027 L",
+        "27 L",
+        "0.27 L"
+      ],
+      "answer": 3,
+      "explanation": "1 mL is one-thousandth of a litre, so 270 mL = 270/1,000 L = 0.27 L. In the same way 300 mL = 300/1,000 L = 0.3 L. Dividing by 100 (2.7 L) would mean more than two full bottles.",
+      "source": "book:page18"
+    },
+    {
+      "id": "q29",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "A 1-litre bottle already holds 270 mL of water. How much more water will fill it to exactly 1 L?",
+      "options": [
+        "730 mL",
+        "830 mL",
+        "770 mL",
+        "370 mL"
+      ],
+      "answer": 0,
+      "explanation": "1 L = 1,000 mL. Subtract what is already inside: 1,000 − 270 = 730 mL. (For a bottle with 300 mL the answer would be 1,000 − 300 = 700 mL.)",
+      "source": "book:page19"
+    },
+    {
+      "id": "q30",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "Statement I: A tall, narrow bottle always has a greater capacity than a short, wide bottle. Statement II: The capacity of a container depends on how much liquid it can hold, not on its height alone. Which option is right?",
+      "options": [
+        "Both statements are correct",
+        "Only Statement II is correct",
+        "Both statements are incorrect",
+        "Only Statement I is correct"
+      ],
+      "answer": 1,
+      "explanation": "Statement I is incorrect: a short, wide bottle can hold more than a tall, thin one, so 'always' is wrong. Statement II is correct: capacity is about how much fits inside. Only Statement II is correct.",
+      "source": "book:page19"
+    },
+    {
+      "id": "q31",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "How many containers of each size are needed to make exactly 3 litres? Match them.",
+      "pairs": [
+        [
+          "250 mL each",
+          "12 containers"
+        ],
+        [
+          "600 mL each",
+          "5 containers"
+        ],
+        [
+          "750 mL each",
+          "4 containers"
+        ]
+      ],
+      "explanation": "3 L = 3,000 mL. Divide by the size of one container: 3,000 ÷ 250 = 12, 3,000 ÷ 600 = 5 and 3,000 ÷ 750 = 4.",
+      "source": "book:page19"
+    },
+    {
+      "id": "q32",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Capacity: Millilitres and Litres",
+      "question": "1 millilitre is one-thousandth of a litre.",
+      "answer": true,
+      "explanation": "1 L = 1,000 mL, so one millilitre is 1 of 1,000 equal parts of a litre: 1 mL = 1/1,000 L.",
+      "source": "book:page17"
+    },
+    {
+      "id": "q33",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Comparing and Ordering Measures",
+      "question": "Arrange these lengths from shortest to longest.",
+      "items": [
+        "37 mm",
+        "15 cm",
+        "1 m 13 cm",
+        "2 m"
+      ],
+      "explanation": "Change everything to millimetres to compare: 37 mm; 15 cm = 150 mm; 1 m 13 cm = 113 cm = 1,130 mm; 2 m = 2,000 mm. So the order is 37 mm, 15 cm, 1 m 13 cm, 2 m.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q34",
+      "type": "order",
+      "difficulty": "tough",
+      "topic": "Comparing and Ordering Measures",
+      "question": "Arrange these lengths from longest to shortest.",
+      "items": [
+        "3 km",
+        "637 cm",
+        "6 m",
+        "62 mm"
+      ],
+      "explanation": "Change everything to centimetres: 3 km = 3,00,000 cm; 637 cm; 6 m = 600 cm; 62 mm = 6 cm 2 mm. So the order is 3 km, 637 cm, 6 m, 62 mm. Notice that 637 cm is longer than 6 m.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q35",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Comparing and Ordering Measures",
+      "question": "Statement I: 5 m = 500 cm. Statement II: 360 m = 3 km 60 m. Which option is right?",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "answer": 2,
+      "explanation": "Statement I: 5 × 100 = 500 cm, so it is correct. Statement II is incorrect: 3 km 60 m = 3,000 + 60 = 3,060 m, but 360 m is not even half a kilometre. Only Statement I is correct.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q36",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Comparing and Ordering Measures",
+      "question": "Complete the pattern: 3 L 600 mL, 3 L 200 mL, ___, 2 L 400 mL",
+      "options": [
+        "2 L 900 mL",
+        "2 L 600 mL",
+        "3 L 100 mL",
+        "2 L 800 mL"
+      ],
+      "answer": "2 L 800 mL",
+      "explanation": "From 3 L 600 mL to 3 L 200 mL the amount drops by 400 mL. Take away 400 mL again: 3,200 − 400 = 2,800 mL = 2 L 800 mL. Check: 2,800 − 400 = 2,400 mL = 2 L 400 mL, the last term.",
+      "source": "book:page23"
+    },
+    {
+      "id": "q37",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Comparing and Ordering Measures",
+      "question": "Find the missing length in the pattern: 5 m 60 cm, 5 m 30 cm, ___, 4 m 70 cm.",
+      "options": [
+        "5 m",
+        "5 m 10 cm",
+        "4 m 90 cm",
+        "5 m 20 cm"
+      ],
+      "answer": 0,
+      "explanation": "Each length is 30 cm less than the one before (560 cm, 530 cm). So the next is 530 − 30 = 500 cm = 5 m. Check: 500 − 30 = 470 cm = 4 m 70 cm, the last term.",
+      "source": "book:page23"
+    },
+    {
+      "id": "q38",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Comparing and Ordering Measures",
+      "question": "Arrange these units of length from the smallest to the largest.",
+      "items": [
+        "Millimetre",
+        "Centimetre",
+        "Metre",
+        "Kilometre"
+      ],
+      "explanation": "10 mm make 1 cm, 100 cm make 1 m and 1,000 m make 1 km, so each unit in the list is bigger than the one before it.",
+      "source": "book:page6"
+    },
+    {
+      "id": "q39",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Comparing and Ordering Measures",
+      "question": "One of the tallest buildings in the world, in Dubai, is 828 m tall. How much shorter than 1 km is it?",
+      "options": [
+        "272 m",
+        "172 m",
+        "182 m",
+        "128 m"
+      ],
+      "answer": 1,
+      "explanation": "1 km = 1,000 m. Subtract the height: 1,000 − 828 = 172 m. Forgetting to regroup the hundreds or tens gives 272 m or 182 m.",
+      "source": "book:page9"
+    },
+    {
+      "id": "q40",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Comparing and Ordering Measures",
+      "question": "37 mm is longer than 15 cm because 37 is greater than 15.",
+      "answer": false,
+      "explanation": "You can only compare the numbers when the units are the same. 15 cm = 15 × 10 = 150 mm, and 150 mm is longer than 37 mm. So 15 cm is the longer length.",
+      "source": "book:page10"
+    },
+    {
+      "id": "q41",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Word Problems: Length and Weight",
+      "question": "Adya has three rolls of ribbon measuring 30 m 42 cm, 28 m and 50 m. What is the total length in centimetres?",
+      "options": [
+        "8,142 cm",
+        "10,800 cm",
+        "10,842 cm",
+        "37,842 cm"
+      ],
+      "answer": 2,
+      "explanation": "Change every roll to centimetres first: 30 m 42 cm = 3,000 + 42 = 3,042 cm; 28 m = 2,800 cm; 50 m = 5,000 cm. Total = 3,042 + 2,800 + 5,000 = 10,842 cm. Leaving out the 42 cm gives 10,800 cm.",
+      "source": "book:page20"
+    },
+    {
+      "id": "q42",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Word Problems: Length and Weight",
+      "question": "Ayush has two paper strips, one 7 cm 8 mm long and the other 5 cm long. What is the difference between their lengths?",
+      "options": [
+        "3 cm 8 mm",
+        "2 cm 3 mm",
+        "12 cm 8 mm",
+        "2 cm 8 mm"
+      ],
+      "answer": 3,
+      "explanation": "Change both to millimetres: 7 cm 8 mm = 70 + 8 = 78 mm and 5 cm = 50 mm. Difference = 78 − 50 = 28 mm = 20 mm + 8 mm = 2 cm 8 mm. Adding instead of subtracting gives 12 cm 8 mm.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q43",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Word Problems: Length and Weight",
+      "question": "Sana bought 6 kg 400 g of fruit and 2,450 g of sugar. What is the total weight in grams?",
+      "options": [
+        "8,850 g",
+        "8,450 g",
+        "3,090 g",
+        "9,850 g"
+      ],
+      "answer": 0,
+      "explanation": "Fruit: 6 kg 400 g = 6,000 + 400 = 6,400 g. Sugar: 2,450 g. Total = 6,400 + 2,450 = 8,850 g. Forgetting the 400 g gives 8,450 g.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q44",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Word Problems: Length and Weight",
+      "question": "A tea bag contains 2 g of tea. How many kilograms of tea are there in 1,000 such tea bags?",
+      "options": [
+        "20 kg",
+        "2 kg",
+        "200 kg",
+        "2,000 kg"
+      ],
+      "answer": 1,
+      "explanation": "1,000 bags × 2 g = 2,000 g. Since 1,000 g = 1 kg, 2,000 g = 2 kg. The answer 2,000 kg forgets to change grams into kilograms.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q45",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Word Problems: Length and Weight",
+      "question": "Ishaan walks 1 km 250 m in the morning and 2 km 525 m in the evening. How far does he walk in a day?",
+      "options": [
+        "3 km 275 m",
+        "3 km 875 m",
+        "3 km 775 m",
+        "1 km 275 m"
+      ],
+      "answer": 2,
+      "explanation": "Add the kilometres and the metres separately: 1 km + 2 km = 3 km and 250 m + 525 m = 775 m. Total = 3 km 775 m (or 1,250 + 2,525 = 3,775 m). 1 km 275 m is the difference, not the total.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q46",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "Word Problems: Length and Weight",
+      "question": "Ishaan walks 1 km 250 m in the morning and 2 km 525 m in the evening. In the evening he walks ___ farther.",
+      "options": [
+        "1 km 375 m",
+        "1 km 325 m",
+        "3 km 775 m",
+        "1 km 275 m"
+      ],
+      "answer": "1 km 275 m",
+      "explanation": "'How much farther' means subtract: 2 km 525 m − 1 km 250 m. Kilometres: 2 − 1 = 1 km. Metres: 525 − 250 = 275 m. So he walks 1 km 275 m farther in the evening.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q47",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Word Problems: Length and Weight",
+      "question": "There are 6 apples and each apple weighs 200 g. A recipe needs 2 kg of apples. How many MORE apples are required?",
+      "options": [
+        "4 apples",
+        "10 apples",
+        "6 apples",
+        "8 apples"
+      ],
+      "answer": 0,
+      "explanation": "2 kg = 2,000 g, and 2,000 ÷ 200 = 10 apples are needed in all. There are already 6, so 10 − 6 = 4 more apples are required. 10 is the total needed, not the extra number.",
+      "source": "book:page22"
+    },
+    {
+      "id": "q48",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Word Problems: Length and Weight",
+      "question": "A problem gives one length in metres and another in centimetres. Put the solving steps in order.",
+      "items": [
+        "Check the units in the problem",
+        "Convert all measures to the same unit",
+        "Add or subtract the numbers",
+        "Write the answer with its unit"
+      ],
+      "explanation": "Check the units before you calculate. If they are different, convert everything to the same unit first, then add or subtract, and finish by writing the unit with the answer.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q49",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Word Problems: Length and Weight",
+      "question": "Before adding 6 kg 400 g and 2,450 g, it helps to change 6 kg 400 g into 6,400 g.",
+      "answer": true,
+      "explanation": "Both weights must be in the same unit before adding. 6 kg 400 g = 6,000 + 400 = 6,400 g, and then 6,400 + 2,450 = 8,850 g.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q50",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Word Problems: Capacity and More",
+      "question": "Neena made fruit punch with 1 L 450 mL of orange juice and 750 mL of pineapple juice. How much juice did she use in all?",
+      "options": [
+        "1,200 mL",
+        "2,200 mL",
+        "2,100 mL",
+        "1,900 mL"
+      ],
+      "answer": 1,
+      "explanation": "Orange juice: 1 L 450 mL = 1,000 + 450 = 1,450 mL. Total = 1,450 + 750 = 2,200 mL. Adding only 450 + 750 gives 1,200 mL because the whole litre has been forgotten.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q51",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Word Problems: Capacity and More",
+      "question": "Neena used 1 L 450 mL of orange juice and 750 mL of pineapple juice. How much MORE orange juice than pineapple juice did she use?",
+      "options": [
+        "300 mL",
+        "600 mL",
+        "700 mL",
+        "800 mL"
+      ],
+      "answer": 2,
+      "explanation": "Change to millilitres first: 1 L 450 mL = 1,450 mL. Then 1,450 − 750 = 700 mL. Comparing only 750 and 450 gives 300 mL and wrongly makes pineapple look like the bigger amount.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q52",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Word Problems: Capacity and More",
+      "question": "A yellow bottle holds 1 L 500 mL of floor cleaner and a red bottle holds 500 mL. Which bottle holds more, and by how much?",
+      "options": [
+        "Red, by 1 L",
+        "Yellow, by 500 mL",
+        "Red, by 500 mL",
+        "Yellow, by 1 L"
+      ],
+      "answer": 3,
+      "explanation": "Yellow: 1 L 500 mL = 1,500 mL. Red: 500 mL. Since 1,500 > 500 the yellow bottle holds more, by 1,500 − 500 = 1,000 mL = 1 L.",
+      "source": "book:page21"
+    },
+    {
+      "id": "q53",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Word Problems: Capacity and More",
+      "question": "A teacup holds 150 mL. How many teacups are needed to serve 1 L 200 mL of tea?",
+      "options": [
+        "8 teacups",
+        "6 teacups",
+        "12 teacups",
+        "4 teacups"
+      ],
+      "answer": 0,
+      "explanation": "1 L 200 mL = 1,200 mL. Divide by the size of one cup: 1,200 ÷ 150 = 8 teacups. (4 is the number of teapots, because each teapot holds 2 cups.)",
+      "source": "book:page22"
+    },
+    {
+      "id": "q54",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Word Problems: Capacity and More",
+      "question": "Each teacup holds 150 mL. How much tea is needed for a table that orders 7 cups?",
+      "options": [
+        "1 L 500 mL",
+        "1 L 50 mL",
+        "10 L 50 mL",
+        "1 L 5 mL"
+      ],
+      "answer": 1,
+      "explanation": "7 × 150 = 1,050 mL. Split off the thousand: 1,050 = 1,000 + 50, so it is 1 L 50 mL. 1 L 500 mL would be 1,500 mL, which is 10 cups.",
+      "source": "book:page22"
+    },
+    {
+      "id": "q55",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Word Problems: Capacity and More",
+      "question": "You have mugs of 1 litre, 2 litres and 3 litres. Each type must be used at least once and a type may be used again. What is the smallest number of mugs that hold exactly 8 litres?",
+      "options": [
+        "3 mugs",
+        "5 mugs",
+        "4 mugs",
+        "6 mugs"
+      ],
+      "answer": 2,
+      "explanation": "Using each type once gives 1 + 2 + 3 = 6 litres with 3 mugs. 2 more litres are needed, and one extra 2-litre mug does it: 1 + 2 + 2 + 3 = 8 litres with 4 mugs. Three mugs can only make 6 litres here.",
+      "source": "book:page22"
+    },
+    {
+      "id": "q56",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Word Problems: Capacity and More",
+      "question": "Seeds are packed in 50 g packets. How many packets make up 1 kg of seeds?",
+      "options": [
+        "2 packets",
+        "50 packets",
+        "200 packets",
+        "20 packets"
+      ],
+      "answer": 3,
+      "explanation": "1 kg = 1,000 g. Divide by the weight of one packet: 1,000 ÷ 50 = 20 packets.",
+      "source": "book:page23"
+    },
+    {
+      "id": "q57",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Word Problems: Capacity and More",
+      "question": "A housing society bought 13 L 400 mL of water, 10 kg 500 g of soil and 10 m 50 cm of rope for a garden. Which TWO statements are correct?",
+      "options": [
+        "8 L of water is the same as 800 mL",
+        "Four 2,000 mL watering cans carry 8 L",
+        "10 kg 500 g of soil is 1,500 g",
+        "After using 8 L, 5 L 400 mL of water is left",
+        "10 m 50 cm of rope is 150 cm"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "8 L = 8,000 mL and 8,000 ÷ 2,000 = 4 cans. 13 L 400 mL − 8 L = 5 L 400 mL is left. The others are wrong: 8 L = 8,000 mL, 10 kg 500 g = 10,500 g and 10 m 50 cm = 1,050 cm.",
+      "source": "book:page23"
+    },
+    {
+      "id": "q58",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Indian Currency and Symbols",
+      "question": "On which date did India adopt the decimal money system, with 1 rupee = 100 naye paise?",
+      "options": [
+        "1 April 1957",
+        "15 July 2010",
+        "1 April 1964",
+        "15 August 1947"
+      ],
+      "answer": 0,
+      "explanation": "India adopted the decimal system on 1 April 1957, when 1 rupee became 100 naye paise. 15 July 2010 is when the ₹ symbol was adopted, and 1964 is when the word 'Naye' was dropped.",
+      "source": "book:page23"
+    },
+    {
+      "id": "q59",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Indian Currency and Symbols",
+      "question": "The ₹ symbol combines which two letters?",
+      "options": [
+        "Devanagari Pa and Roman P",
+        "Devanagari Ra and Roman R",
+        "Devanagari Ra and Roman P",
+        "Devanagari Pa and Roman R"
+      ],
+      "answer": 1,
+      "explanation": "The rupee symbol joins the Devanagari letter 'र' (Ra) with the Roman capital letter 'R', showing India's own identity.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q60",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Indian Currency and Symbols",
+      "question": "China was the first country to use paper money.",
+      "answer": true,
+      "explanation": "The book notes that paper money was first used in China. India earlier used gold and silver coins before moving to today's coins and banknotes.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q61",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Indian Currency and Symbols",
+      "question": "The ₹ symbol, designed by Udaya Kumar, was officially adopted in 1957.",
+      "answer": false,
+      "explanation": "Udaya Kumar did design the symbol, but it was adopted on 15 July 2010. The year 1957 is when India switched to the decimal system of 1 rupee = 100 naye paise.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q62",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Indian Currency and Symbols",
+      "question": "Why do we write the word \"only\" after the amount in words on a cheque?",
+      "options": [
+        "So the bank pays the money faster",
+        "So the cheque is used just one time",
+        "So nobody can add words to change it",
+        "So the amount is rounded to rupees"
+      ],
+      "answer": 2,
+      "explanation": "Writing 'only' closes the amount, so no one can add extra words after it and change how much money the cheque is for.",
+      "source": "book:page25"
+    },
+    {
+      "id": "q63",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Indian Currency and Symbols",
+      "question": "Which TWO of these coins are commonly used in India today?",
+      "options": [
+        "25 paise coin",
+        "₹2 coin",
+        "50 paise coin",
+        "₹20 coin",
+        "3 paise coin"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The coins in common use today are ₹1, ₹2, ₹5, ₹10 and ₹20. Coins of 1, 2, 3, 5, 10, 20, 25 and 50 paise have been discontinued.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q64",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Indian Currency and Symbols",
+      "question": "Match each date to what happened in the story of Indian money.",
+      "pairs": [
+        [
+          "1 April 1957",
+          "Decimal system adopted"
+        ],
+        [
+          "1964",
+          "Word 'Naye' dropped from paise"
+        ],
+        [
+          "15 July 2010",
+          "₹ symbol officially adopted"
+        ]
+      ],
+      "explanation": "In 1957 India moved to 1 rupee = 100 naye paise; in 1964 'Naye' (new) was dropped and the coins were simply called paise; in 2010 the ₹ symbol was adopted.",
+      "source": "book:page23"
+    },
+    {
+      "id": "q65",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Rupees and Paise",
+      "question": "How many paise make ₹1?",
+      "options": [
+        "10 paise",
+        "1,000 paise",
+        "50 paise",
+        "100 paise"
+      ],
+      "answer": 3,
+      "explanation": "₹1 = 100 paise. That is why amounts are written with two digits after the point, for example ₹0.01 for 1 paisa.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q66",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Rupees and Paise",
+      "question": "Convert ₹743 into paise.",
+      "options": [
+        "74,300 p",
+        "7,430 p",
+        "7,43,000 p",
+        "743 p"
+      ],
+      "answer": 0,
+      "explanation": "To change rupees into paise, multiply by 100: 743 × 100 = 74,300 paise.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q67",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Rupees and Paise",
+      "question": "Convert ₹94.50 into paise.",
+      "options": [
+        "945 p",
+        "9,450 p",
+        "94,500 p",
+        "9,405 p"
+      ],
+      "answer": 1,
+      "explanation": "₹94.50 means 94 rupees and 50 paise. 94 × 100 = 9,400 paise, and 9,400 + 50 = 9,450 paise. 9,405 p would be ₹94.05.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q68",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Rupees and Paise",
+      "question": "Write 650 paise in rupees.",
+      "options": [
+        "₹65.00",
+        "₹6.05",
+        "₹6.50",
+        "₹0.65"
+      ],
+      "answer": 2,
+      "explanation": "Split off the whole hundreds: 650 p = 600 p + 50 p. 600 ÷ 100 = ₹6, so 650 paise = ₹6 and 50 paise = ₹6.50.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q69",
+      "type": "fill",
+      "difficulty": "tricky",
+      "topic": "Rupees and Paise",
+      "question": "5,050 paise = ₹___",
+      "options": [
+        "5.05",
+        "505.00",
+        "50.05",
+        "50.50"
+      ],
+      "answer": "50.50",
+      "explanation": "Divide by 100: 5,050 p = 5,000 p + 50 p = ₹50 and 50 paise = ₹50.50. Be careful: ₹50.05 means only 5 paise after the 50 rupees.",
+      "source": "book:page25"
+    },
+    {
+      "id": "q70",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Rupees and Paise",
+      "question": "Statement I: 9 paise can be written as ₹0.09. Statement II: 90 paise can be written as ₹0.90. Which option is right?",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "answer": 0,
+      "explanation": "Paise always take two places after the point. 9 paise needs a zero in front (₹0.09) and 90 paise is ₹0.90. Both statements are correct.",
+      "source": "book:page25"
+    },
+    {
+      "id": "q71",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "Rupees and Paise",
+      "question": "Match each amount in words to the amount in figures.",
+      "pairs": [
+        [
+          "Seven rupees and ninety-two paise",
+          "₹7.92"
+        ],
+        [
+          "Eighty-six rupees and forty-five paise",
+          "₹86.45"
+        ],
+        [
+          "Seven hundred rupees and ninety paise",
+          "₹700.90"
+        ],
+        [
+          "Fifty-seven rupees and twenty-five paise",
+          "₹57.25"
+        ]
+      ],
+      "explanation": "Write the rupees before the point and the paise as two digits after it: ₹7.92, ₹86.45, ₹700.90 and ₹57.25.",
+      "source": "book:page25"
+    },
+    {
+      "id": "q72",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Rupees and Paise",
+      "question": "How is 8 rupees 5 paise written using the ₹ symbol?",
+      "options": [
+        "₹8.50",
+        "₹8.05",
+        "₹85.00",
+        "₹0.85"
+      ],
+      "answer": 1,
+      "explanation": "Paise need two digits after the point, so 5 paise is written as 05: 8 rupees 5 paise = ₹8.05. ₹8.50 would mean 8 rupees 50 paise.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q73",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "Rupees and Paise",
+      "question": "To convert paise into rupees, we divide the number of paise by 100.",
+      "answer": true,
+      "explanation": "100 paise make 1 rupee, so dividing by 100 tells how many rupees there are: 200 paise = 200 ÷ 100 = ₹2.",
+      "source": "book:page24"
+    },
+    {
+      "id": "q74",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "Nidhi paid ₹145.65 and ₹52.35 for two taxi rides. How much did she pay altogether?",
+      "options": [
+        "₹197.00",
+        "₹197.90",
+        "₹198.00",
+        "₹208.00"
+      ],
+      "answer": 2,
+      "explanation": "Line up the decimal points and add from the right: 5 + 5 = 10 (write 0, carry 1); 6 + 3 + 1 = 10 (write 0, carry 1 into the rupees); 5 + 2 + 1 = 8; 4 + 5 = 9; 1. Total = ₹198.00. Forgetting the carry gives ₹197.00.",
+      "source": "book:page26"
+    },
+    {
+      "id": "q75",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "The tax on a tablet is ₹4,097.37 and the tax on a mobile phone is ₹3,149.82. How much more is the tax on the tablet?",
+      "options": [
+        "₹1,152.55",
+        "₹957.55",
+        "₹947.45",
+        "₹947.55"
+      ],
+      "answer": 3,
+      "explanation": "Subtract with the points lined up: ₹4,097.37 − ₹3,149.82 = ₹947.55. Check by adding back: 947.55 + 3,149.82 = 4,097.37. Taking the smaller digit from the bigger in every column gives the wrong answer ₹1,152.55.",
+      "source": "book:page26"
+    },
+    {
+      "id": "q76",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "Meghna wants a doll costing ₹1,225. She has two ₹500 notes, three ₹50 notes, two ₹20 notes, three ₹10 notes and four ₹5 coins. Can she buy it?",
+      "options": [
+        "Yes, with ₹15 left over",
+        "No, she is ₹15 short",
+        "Yes, with ₹25 left over",
+        "No, she is ₹25 short"
+      ],
+      "answer": 0,
+      "explanation": "Add her money: 2 × 500 = 1,000; 3 × 50 = 150; 2 × 20 = 40; 3 × 10 = 30; 4 × 5 = 20. Total = 1,000 + 150 + 40 + 30 + 20 = ₹1,240. That is ₹15 more than ₹1,225, so she can buy the doll.",
+      "source": "book:page26"
+    },
+    {
+      "id": "q77",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "Rijul buys 2 packets of pet food at ₹350 each, 1 bottle of pet shampoo at ₹155, 2 packs of dog treats at ₹120 each and 4 chew toys at ₹85 each. What is the total bill?",
+      "options": [
+        "₹710",
+        "₹1,435",
+        "₹1,315",
+        "₹1,350"
+      ],
+      "answer": 1,
+      "explanation": "Find each amount first: 2 × 350 = 700; 1 × 155 = 155; 2 × 120 = 240; 4 × 85 = 340. Total = 700 + 155 + 240 + 340 = ₹1,435. Adding only the rates (₹710) forgets the quantities.",
+      "source": "book:page27"
+    },
+    {
+      "id": "q78",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "Arjun had ₹3,500 in his bank account and paid ₹765.45 online. What is his new balance?",
+      "options": [
+        "₹2,735.45",
+        "₹2,744.55",
+        "₹2,734.55",
+        "₹2,834.55"
+      ],
+      "answer": 2,
+      "explanation": "Write ₹3,500 as ₹3,500.00 and subtract: ₹3,500.00 − ₹765.45 = ₹2,734.55. Check: 2,734.55 + 765.45 = 3,500.00. ₹2,735.45 comes from doing 3,500 − 765 and then just copying the .45.",
+      "source": "book:page27"
+    },
+    {
+      "id": "q79",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "1 Australian Dollar (AUD) costs ₹67. How many rupees are needed to buy 15 AUD?",
+      "options": [
+        "₹1,015",
+        "₹905",
+        "₹1,050",
+        "₹1,005"
+      ],
+      "answer": 3,
+      "explanation": "Multiply: 15 × 67 = (10 × 67) + (5 × 67) = 670 + 335 = ₹1,005.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q80",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "1 US Dollar (USD) costs ₹95 and 1 Australian Dollar (AUD) costs ₹67. How many rupees are needed to buy 1,000 USD and 1,000 AUD together?",
+      "options": [
+        "₹1,62,000",
+        "₹16,200",
+        "₹1,52,000",
+        "₹28,000"
+      ],
+      "answer": 0,
+      "explanation": "1,000 USD = 1,000 × 95 = ₹95,000 and 1,000 AUD = 1,000 × 67 = ₹67,000. Together: 95,000 + 67,000 = ₹1,62,000. ₹28,000 is the difference between the two, not the total.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q81",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "1 USD = ₹95 and 1 AUD = ₹67. So 1,000 USD cost ₹___ more than 1,000 AUD.",
+      "options": [
+        "2,800",
+        "28,000",
+        "38,000",
+        "18,000"
+      ],
+      "answer": "28,000",
+      "explanation": "1,000 USD = ₹95,000 and 1,000 AUD = ₹67,000. Difference = 95,000 − 67,000 = ₹28,000. (Shortcut: 95 − 67 = 28, then × 1,000.)",
+      "source": "book:page28"
+    },
+    {
+      "id": "q82",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "A family spent ₹1,275.65 on souvenirs and ₹1,324.35 on snacks. If 1 UAE Dirham (AED) = ₹26, how many AED equal the total amount spent?",
+      "options": [
+        "10 AED",
+        "1,000 AED",
+        "100 AED",
+        "260 AED"
+      ],
+      "answer": 2,
+      "explanation": "Total spent = 1,275.65 + 1,324.35 = ₹2,600.00. Each dirham is worth ₹26, so 2,600 ÷ 26 = 100 AED.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q83",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Money Sums, Bills and Exchange",
+      "question": "Put the steps for adding two amounts of money in the right order.",
+      "items": [
+        "Write the amounts one below the other",
+        "Line up the decimal points",
+        "Add the paise and carry into rupees",
+        "Add the rupees and write the ₹ sign"
+      ],
+      "explanation": "Money is added like decimals: write the amounts in columns, make sure the points are exactly under each other, add the paise first (carrying into the rupees) and then add the rupees.",
+      "source": "book:page26"
+    },
+    {
+      "id": "q84",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "What does a.m. stand for?",
+      "options": [
+        "post meridiem",
+        "after midnight",
+        "at mid-morning",
+        "ante meridiem"
+      ],
+      "answer": 3,
+      "explanation": "a.m. is short for ante meridiem, which means 'before midday'. It covers the time from 12:00 midnight to 12:00 noon. Post meridiem (p.m.) means after midday.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q85",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "The word \"meridiem\" comes from Latin. What does it mean?",
+      "options": [
+        "Midday or noon",
+        "Midnight hour",
+        "Morning time",
+        "Evening time"
+      ],
+      "answer": 0,
+      "explanation": "Meridiem means midday or noon. So ante meridiem is 'before noon' and post meridiem is 'after noon'.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q86",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "3:00 in the afternoon is written as 3:00 ___.",
+      "options": [
+        "a.m.",
+        "p.m.",
+        "noon"
+      ],
+      "answer": "p.m.",
+      "explanation": "The time from 12:00 noon to 12:00 midnight is post meridiem, so an afternoon time is written with p.m. 3:00 a.m. would be in the middle of the night.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q87",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "On a clock, the hour hand is longer than the minute hand.",
+      "answer": false,
+      "explanation": "The hour hand is the SHORTER hand. The longer minute hand goes all the way round once every hour, while the short hour hand only moves from one number to the next.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q88",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "The minute hand moves faster than the hour hand.",
+      "answer": true,
+      "explanation": "In 1 hour the minute hand goes once around the whole clock (60 minutes), but the hour hand only creeps from one number to the next.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q89",
+      "type": "match",
+      "difficulty": "simple",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "Match each activity to the most sensible time it takes.",
+      "pairs": [
+        [
+          "Blink your eyes once",
+          "1 second"
+        ],
+        [
+          "Tie your shoelaces",
+          "30 seconds"
+        ],
+        [
+          "Brush your teeth",
+          "2 minutes"
+        ],
+        [
+          "Play a football match",
+          "90 minutes"
+        ]
+      ],
+      "explanation": "A blink takes about a second, tying shoelaces about half a minute, brushing teeth a couple of minutes, and a football match lasts more than an hour (90 minutes).",
+      "source": "book:page32"
+    },
+    {
+      "id": "q90",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "Around 1500 BCE, what did the ancient Egyptians use to measure time at night?",
+      "options": [
+        "Sundials",
+        "Mechanical clocks",
+        "Water clocks",
+        "Digital clocks"
+      ],
+      "answer": 2,
+      "explanation": "A sundial needs the sun's shadow, so it works only in the daytime. At night the Egyptians used water clocks, in which water dripped slowly from an upper vessel into a lower one.",
+      "source": "book:page37"
+    },
+    {
+      "id": "q91",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "a.m., p.m. and Clock Basics",
+      "question": "Which time comes one minute after 11:59 a.m.?",
+      "options": [
+        "12:00 midnight",
+        "1:00 a.m.",
+        "11:00 p.m.",
+        "12:00 noon"
+      ],
+      "answer": 3,
+      "explanation": "a.m. runs from midnight up to noon, so one minute after 11:59 a.m. is 12:00 noon, when the p.m. half of the day begins. 12:00 midnight comes one minute after 11:59 p.m.",
+      "source": "book:page28"
+    },
+    {
+      "id": "q92",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "What is 6:00 p.m. in 24-hour time?",
+      "options": [
+        "18:00",
+        "06:00",
+        "16:00",
+        "20:00"
+      ],
+      "answer": 0,
+      "explanation": "For a p.m. time (other than 12 o'clock), add 12 to the hour: 6 + 12 = 18, so 6:00 p.m. = 18:00. 06:00 is 6 o'clock in the morning.",
+      "source": "worksheet Q7"
+    },
+    {
+      "id": "q93",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "A digital timetable shows 00:30. What is this time on the 12-hour clock?",
+      "options": [
+        "12:30 p.m.",
+        "12:30 a.m.",
+        "10:30 p.m.",
+        "1:30 a.m."
+      ],
+      "answer": 1,
+      "explanation": "00:30 is half an hour after midnight. For times from 00:00 to 00:59, change the hour to 12 and use a.m., so 00:30 = 12:30 a.m. (12:30 p.m. is half past noon, written 12:30.)",
+      "source": "worksheet Q8"
+    },
+    {
+      "id": "q94",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "How is 12:30 p.m. written on the 24-hour clock?",
+      "options": [
+        "00:30",
+        "24:30",
+        "12:30",
+        "13:30"
+      ],
+      "answer": 2,
+      "explanation": "From 12:00 noon to 12:59 p.m. the hour stays 12, so 12:30 p.m. = 12:30. We do NOT add 12 here; 00:30 is 12:30 a.m., just after midnight.",
+      "source": "book:page31"
+    },
+    {
+      "id": "q95",
+      "type": "match",
+      "difficulty": "tough",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "Match each 24-hour time to the same time on the 12-hour clock.",
+      "pairs": [
+        [
+          "05:20",
+          "5:20 a.m."
+        ],
+        [
+          "21:15",
+          "9:15 p.m."
+        ],
+        [
+          "07:50",
+          "7:50 a.m."
+        ],
+        [
+          "22:58",
+          "10:58 p.m."
+        ],
+        [
+          "14:42",
+          "2:42 p.m."
+        ]
+      ],
+      "explanation": "Hours 01 to 11 keep the same hour and take a.m. (05:20 = 5:20 a.m., 07:50 = 7:50 a.m.). For hours 13 to 23 subtract 12 and use p.m.: 21 − 12 = 9, 22 − 12 = 10, 14 − 12 = 2.",
+      "source": "book:page32"
+    },
+    {
+      "id": "q96",
+      "type": "fill",
+      "difficulty": "simple",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "6:15 p.m. is written as ___ on the 24-hour clock.",
+      "options": [
+        "16:15",
+        "06:15",
+        "20:15",
+        "18:15"
+      ],
+      "answer": "18:15",
+      "explanation": "It is a p.m. time, so add 12 to the hour: 6 + 12 = 18. The minutes stay the same, giving 18:15.",
+      "source": "book:page32"
+    },
+    {
+      "id": "q97",
+      "type": "boolean",
+      "difficulty": "simple",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "On a 24-hour clock, the first two digits show the minutes.",
+      "answer": false,
+      "explanation": "A 24-hour time has 4 digits. The FIRST two show the hours and the LAST two show the minutes past that hour, so 15:20 means 15 hours and 20 minutes.",
+      "source": "book:page29"
+    },
+    {
+      "id": "q98",
+      "type": "order",
+      "difficulty": "tricky",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "Arrange these times from the earliest to the latest in one day.",
+      "items": [
+        "00:30",
+        "7:15 a.m.",
+        "12:00 noon",
+        "15:20",
+        "11:50 p.m."
+      ],
+      "explanation": "Write them all in 24-hour time: 00:30, 07:15, 12:00, 15:20 and 23:50. 00:30 is just after midnight, so it comes first, and 11:50 p.m. (23:50) is almost the end of the day.",
+      "source": "book:page31"
+    },
+    {
+      "id": "q99",
+      "type": "multiple",
+      "difficulty": "simple",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "Which TWO of these usually use the 24-hour clock?",
+      "options": [
+        "A wall clock with two hands",
+        "Railway timetables",
+        "A sundial in a garden",
+        "The armed forces"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Timetables for trains, buses and flights, and services such as the armed forces and the police, use the 24-hour clock to avoid mixing up a.m. and p.m. An analog clock with hands shows 12-hour time.",
+      "source": "book:page29"
+    },
+    {
+      "id": "q100",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "12-hour and 24-hour Clock",
+      "question": "A bus leaves at 23:59. What does a 24-hour clock show one minute later?",
+      "options": [
+        "00:00",
+        "24:00",
+        "12:00",
+        "23:60"
+      ],
+      "answer": 0,
+      "explanation": "After 23:59 a new day begins, and the 24-hour clock starts again at 00:00 (12:00 midnight). The hours on a 24-hour clock run from 00 to 23, so 24:00 and 23:60 are never shown.",
+      "source": "book:page32"
+    },
+    {
+      "id": "q101",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elapsed Time",
+      "question": "Kia's family leaves home at 10:30 a.m. and reaches her grandparents' home at 2:45 p.m. How long do they travel?",
+      "options": [
+        "7 h 45 min",
+        "4 h 15 min",
+        "3 h 15 min",
+        "4 h 45 min"
+      ],
+      "answer": 1,
+      "explanation": "Count whole hours first: 10:30 a.m. to 2:30 p.m. is 4 hours. Then the extra minutes: 2:30 p.m. to 2:45 p.m. is 15 minutes. Total = 4 h 15 min. Subtracting 2:45 from 10:30 ignores a.m. and p.m.",
+      "source": "book:page33"
+    },
+    {
+      "id": "q102",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elapsed Time",
+      "question": "A film begins at 3:45 p.m. and ends at 5:10 p.m. How long is it?",
+      "options": [
+        "1 h 15 min",
+        "1 h 35 min",
+        "1 h 25 min",
+        "2 h 25 min"
+      ],
+      "answer": 2,
+      "explanation": "From 3:45 p.m. to 4:45 p.m. is 1 hour. From 4:45 p.m. to 5:10 p.m. is 15 + 10 = 25 minutes. So the film is 1 h 25 min long.",
+      "source": "worksheet Q9"
+    },
+    {
+      "id": "q103",
+      "type": "single",
+      "difficulty": "simple",
+      "topic": "Elapsed Time",
+      "question": "Kabir starts his swimming practice at 4:50 p.m. and practises for 45 minutes. At what time does he finish?",
+      "options": [
+        "5:25 p.m.",
+        "5:45 p.m.",
+        "5:05 p.m.",
+        "5:35 p.m."
+      ],
+      "answer": 3,
+      "explanation": "Hop to the next hour first: 4:50 p.m. + 10 minutes = 5:00 p.m. That uses 10 of the 45 minutes, leaving 35. 5:00 p.m. + 35 minutes = 5:35 p.m.",
+      "source": "book:page35"
+    },
+    {
+      "id": "q104",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Elapsed Time",
+      "question": "A science workshop begins at 09:40 and ends at 17:15. How long does it last?",
+      "options": [
+        "7 h 35 min",
+        "8 h 35 min",
+        "7 h 25 min",
+        "8 h 25 min"
+      ],
+      "answer": 0,
+      "explanation": "09:40 to 16:40 is 7 hours. 16:40 to 17:15 is 20 + 15 = 35 minutes. Total = 7 h 35 min. Just doing 17 − 9 = 8 hours forgets that 15 minutes is less than 40 minutes.",
+      "source": "book:page35"
+    },
+    {
+      "id": "q105",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Elapsed Time",
+      "question": "Mia takes 10 minutes to reach school. Sara reaches school 15 minutes after Mia, at 8:00 a.m. At what time did Mia leave for school?",
+      "options": [
+        "7:45 a.m.",
+        "7:35 a.m.",
+        "7:50 a.m.",
+        "8:25 a.m."
+      ],
+      "answer": 1,
+      "explanation": "Work backwards. Sara arrives at 8:00 a.m., 15 minutes after Mia, so Mia arrived at 7:45 a.m. Mia's trip takes 10 minutes, so she left at 7:45 − 10 minutes = 7:35 a.m. 7:45 a.m. is when Mia ARRIVED.",
+      "source": "book:page35"
+    },
+    {
+      "id": "q106",
+      "type": "fill",
+      "difficulty": "tough",
+      "topic": "Elapsed Time",
+      "question": "The Morning Ragas event ran from 4:20 a.m. to 7:00 a.m., so it lasted ___.",
+      "options": [
+        "3 h 20 min",
+        "2 h 20 min",
+        "2 h 40 min",
+        "3 h 40 min"
+      ],
+      "answer": "2 h 40 min",
+      "explanation": "4:20 a.m. to 6:20 a.m. is 2 hours. 6:20 a.m. to 7:00 a.m. is 40 minutes. Total = 2 h 40 min. 3 h 20 min comes from wrongly doing 7 − 4 = 3 hours and then adding the 20 minutes.",
+      "source": "book:page36"
+    },
+    {
+      "id": "q107",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Elapsed Time",
+      "question": "A cultural festival ran from 4:20 a.m. to 10:40 p.m. on the same day. What was the total duration?",
+      "options": [
+        "6 h 20 min",
+        "17 h 20 min",
+        "18 h 40 min",
+        "18 h 20 min"
+      ],
+      "answer": 3,
+      "explanation": "Change 10:40 p.m. to 24-hour time: 22:40. From 04:20 to 22:20 is 18 hours and from 22:20 to 22:40 is 20 minutes, so the total is 18 h 20 min. 6 h 20 min forgets that 10:40 is p.m.",
+      "source": "book:page36"
+    },
+    {
+      "id": "q108",
+      "type": "boolean",
+      "difficulty": "tough",
+      "topic": "Elapsed Time",
+      "question": "A Folk Dance from 12:30 p.m. to 3:10 p.m. and an Evening Yoga session from 4:00 p.m. to 6:40 p.m. last exactly the same length of time.",
+      "answer": true,
+      "explanation": "Folk Dance: 12:30 to 2:30 is 2 hours and 2:30 to 3:10 is 40 minutes, so 2 h 40 min. Evening Yoga: 4:00 to 6:00 is 2 hours and 6:00 to 6:40 is 40 minutes, so 2 h 40 min. They are equal.",
+      "source": "book:page36"
+    },
+    {
+      "id": "q109",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Elapsed Time",
+      "question": "Put the steps for finding the time from 10:30 a.m. to 2:45 p.m. in order.",
+      "items": [
+        "Start at 10:30 a.m.",
+        "Count whole hours to 2:30 p.m.: 4 hours",
+        "Count on to 2:45 p.m.: 15 minutes",
+        "Join them: 4 hours 15 minutes"
+      ],
+      "explanation": "Begin at the start time, jump in whole hours as far as you can (10:30 a.m. to 2:30 p.m. = 4 hours), count the leftover minutes (15) and then put the hours and minutes together.",
+      "source": "book:page33"
+    },
+    {
+      "id": "q110",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Journeys and Timetables",
+      "question": "The Western Star Express leaves Mumbai at 16:30 on Day 1 and reaches New Delhi at 08:45 on Day 2. How long is the journey?",
+      "options": [
+        "16 h 15 min",
+        "15 h 15 min",
+        "7 h 45 min",
+        "16 h 45 min"
+      ],
+      "answer": 0,
+      "explanation": "Go up to midnight, then on from midnight. Day 1: 16:30 to 24:00 is 7 h 30 min. Day 2: 00:00 to 08:45 is 8 h 45 min. Total = 15 h 75 min = 16 h 15 min (75 min = 1 h 15 min). 7 h 45 min is just 16:30 − 08:45.",
+      "source": "book:page34"
+    },
+    {
+      "id": "q111",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Journeys and Timetables",
+      "question": "The Southern Link Express leaves Bengaluru at 18:40 on Day 1 and reaches New Delhi at 23:15 on Day 2. How long is the journey?",
+      "options": [
+        "4 h 35 min",
+        "28 h 35 min",
+        "24 h 35 min",
+        "29 h 35 min"
+      ],
+      "answer": 1,
+      "explanation": "18:40 on Day 1 to 18:40 on Day 2 is one full day = 24 hours. 18:40 to 22:40 is 4 more hours and 22:40 to 23:15 is 35 minutes. Total = 24 + 4 hours + 35 minutes = 28 h 35 min. 4 h 35 min forgets the whole day.",
+      "source": "book:page34"
+    },
+    {
+      "id": "q112",
+      "type": "order",
+      "difficulty": "simple",
+      "topic": "Journeys and Timetables",
+      "question": "Five trains to New Delhi took these times. Arrange the journeys from shortest to longest.",
+      "items": [
+        "Pink City Express: 4 h 35 min",
+        "Himalayan Express: 8 h 5 min",
+        "Western Star Express: 16 h 15 min",
+        "Eastern Connect Express: 24 h 30 min",
+        "Southern Link Express: 28 h 35 min"
+      ],
+      "explanation": "Compare the hours first: 4 h, 8 h, 16 h, 24 h and 28 h. So the Pink City Express has the shortest journey and the Southern Link Express the longest.",
+      "source": "book:page35"
+    },
+    {
+      "id": "q113",
+      "type": "multiple",
+      "difficulty": "tough",
+      "topic": "Journeys and Timetables",
+      "question": "Which TWO of these trains take MORE than 24 hours to reach New Delhi?",
+      "options": [
+        "Western Star: 16:30 Day 1 to 08:45 Day 2",
+        "Eastern Connect: 16:50 Day 1 to 17:20 Day 2",
+        "Himalayan: 21:15 Day 1 to 05:20 Day 2",
+        "Southern Link: 18:40 Day 1 to 23:15 Day 2"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "A journey is longer than 24 hours when the Day 2 arrival time is LATER than the Day 1 departure time. 17:20 is after 16:50 (24 h 30 min) and 23:15 is after 18:40 (28 h 35 min). The other two arrive earlier on the clock, so they take less than a day.",
+      "source": "book:page35"
+    },
+    {
+      "id": "q114",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Journeys and Timetables",
+      "question": "A flight is due to depart at 21:35 on Tuesday but is delayed by 3 hours 25 minutes. When will it depart?",
+      "options": [
+        "01:00 on Tuesday",
+        "25:00 on Tuesday",
+        "01:00 on Wednesday",
+        "00:00 on Wednesday"
+      ],
+      "answer": 2,
+      "explanation": "21:35 + 25 minutes = 22:00, and 22:00 + 3 hours takes us 2 hours to midnight and 1 hour past it. Midnight starts a new day, so the flight leaves at 01:00 on Wednesday. A 24-hour clock never shows 25:00.",
+      "source": "book:page35"
+    },
+    {
+      "id": "q115",
+      "type": "single",
+      "difficulty": "tricky",
+      "topic": "Journeys and Timetables",
+      "question": "A truck left Lucknow at 7:45 a.m. on Monday and travelled for 25 hours 35 minutes to reach Nagpur. When did it arrive?",
+      "options": [
+        "8:20 a.m. on Tuesday",
+        "9:20 p.m. on Tuesday",
+        "9:20 a.m. on Wednesday",
+        "9:20 a.m. on Tuesday"
+      ],
+      "answer": 3,
+      "explanation": "Split 25 h 35 min into 24 h + 1 h 35 min. Adding 24 hours gives 7:45 a.m. on Tuesday. Then 7:45 + 1 hour = 8:45 and 8:45 + 35 minutes = 9:20. The truck arrived at 9:20 a.m. on Tuesday.",
+      "source": "book:page35"
+    },
+    {
+      "id": "q116",
+      "type": "single",
+      "difficulty": "tough",
+      "topic": "Journeys and Timetables",
+      "question": "A transporter starts a journey at 6:45 p.m. on Friday and reaches the destination at 8:15 a.m. on Sunday. How long did the journey take?",
+      "options": [
+        "37 h 30 min",
+        "25 h 30 min",
+        "38 h 30 min",
+        "39 h 30 min"
+      ],
+      "answer": 0,
+      "explanation": "Friday 6:45 p.m. to Saturday 6:45 p.m. is 24 hours. Saturday 6:45 p.m. to Sunday 8:15 a.m. is 13 h 30 min (5 h 15 min to midnight + 8 h 15 min after it). Total = 24 h + 13 h 30 min = 37 h 30 min.",
+      "source": "worksheet Q10"
+    },
+    {
+      "id": "q117",
+      "type": "boolean",
+      "difficulty": "tricky",
+      "topic": "Journeys and Timetables",
+      "question": "The Eastern Connect Express leaves at 16:50 on Day 1 and arrives at 17:20 on Day 2, so its journey takes only 30 minutes.",
+      "answer": false,
+      "explanation": "The arrival is on Day 2. From 16:50 on Day 1 to 16:50 on Day 2 is a full 24 hours, and then 30 more minutes to 17:20. The journey takes 24 h 30 min.",
+      "source": "book:page34"
+    }
+  ]
+}
